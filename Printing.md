@@ -33,7 +33,9 @@ Brother
   * Moderate Success with HQ 1200 mode (The HQ 1200 option uses resolution enhancement to achieve a 1'200dpi-like print)
   * Recognition success dropped *after* changing toner cassette
 * Brother MFC-9340CDW as network printer from Mac OS X or Windows 7
-  * Success with 600 dpi and doubled pixel size (`tttool oid-code -d 600d`), printed with Gimp. In Gimp set the resolution manually to 600 dpi for printing. 1200 dpi (neither plain nor doubled) did not work. Works on white background and fully saturated red/blue/green backgrounds at least.
+  * Success with 600 dpi and doubled pixel size (`tttool oid-code -d 600d`), printed with Gimp. In Gimp set the resolution manually to 600 dpi for printing. Disable centering. Align picture to the bottom and left. Other alignments may cause the image to be scaled.
+  * Works on white background and fully saturated red/blue/green backgrounds at least.
+  * 1200 dpi (neither plain nor doubled) did not work. 
   * No success printing with Mac OS X Preview. I was unable to set the scaling so that it was printed unscaled at 600 dpi, always resulting in distortion which destroyed the OID patterns.
 
 Epson
