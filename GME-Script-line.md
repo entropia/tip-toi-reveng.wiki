@@ -1,4 +1,4 @@
-A script line consists of a list of [conditionals](#Conditionals), a list of *actions*, and a so called *playlist* consisting *media file table* indices.
+A script line consists of a list of [conditionals](#conditionals), a list of *actions*, and a so called *playlist* consisting *media file table* indices.
 
 A script line has the format  `aaaa  conditionals... bbbb  actions... cccc media...` where
  * `a` is the number of conditionals. Each conditional consists of 8 bytes.
