@@ -26,7 +26,7 @@ Example (Bauernhof, 6th game):
                 jj
 
 * **a:** 16bit, gametype  
-* **b:** 16bit, count: number of **[[subgames]]**  
+* **b:** 16bit, count: number of **[[subgames|GME Subgames]]**  
 * **r:** 16bit, number of rounds to play in this game  
 * **c:** 16bit, for gametype 6: number of subgames of the bonusgame; possible values for other gametypes are 0 and 1  
 * **s (exists only for gametype 6):** 16bit, number of rounds to play in the bonusgame  
