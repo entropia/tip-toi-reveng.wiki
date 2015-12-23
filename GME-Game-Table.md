@@ -11,5 +11,5 @@ Example from WWW Bauernhof
     0001706d  fb b2 01 00 
               bb bb bb bb
 
-**a:** 32bit counter (number of [[games]])  
+**a:** 32bit counter (number of [[games|GME Games]])  
 **b:** a * 32bit pointer to game header  
