@@ -22,7 +22,7 @@ All values are stored in little-endian format; offsets in this document are hexa
 
 [[Header|GME Header]]
 
-[[Script table]]
+[[Script table|GME Script table]]
 
 
 
