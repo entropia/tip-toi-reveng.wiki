@@ -1,0 +1,2 @@
+This is a 16bit value defining the number of registers used in the product followed by that many 16bit values. The first value is the init value for register $0, followed by $1 and so on
+Registers can hold 16bit values and are referenced in the play scripts.
