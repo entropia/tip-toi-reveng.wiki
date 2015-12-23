@@ -75,16 +75,21 @@ If the player has 1 or more correct answers in the bonus game, the 3rd playlist 
 now it differs on gametype  
 **gametype 6**  
 * **j:** 1 * 32bit pointer to subgamelist  
+Contains the subgame-id of the bonus-subgames.
 
 **gametype 7**  
 * **j:** 1 * 32bit pointer to subgamelistlist
+Contains subsets of subgames, e.g. [1,2][3,4,5][6,7,8,9].  
+The subsets may be chosen randomly, but the subgames in a subset are always played from left to right.
 
 **gametype 8**  
 * **j:** 1 * 32bit pointer to oidlist  
+A list of valid OIDs to select a game from k.  
 * **k:** 1 * 32bit pointer to gameidlist  
+A list of games that can be startet by pointing to the corresponding OID of j.  
 * **l:** 2 * 32bit pointer to playlistlist  
 The first playlists is always emtpy, the second playlist is played when the stick points to an OID on the wrong page.  
-As a game of type 8 doesn't define a valid range, it seems to take the valid range from one or all of the linked games.
+As a game of type 8 doesn't define a valid range, it seems to take the valid range from one or all of the linked games.  
 
 **gametype 9**  
 * **j:** 75 * 32bit pointer to playlistlist  
