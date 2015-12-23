@@ -61,7 +61,8 @@ played at beginning of round z+1
  * **playlistlist 1:**  
 played at the beginning of a round  
  * **playlistlist 2:**  
-played at beginning to the last round   
+played at beginning to the last round
+
 **(h exists only for gametype 6)**  
 * **e:** b * 32bit pointers to subgames  
 * **f:** c * 32bit pointers to second set of subgames  
