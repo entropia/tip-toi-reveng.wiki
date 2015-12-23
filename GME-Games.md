@@ -59,7 +59,7 @@ played at the beginning of a round
  * **playlistlist 2:**  
 played at beginning to the last round     
 * **e:** b * 32bit pointers to subgames  
-* **f:** c * 32bit pointers to second set of subgames  
+* **f (exists only for gametype 6):** c * 32bit pointers to second set of subgames  
 * **u:** 10 (seems hardcoded) * 16bit  
 For each playlist in the playlistlist g u contains a 16bit value. At the end of the game u is checked from left to right. Each number in u is compared against the number of correct answers. The first number in u that is <= the number of correct answers defines the playlist to be played. u must be ordered in descending order.  
 **Example:** u contains [5,3,1,0,0,0,0,0,0,0].  
