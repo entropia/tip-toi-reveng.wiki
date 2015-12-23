@@ -9,7 +9,7 @@ A script line has the format  `aaaa  conditionals... bbbb  actions... cccc media
 The conditionals are of the format `t1 aaaa cccc t2 bbbb`
  * `t1` & `t2` (uint8) type of `a` and `b` resp. (0 == register, 1 == value)
  * `a` & `b` (uint16) value or id of register
- * `c` (uint16) is the [comparison operator](#comparison operators)
+ * `c` (uint16) is the [comparison operator](#comparison-operators)
 The rest of the line is only considered when the comparison between the
 register and the value or other register holds.
 
