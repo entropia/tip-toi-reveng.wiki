@@ -25,7 +25,7 @@ Known comparison operators are:
 ### Actions
 The actions are of the format `rrrr cccc tt mmmm`
  * `r` (uint16) id of register
- * `c` (uint16) is the [command](#command)
+ * `c` (uint16) is the [command](#commands)
  * `t` (uint8) type of `m` (0 == register, 1 == value)
  * `m` (uint16) value or id of register
 
