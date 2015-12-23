@@ -1,10 +1,11 @@
-A script line consists of a list of *conditionals*, a list of *actions*, and a so called *playlist* consisting *media file table* indices.
+A script line consists of a list of [conditionals](#Conditionals), a list of *actions*, and a so called *playlist* consisting *media file table* indices.
 
 A script line has the format  `aaaa  conditionals... bbbb  actions... cccc media...` where
  * `a` is the number of conditionals. Each conditional consists of 8 bytes.
  * `b` is the number of actions. Each action is 7 bytes.
  * `c` is a playlist
 
+### Conditionals 
 The conditionals are of the format `t1 aaaa cccc t2 bbbb`
  * `t1` & `t2` (uint8) type of `a` and `b` resp. (0 == register, 1 == value)
  * `a` & `b` (uint16) value or id of register
@@ -12,6 +13,7 @@ The conditionals are of the format `t1 aaaa cccc t2 bbbb`
 The rest of the line is only considered when the comparison between the
 register and the value or other register holds.
 
+### Comparison operators
 Known comparison operators are:
  * `FFF9` (written `$r==m?` in tttool's output and the yaml files): Equality
  * `FFFA` (written `$r>m?` in tttool's output): Greather than
@@ -20,12 +22,14 @@ Known comparison operators are:
  * `FFFE` (written `$r<=?` in tttool's output): Less or equal
  * `FFFF` (written `$r!=m?` in tttool's output): Not equal
 
+### Actions
 The actions are of the format `rrrr cccc tt mmmm`
  * `r` (uint16) id of register
  * `c` (uint16) is the command
  * `t` (uint8) type of `m` (0 == register, 1 == value)
  * `m` (uint16) value or id of register
 
+### Commands
 Known commands are:
  * `FFF0` (written `$r+=m`): Increment register `$r` by `m` or value of `$m`
  * `FFF1` (written `$r-=m`): Decrement register `$r` by `m` or value of `$m`
