@@ -28,4 +28,5 @@ All values are stored in little-endian format; offsets in this document are hexa
 * [[Additional media file table|GME Additional media file table]]
 * [[Additional script table|GME Additional script table]]
 * [[Game binaries table|GME Game binaries table]]
+* [[Additional game binaries table|GME Additional game binaries table]]
 * [[Checksum|GME Checksum]]
