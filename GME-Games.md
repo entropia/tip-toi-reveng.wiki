@@ -78,7 +78,7 @@ now it differs on gametype
 Contains the subgame-id of the bonus-subgames.
 
 **gametype 7**  
-* **j:** 1 * 32bit pointer to subgamelistlist
+* **j:** 1 * 32bit pointer to subgamelistlist  
 Contains subsets of subgames, e.g. [1,2][3,4,5][6,7,8,9].  
 The subsets may be chosen randomly, but the subgames in a subset are always played from left to right.
 
