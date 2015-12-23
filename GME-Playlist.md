@@ -1,0 +1,1 @@
+A playlist consists of a 16bit number (defining the length of the list to follow) and a list of 16bit indices to the media file table.  Because the "play random" command only knows 8bit values for the range definition the size of a playlist might be limited to 256 indices.
