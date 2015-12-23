@@ -6,7 +6,7 @@ The header begins with these 8 32-bit numbers, listed with their offset:
  * `0x0010`: 32bit. The offset to the [[game table|GME Game Table]]
  * `0x0014`: 32bit. Product id code (== OID code of the power on symbol on page 1)
  * `0x0018`: 32bit. Pointer to register init values (16bit counter followed by n×16bit values. First value is register $0, followed by $1 and so on.)
- * `0x001C`: raw XOR value (8bit), see below at media table explanation. 
+ * `0x001C`: raw XOR value (8bit), see  [[media file table|GME Media file table]] explanation. 
  * `0x001D`: three bytes with unknown meaning, 0 for all products seen so far. 
  * `0x0020`: a variable length string, consisting of its length (8bit), and that many characters. Commonly `CHOMPTECH DATA FORMAT CopyRight 2009 Ver2.xx.yyyy` (varies between products, xx can also be one digit only)
  * Next is a 8 date string (`20111024`). The date string seems optional with one condition: if a language string follows the date must consist of at least one ASCII number.
