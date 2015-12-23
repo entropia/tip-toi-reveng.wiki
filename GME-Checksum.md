@@ -1,0 +1,1 @@
+The last 4 bytes of the file are a simple additive check-sum over the file, which is not checked by the pen.
