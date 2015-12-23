@@ -1,0 +1,1 @@
+A play script consists of a 16bit number (defining the length of the list to follow) and a list of 32bit offsets. The offsets point to *script lines*.
