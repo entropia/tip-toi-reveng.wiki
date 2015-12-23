@@ -1,1 +1,1 @@
-A list that references playlists. A 16bit value followed by that many 32bit offsets to playlists.
+A list that references [[playlists|GME Playlist]]. A 16bit value followed by that many 32bit offsets to playlists.
