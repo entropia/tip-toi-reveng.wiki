@@ -29,15 +29,11 @@ Example (Bauernhof, 6th game):
 * **b:** 16bit, count: number of **[[subgames]]**  
 * **r:** 16bit, number of rounds to play in this game  
 * **c:** 16bit, for gametype 6: number of subgames of the bonusgame; possible values for other gametypes are 0 and 1  
-* **s:** 16bit, number of rounds to play in the bonusgame  
-**(s exists only for gametype 6)**  
-* **t:** 16bit, number of correct answers in the main game to access the bonusgame  
-**(t exists only for gametype 6)**  
-* **i:** 16bit, unknown  
-**(i exists only for gametype 6)**  
+* **s (exists only for gametype 6):** 16bit, number of rounds to play in the bonusgame  
+* **t (exists only for gametype 6):** 16bit, number of correct answers in the main game to access the bonusgame  
+* **i (exists only for gametype 6):** 16bit, unknown  
 * **z:** 16bit: number of rounds to start with the "pre next round" sound, after that play the "pre last round" sound  
-* **q:** 16bit, unknown  
-**(q exists only for gametype 6)**  
+* **q (exists only for gametype 6):** 16bit, unknown  
 * **y:** 16bit: this defines the OID that triggers the "repeat last media" action  
 * **x:** 16bit, unknown (3151 in "Englisch Detektive")  
 3151 is an empty script in "Englisch Detektive"  
@@ -57,13 +53,11 @@ played after the game is finished (one playlist is selected randomly)
 played at the beginning of round 2 to z
  * **playlistlist 5:**  
 played at beginning of round z+1
-* **h:** 2 * 32bit pointers to playlistlist. Judging from the referenced media found here in some products these playlists seem to be ignored. Sometimes the playlists are identical to the last two of the d.  
+* **h (exists only for gametype 6):** 2 * 32bit pointers to playlistlist. Judging from the referenced media found here in some products these playlists seem to be ignored. Sometimes the playlists are identical to the last two of the d.  
  * **playlistlist 1:**  
 played at the beginning of a round  
  * **playlistlist 2:**  
-played at beginning to the last round
-
-**(h exists only for gametype 6)**  
+played at beginning to the last round     
 * **e:** b * 32bit pointers to subgames  
 * **f:** c * 32bit pointers to second set of subgames  
 * **u:** 10 (seems hardcoded) * 16bit  
