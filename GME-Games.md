@@ -83,6 +83,8 @@ now it differs on gametype
 * **j:** 1 * 32bit pointer to oidlist  
 * **k:** 1 * 32bit pointer to gameidlist  
 * **l:** 2 * 32bit pointer to playlistlist  
+The first playlists is always emtpy, the second playlist is played when the stick points to an OID on the wrong page.  
+As a game of type 8 doesn't define a valid range, it seems to take the valid range from one or all of the linked games.
 
 **gametype 9**  
 * **j:** 75 * 32bit pointer to playlistlist  
