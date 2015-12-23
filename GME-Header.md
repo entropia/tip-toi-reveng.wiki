@@ -13,7 +13,7 @@ The header begins with these 8 32-bit numbers, listed with their offset:
  * Next is an optional language string (currently known: `GERMAN`, `DUTCH`, `FRENCH`, `ITALIAN`. If the language string is provided it must match the language of the firmware that is running on the pen (it is unclear where is is checked; the file .tiptoi.log is NOT taken into account here!) or the pen will ignore it. If the language is missing any TipToi pen will accept the file. 
  * Next there is sequence of zeros up to and including to position 0x5f.
  * `0x0060`: 32bit offset to an [[additional media file table|GME Additional media file table]]
- * `0x0071`: 32bit offset to the playlistlist for the the power-on sound (played, when the product is recognized. If 0, no sound is played.)
+ * `0x0071`: 32bit offset to the [[playlistlist|GME Playlistlist]] for the the power-on sound (played, when the product is recognized. If 0, no sound is played.)
 
  The following entries might exist only from Version 2.10.0901
  * `0x008C`: 32bit offset purpose unknown. Some products have 0 here.
