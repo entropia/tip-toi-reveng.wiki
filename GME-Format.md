@@ -5,7 +5,7 @@ This is the result of reverse engineering (i.e. staring at hex codes for a long 
 
 The file format consists of these parts
  * a [[header|GME Header]], with offsets into
- * the data area, which includes the [[play scripts|GME Play script]], the [[games|Games]], the  [[audio files|GME Media file table]] and other stuff, and finally
+ * the data area, which includes the [[play scripts|GME Play script]], the [[games|GME Games]], the  [[audio files|GME Media file table]] and other stuff, and finally
  * a [[checksum|GME Checksum]].
 
 All offsets are always relative to the start of the file. If we say something is an 8-bit number followed by a zero byte, it might of course also be a 16-bit number, and we just did not see high values yet.
