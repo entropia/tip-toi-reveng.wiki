@@ -1,4 +1,4 @@
-A script line consists of a list of [conditionals](#conditionals), a list of *actions*, and a so called *playlist* consisting *media file table* indices.
+A script line consists of a list of [conditionals](#conditionals), a list of [actions](#actions), and a so called [[playlist|GME Playlist]] consisting [[media file table|GME Media file table]] indices.
 
 A script line has the format  `aaaa  conditionals... bbbb  actions... cccc media...` where
  * `a` is the number of conditionals. Each conditional consists of 8 bytes.
@@ -9,7 +9,7 @@ A script line has the format  `aaaa  conditionals... bbbb  actions... cccc media
 The conditionals are of the format `t1 aaaa cccc t2 bbbb`
  * `t1` & `t2` (uint8) type of `a` and `b` resp. (0 == register, 1 == value)
  * `a` & `b` (uint16) value or id of register
- * `c` (uint16) is the comparison operator
+ * `c` (uint16) is the [comparison operator](#comparison operators)
 The rest of the line is only considered when the comparison between the
 register and the value or other register holds.
 
@@ -25,7 +25,7 @@ Known comparison operators are:
 ### Actions
 The actions are of the format `rrrr cccc tt mmmm`
  * `r` (uint16) id of register
- * `c` (uint16) is the command
+ * `c` (uint16) is the [command](#command)
  * `t` (uint8) type of `m` (0 == register, 1 == value)
  * `m` (uint16) value or id of register
 
