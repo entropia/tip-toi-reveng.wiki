@@ -33,7 +33,7 @@ Example (Bauernhof, 6th game):
 **(s exists only for gametype 6)**  
 * **t:** 16bit, number of correct answers in the main game to access the bonusgame  
 **(t exists only for gametype 6)**  
-* **i:** 16bit, unknown
+* **i:** 16bit, unknown  
 **(i exists only for gametype 6)**  
 * **z:** 16bit: number of rounds to start with the "pre next round" sound, after that play the "pre last round" sound  
 * **q:** 16bit, unknown  
