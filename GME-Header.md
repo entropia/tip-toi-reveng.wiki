@@ -1,3 +1,5 @@
+Length: 512 bytes
+
 The header begins with these 8 32-bit numbers, listed with their offset:
  * `0x0000`: 32bit offset to the [[play script table|GME Script table]]
  * `0x0004`: 32bit offset to the [[media file table|GME Media file table]]
@@ -16,7 +18,7 @@ The header begins with these 8 32-bit numbers, listed with their offset:
  * `0x0071`: 32bit offset to the [[playlistlist|GME Playlistlist]] for the the power-on sound (played, when the product is recognized. If 0, no sound is played.)
 
  The following entries might exist only from Version 2.10.0901
- * `0x008C`: 32bit offset purpose unknown. Some products have 0 here.
+ * `0x008C`: 32bit offset to a table of 32bit values, maybe a special [[register table for binaries|GME Binary register table]]?. Some products have 0 here.
  * `0x0090`: 32bit offset to the [[game binaries table|GME Game binaries table]]
  * `0x0094`: 32bit offset to [[special symbols|GME Special symbols]]
  * `0x0098`: 32bit offset to an additional [[game binaries table|GME Game binaries table]]
@@ -24,3 +26,5 @@ The header begins with these 8 32-bit numbers, listed with their offset:
  * `0x00A0`: 32bit offset to an additional [[game binaries table|GME Game binaries table]], which consists of a single binary
  * `0x00A4`: 32bit number, purpose unknown (it might be the number of offsets to follow).
  * `0x00A8`: 32bit offset to another additional [[game binaries table|GME Game binaries table]], which also consists of a single binary
+ * `0x00C8`: 32bit offset to another additional [[game binaries table|GME Game binaries table]], which also consists of a single binary
+ * `0x00CC`: 32bit offset to another additional [[game binaries table|GME Game binaries table]]
