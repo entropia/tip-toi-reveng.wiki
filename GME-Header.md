@@ -18,7 +18,7 @@ The header begins with these 8 32-bit numbers, listed with their offset:
  The following entries might exist only from Version 2.10.0901
  * `0x008C`: 32bit offset purpose unknown. Some products have 0 here.
  * `0x0090`: 32bit offset to the [[game binaries table|GME Game binaries table]]
- * `0x0094`: 32bit offset to the two OIDs for the Restart symbol and the Stop symbol
+ * `0x0094`: 32bit offset to [[special symbols|GME Special symbols]]
  * `0x0098`: 32bit offset to an additional [[game binaries table|GME Game binaries table]]
  * `0x009C`: 32bit. purpose unknown, can be 0.
  * `0x00A0`: 32bit offset to an additional [[game binaries table|GME Game binaries table]], which consists of a single binary
