@@ -1,6 +1,7 @@
 40 Bytes
 
 Example from Puzzle Ponyhof:
+
     0x00F05E40:             68 18 00 00 67 18 64 18 65 18 00 00
                             aa aa bb bb cc cc dd dd ee ee pp pp
     0x00F05E50: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
