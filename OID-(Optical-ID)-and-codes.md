@@ -4,7 +4,7 @@ Number of indices: 15,000
 Pattern size: 1.0 x 1.0 mm²  
 Visual Interference: 2.8%  
 Error Rate: < 0.5%  
-(source: http://www.sonix.com.tw/sonix/oidProd.jsp)
+(source: http://www.sonix.com.tw/category-en-956)
 
 ### OID Codes used by tttool
 
