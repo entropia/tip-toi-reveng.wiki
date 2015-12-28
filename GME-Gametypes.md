@@ -5,7 +5,7 @@ basic game, find the correct OID or a list of OIDs
 * **gametype 2**  
 "ich sehe was, was du nicht siehst", find the correct OID, get x hints in x+1 tries
 * **gametype 3**  
-only in "Bauernhof" (in different languages): "find the animal babies"  
+only in "Bauernhof" (in different languages): "find **n** animal babies per round"  
 * **gametype 4**  
 find 1 to n objects   
 1st round: find object a  
