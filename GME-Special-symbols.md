@@ -15,5 +15,5 @@ Example from Puzzle Ponyhof:
 * **d:** unknown  
 * **e:** unknown (in this example: OID for game mode)  
 * **p:** unknown, padding?  
-* **f:** unknown  
-* **g:** unknown (in this example: discover mode)  
+* **f:** unknown, 0 or 1 (always 1 for g != 0, but can also be 1 for g = 0)  
+* **g:** unknown, (in this example: discover mode)  
