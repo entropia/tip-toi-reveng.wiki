@@ -6,6 +6,7 @@ Here is a list of the hardware revision that have been seen so far. See below fo
 -----------------------|-------------------|-------------------|-------------------|-----------------|-----------------|
 <sub>**Date**          | <sub>2010.3.26    | <sub>2010.11.29   | <sub>2012.2.14    | <sub>2012.2.14  | ? |
 <sub>**PCB Revision**  | <sub>1391A4       | <sub>1391B5       | <sub>1391B6       | <sub>1391B6     | ? |
+<sub>**PCB thickness** | <sub>0.7 mm       | <sub>?            | <sub>0.8 mm       | <sub>0.8 mm     | ? |
 <sub>**Controller**    | <sub>ZC3201       | <sub>ZC3202N      | <sub>ZC3202N      | <sub>ZC3202N    | ? |
 <sub>**Quartz**        | <sub>24 MHz       | <sub>?            | <sub>12 MHz       | <sub>12 Mhz     | ? |
 <sub>**Flash size**    | <sub>512 MB       | <sub>512 MB       | <sub>2 GB         | <sub>4 GB       | ? |
