@@ -109,26 +109,22 @@ The first 48 bytes of the EEPROM content are read once about 2 s after power-on 
 As the EEPROM is connected directly to the OID decoder and only control codes and OID codes are transmitted between OID decoder and MCU, the EEPROM seems not to be used for storing MCU relevant information.  
 
 ## OID 1.5 sensor module
-Sonix SNM9S102C3000A (not yet confirmed by IC marking)  
-0 - 35° reading angle, 7000 Lux  
-* Voltage operation range of sensor IC: 3.0 to 3.6 V  
-* Low power dissipation: 12 mA (typ)  
-* Standby current: 50 µA (typ)  
-* Maximum master clock input: 8 MHz  
-* 12-pin package with sensor module interface in 10 pins  
-* Output directly wire to SN9P601/SN9P701 series  
-* Programmable exposure/gain control through serial bus  
-* Data output: 2-bit nibble format  
-* A/D resolution: 8-bit  
-* Build in IR LEDs  
-* Samples image every 0.2 seconds
+Sonix SNM9S102C2200A (not yet confirmed by IC marking)  
+- sensor IC: 3.0 - 3.6V
+- 12 mA (typ)., standby current: 50 µA (typ.)
+- runs with up to 8 MHz
+- 12-pin sensor module interface
+- Programmable exposure/gain control through serial bus
+- 2-bit nibble format for data output
+- 8-bit ADC resolution
+- built-in IR LEDs
 
-<http://www.sonix.com.cn/article-tw-1648-6661>
+<http://www.sonix.com.tw/article-cn-1664-7097>
 
 ## Encryption IC
 Chomptech ZC90B (in version sold in 2010: ZC90)  
 unknown spec  
-Pin 1: VDD (3.2 V)  
+Pin 1: VDD (3.3 V)  
 Pin 2: constant low  
 Pin 3: constant low  
 Pin 4: data transmission after power-on and when LED is flashing  
