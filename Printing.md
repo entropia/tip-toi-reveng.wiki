@@ -37,6 +37,14 @@ Brother
   * Works on white background and fully saturated red/blue/green backgrounds at least.
   * 1200 dpi (neither plain nor doubled) did not work. 
   * No success printing with Mac OS X Preview. I was unable to set the scaling so that it was printed unscaled at 600 dpi, always resulting in distortion which destroyed the OID patterns.
+* Brother MFC-L2700DW b/w laser as a network printer (Mac OS X with brother drivers)
+  * This is a relatively affordable (~170 EUR) consumer grade laser printer which seems to work out of the box:
+  * 1200 dpi patterns created with default settings in tttool work on white background
+  * PNGs were printed from Preview with 100% scaling
+  * Relevant printer driver settings:
+    * Resolution: 1200 dpi HQ
+    * Graphics quality: Graphics
+    * All other settings default
 
 Epson
 * Epson Home XP 322 on Windows 7
