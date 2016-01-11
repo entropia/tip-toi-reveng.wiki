@@ -45,11 +45,12 @@ Brother
     * Resolution: 1200 dpi HQ
     * Graphics quality: Graphics
     * All other settings default
-* Brother MFC-L2740DW b/w laser as network printer (Windows with brother drivers)
+* Brother MFC-L2740DW b/w laser as network printer (Windows or Linux with brother drivers)
   * Resolution 1200 dpi HQ
   * Graphics quality: Graphics
   * all image enhancement features disabled
   * no scaling
+
 Epson
 * Epson Home XP 322 on Windows 7
   * Success: 600 dpi OID, printed with 'extra fine' settings
