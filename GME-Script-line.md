@@ -31,25 +31,33 @@ The actions are of the format `rrrr cccc tt mmmm`
 
 ### Commands
 Known commands are:
- * `FFF0` (written `$r+=m`): Increment register `$r` by `m` or value of `$m`
- * `FFF1` (written `$r-=m`): Decrement register `$r` by `m` or value of `$m`
- * `FFF2` (written `$r*=m`): Multiply register `$r` by `m` or value of `$m`
- * `FFF3` (written `$r%=m`): Set register `$r` to `$r` mod `m`
- * `FFF4` (written `$r/=m`): Set register `$r` to `$r` div `m`
- * `FFF5` (written `$r&=m`): Bitwise add to register `$r` the value of `m`
- * `FFF6` (written `$r|=m`): Bitwise or to register `$r` the value of `m`
- * `FFF7` (written `$r^=m`): Bitwise xor to register `$r` the value of `m`
- * `FFF8` (written `Neg($r)`): Negate register `$r`.
- * `FFF9` (written `$r:=m`): Set register `$r` to `m` or value of `$m`
- * `FFE0` (written `P()`: play one random sample of the media list
- * `FFE1` (written `P()`: play all samples of the media list
- * `FFE8` (written `P(m)`): Play audio referenced by the `m`th entry in the indices list.
- * `FB00` (written `P(b-a)`): Play all samples from that inclusive range. `a` := lowbyte(`m`), `b` := highbyte(`m`)
- * `FC00` (written `P(b-a)`): Play one random sample from that inclusive range. `a` := lowbyte(`m`), `b` := highbyte(`m`)
- * `FD00` (written `G(m)`): Begin game `m`.
- * `F8FF` (written `J(m)`): Jump to script `m`.
- * `FAFF` (written `C`): Cancel game mode.
+ * `FFF0` (written `$r+=m`): **increment** register `$r` by `m` or value of `$m`
+ * `FFF1` (written `$r-=m`): **decrement** register `$r` by `m` or value of `$m`
+ * `FFF2` (written `$r*=m`): **multiply** register `$r` by `m` or value of `$m`
+ * `FFF3` (written `$r%=m`): set register `$r` to `$r` **mod** `m`
+ * `FFF4` (written `$r/=m`): set register `$r` to `$r` **div** `m`
+ * `FFF5` (written `$r&=m`): bitwise **and** to register `$r` the value of `m`
+ * `FFF6` (written `$r|=m`): bitwise **or** to register `$r` the value of `m`
+ * `FFF7` (written `$r^=m`): bitwise **xor** to register `$r` the value of `m`
+ * `FFF8` (written `Neg($r)`): **negate** register `$r`.
+ * `FFF9` (written `$r:=m`): **set** register `$r` to `m` or value of `$m`
+ * `FFE0` (written `P()`: **play one** random sample of the media list
+ * `FFE1` (written `P()`: **play all** samples of the media list
+ * `FFE8` (written `P(m)`): **play** audio referenced by the **`m`th entry** in the indices list.
+ * `FB00` (written `P(b-a)`): **play all** samples from that inclusive **range**. `a` := lowbyte(`m`), `b` := highbyte(`m`)
+ * `FC00` (written `P(b-a)`): **play one** random sample from that inclusive **range**. `a` := lowbyte(`m`), `b` := highbyte(`m`)
+ * `FD00` (written `G(m)`): **begin game** `m`.
+ * `F8FF` (written `J(m)`): **jump** to script `m`.
+ * `FAFF` (written `C`): **cancel game** mode.
 
-Currently unknown commands are `FE00` and `FF00` (in theory there can be more but these have been seen in the wild, at least).
+Currently unknown commands are `FE00` and `FF00` (in theory there can be more but these have been seen in the wild, at least). `FE00` seems to have something to do with timers and random numbers.
 
 The commands `P`, `G` , `J` and `C` seem to ignore their registers, `C` also its parameter (which always is `FFFF`).
+
+### Missing commands
+Commands that are expected to exist but have not been found or verified yet:
+   * random number generation
+   * timer programming
+   * loops
+   * play that determines what to play from a register
+   * sleep
