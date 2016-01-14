@@ -1,9 +1,9 @@
 A script line consists of a list of [conditionals](#conditionals), a list of [actions](#actions), and a so called [[playlist|GME Playlist]] consisting [[media file table|GME Media file table]] indices.
 
 A script line has the format  `aaaa  conditionals... bbbb  actions... cccc media...` where
- * `a` is the number of conditionals. Each conditional consists of 8 bytes.
- * `b` is the number of actions. Each action is 7 bytes.
- * `c` is a playlist
+ * `a` (uint16) is the number of conditionals. Each conditional consists of 8 bytes.
+ * `b` (uint16) is the number of actions. Each action is 7 bytes.
+ * `c` (uint16) is a playlist
 
 ### Conditionals 
 The conditionals are of the format `t1 aaaa cccc t2 bbbb`
