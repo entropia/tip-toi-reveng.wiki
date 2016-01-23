@@ -107,6 +107,7 @@ Shanghai Fudan Microelectronics FM24C02B
 <http://www.fmsh.com/xqitadmin/uploadFiles/20120306113321.pdf>  
 The first 48 bytes of the EEPROM content are read once about 2 s after power-on (probably for reading of OID configuration data).  
 As the EEPROM is connected directly to the OID decoder and only control codes and OID codes are transmitted between OID decoder and MCU, the EEPROM seems not to be used for storing MCU relevant information.  
+![Content of EEPROM](https://github.com/entropia/tip-toi-reveng/files/101807/EEPROM.2.txt)
 
 ## OID 1.5 sensor module
 Sonix SNM9S102C2200A (not yet confirmed by IC marking)  
