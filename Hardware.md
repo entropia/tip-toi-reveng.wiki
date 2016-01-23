@@ -107,7 +107,25 @@ Shanghai Fudan Microelectronics FM24C02B
 <http://www.fmsh.com/xqitadmin/uploadFiles/20120306113321.pdf>  
 The first 48 bytes of the EEPROM content are read once about 2 s after power-on (probably for reading of OID configuration data).  
 As the EEPROM is connected directly to the OID decoder and only control codes and OID codes are transmitted between OID decoder and MCU, the EEPROM seems not to be used for storing MCU relevant information.  
-![Content of EEPROM](https://github.com/entropia/tip-toi-reveng/files/101807/EEPROM.2.txt)
+
+Content of EEPROM from Rev B6(4GB):  
+`00: 06 07 01 50 06 08 01 2c 04 73 01 2c 04 b8 00 00    ???P???,?s?,??..`  
+`10: 04 b9 01 f4 04 ba 46 50 04 bb 48 44 04 bc 01 f3    ??????FP??HD????`  
+`20: 04 bd 03 e7 04 be 48 43 04 bf 4a 37 aa cc ac ac    ??????HC??J7????`  
+`30: aa cc ac ac aa cc ac ac aa cc ac ac 01 80 01 00    ???????????????.`  
+`40: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff    ................`  
+`50: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff    ................`  
+`60: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff    ................`  
+`70: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff    ................`  
+`80: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff    ................`  
+`90: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff    ................`  
+`a0: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff    ................`  
+`b0: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff    ................`  
+`c0: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff    ................`  
+`d0: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff    ................`  
+`e0: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff    ................`  
+`f0: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff    ................`  
+
 
 ## OID 1.5 sensor module
 Sonix SNM9S102C2200A (not yet confirmed by IC marking)  
