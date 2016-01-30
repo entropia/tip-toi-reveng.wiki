@@ -70,7 +70,7 @@ Chomptech ZC3202N (in version sold in 2010: ZC3201)
 <http://www.anyka.com/en/productInfo.aspx?id=77>  
 
 ## Flash Memory
-The Chip Enable signal of the flash (pin 9) seems to be driven by general purpose I/O pin 13 (GPIO13 = pin 59) of the main controller. This control signal is accessible on a dedicated test pad on the back side of the PCB. Pinning to "high" prevents that the flash is read.
+The WE signal is driven by about 7.24 MHz from pin 60 of the main controller.
 
 * Hynix HY27UF084G2B  
 NAND 512 MB (512 Mbit x 8)  
