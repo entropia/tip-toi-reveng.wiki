@@ -65,7 +65,7 @@ Changes from previous revision:
 (measured on Revision B6 (2GB) if not indicated differently)
 
 ## Main controller
-Chomptech ZC3202N (in version sold in 2010: ZC3201)  
+Chomptech ZC3202N (in version A4: ZC3201)  
 64-pin LQFP, most probably an SoC provided by Anyka based on AK11XX with ARM926EJ-S core    
 <http://www.anyka.com/en/productInfo.aspx?id=77>  
 
