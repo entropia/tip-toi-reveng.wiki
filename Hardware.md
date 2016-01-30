@@ -70,7 +70,7 @@ Chomptech ZC3202N (in version sold in 2010: ZC3201)
 <http://www.anyka.com/en/productInfo.aspx?id=77>  
 
 ## Flash Memory
-The WE signal is driven by about 7.24 MHz from pin 60 of the main controller.
+The WE signal is clocked with about 7.24 MHz from pin 60 of the main controller.
 
 * Hynix HY27UF084G2B  
 NAND 512 MB (512 Mbit x 8)  
