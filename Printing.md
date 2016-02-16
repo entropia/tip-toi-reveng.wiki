@@ -86,6 +86,8 @@ Kyocera
 Samsung
 * Samsung CLP-670 Series PS
   * Success: using gimp, even printing colours and the patterns in one go.
+* [Samsung SCX-4500](http://www.samsung.com/us/support/owners/product/SCX-4500)
+  * Success: using [ttaudio](https://github.com/sidiandi/ttaudio/blob/master/README.md)
 
 Sharp
 * Sharp MX-3610N 
