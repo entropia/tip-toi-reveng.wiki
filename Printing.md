@@ -61,6 +61,10 @@ HP
   * Success with High Quality Print Setting (test pdf-page form OIDProducer with sonix 1.5G 600dpi)
   * Very well recognised by the pen (some more codes than 4x4 was recognized
   * Pattern is "visible" with naked eye
+* HP Color Laserjet Pro MFP M277dw (600 dpi printer)
+  * Somewhat works with 2x2 pixels after fiddling with the settings but does not work with printing over an image
+  * Works great with 4x4 pixels, but they make the image darker
+  * Printed two passes (first color, then OID in black and white)
 * HP Laserjet 1200 on Ubuntu 14.04
    * Success: using eog (Driver HP LaserJet 1200 pcl3, hpcups 3.14.3). Scale picture in printer settings to 100x100mm and set Quality to 'best'
    * Success: using gimp
