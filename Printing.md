@@ -51,6 +51,12 @@ Brother
   * all image enhancement features disabled
   * no scaling
 
+Canon
+* LBP 1760(e) b/w PCL 5e on Windows 7x64
+  * Resolution 1200 dpi , raster
+  * all image enhancement/eco features disabled
+  * GIMP 2.8
+
 Epson
 * Epson Home XP 322 on Windows 7
   * Success: 600 dpi OID, printed with 'extra fine' settings
