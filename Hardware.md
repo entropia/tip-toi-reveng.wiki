@@ -2,10 +2,10 @@
 
 Here is a list of the hardware revision that have been seen so far. See below for the [component details](https://github.com/entropia/tip-toi-reveng/wiki/Hardware#component-details).
 
-<sub>Feature/Revision</sub> | <sub>A4         | <sub>B5           | <sub>B6 (2GB)     | <sub>B6 (4GB)   | <sub>(new pen with mp3 player) (4GB) |
+<sub>Feature/Revision</sub> | <sub>A4         | <sub>B5           | <sub>B6 (2GB)     | <sub>B6 (4GB)   | <sub>R5 |
 -----------------------|-------------------|-------------------|-------------------|-----------------|-----------------|
-<sub>**Date**          | <sub>2010.3.26    | <sub>2010.11.29   | <sub>2012.2.14    | <sub>2012.2.14  | ? |
-<sub>**PCB Revision**  | <sub>1391A4       | <sub>1391B5       | <sub>1391B6       | <sub>1391B6     | ? |
+<sub>**Date**          | <sub>2010.3.26    | <sub>2010.11.29   | <sub>2012.2.14    | <sub>2012.2.14  | 2014.8.26 |
+<sub>**PCB Revision**  | <sub>1391A4       | <sub>1391B5       | <sub>1391B6       | <sub>1391B6     | 1742R5 |
 <sub>**PCB thickness** | <sub>0.7 mm       | <sub>?            | <sub>0.8 mm       | <sub>0.8 mm     | ? |
 <sub>**Controller**    | <sub>ZC3201       | <sub>ZC3202N      | <sub>ZC3202N      | <sub>ZC3202N    | ? |
 <sub>**Quartz**        | <sub>24 MHz       | <sub>?            | <sub>12 MHz       | <sub>12 Mhz     | ? |
@@ -59,7 +59,7 @@ Changes from previous revision:
 ![front side of PCB](https://cloud.githubusercontent.com/assets/6303021/6306394/88476610-b933-11e4-946e-32baa63ea3ab.jpg)  
 ![back side of PCB](https://cloud.githubusercontent.com/assets/6303021/6306397/94943b5a-b933-11e4-9d2a-180674618de8.jpg)  
 
-# newest revision (pen with mp3 player) (4G)
+# Revision R5 (with mp3 player) (4G)
 
 ![front side](https://cloud.githubusercontent.com/assets/6320356/16057760/c486d95e-327b-11e6-8578-9edaf76799d9.JPG)
 ![back side](https://cloud.githubusercontent.com/assets/6320356/16057759/c4864c82-327b-11e6-9a66-5db805c00513.JPG)
