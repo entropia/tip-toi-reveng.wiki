@@ -59,6 +59,12 @@ Changes from previous revision:
 ![front side of PCB](https://cloud.githubusercontent.com/assets/6303021/6306394/88476610-b933-11e4-946e-32baa63ea3ab.jpg)  
 ![back side of PCB](https://cloud.githubusercontent.com/assets/6303021/6306397/94943b5a-b933-11e4-9d2a-180674618de8.jpg)  
 
+# newest revision (pen with mp3 player) (4G)
+
+![front side](https://cloud.githubusercontent.com/assets/6320356/16057760/c486d95e-327b-11e6-8578-9edaf76799d9.JPG)
+![back side](https://cloud.githubusercontent.com/assets/6320356/16057759/c4864c82-327b-11e6-9a66-5db805c00513.JPG)
+![oid sensor](https://cloud.githubusercontent.com/assets/6320356/16057736/ada026dc-327b-11e6-9772-8f47a654c8b7.JPG)
+
 ***
 
 # Component Details
