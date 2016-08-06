@@ -10,7 +10,7 @@ Here you can find information on how to sucessfully print OIDs along with a hard
 * print background and OIDs in two passes, first the background, then the OIDs
 * try bigger dots in your OID graphics
 * avoid any zooming
-* try doubling OID dot size for 600dpi. This can be done by specifying `tttool oid-code -d 600d or -d 1200d`. Alternatively (for example for existing PNG files) you can use this small shell script for achieving this using ImageMagick (by Sven Scholz) (save as double-oid.sh). This will overlay 3 further layers of the OID each shifted by one pixel (one layer right, one down, and one down+right):
+* try doubling OID dot size for 600dpi. This can be done by specifying `tttool -dpi 600 oid-code or tttool -dpi 1200 oid-code`. Alternatively (for example for existing PNG files) you can use this small shell script for achieving this using ImageMagick (by Sven Scholz) (save as double-oid.sh). This will overlay 3 further layers of the OID each shifted by one pixel (one layer right, one down, and one down+right):
 
 ### 
     #!/bin/bash
@@ -33,7 +33,7 @@ Brother
   * Moderate Success with HQ 1200 mode (The HQ 1200 option uses resolution enhancement to achieve a 1'200dpi-like print)
   * Recognition success dropped *after* changing toner cassette
 * Brother MFC-9340CDW as network printer from Mac OS X or Windows 7
-  * Success with 600 dpi and doubled pixel size (`tttool oid-code -d 600d`), printed with Gimp. In Gimp set the resolution manually to 600 dpi for printing. Disable centering. Align picture to the bottom and left. Other alignments may cause the image to be scaled.
+  * Success with 600 dpi and doubled pixel size (`tttool -dpi 600 oid-code`), printed with Gimp. In Gimp set the resolution manually to 600 dpi for printing. Disable centering. Align picture to the bottom and left. Other alignments may cause the image to be scaled.
   * Works on white background and fully saturated red/blue/green backgrounds at least.
   * 1200 dpi (neither plain nor doubled) did not work. 
   * No success printing with Mac OS X Preview. I was unable to set the scaling so that it was printed unscaled at 600 dpi, always resulting in distortion which destroyed the OID patterns.
@@ -87,6 +87,10 @@ HP
   * still trying from Ubuntu
 Graphic-Mode HP-GL/2
     Gimp-Settings: Picture-Settings x&y-Resolution 600dpi; Ignore Page magins  
+* HP LaserJet CP 1025nw
+  * No success yet with pdf printed with mac preview
+  * No success yet from linux
+  * Success with 600dpi (tttool -dpi 600 oid-code) on Mac with gimp, quality setting best, resolution set to 600dpi, no centering, oid only, grayscale, no testing yet with color
     
 Kyocera
 * Kyocera 4551ci 
