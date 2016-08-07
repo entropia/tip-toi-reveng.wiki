@@ -88,9 +88,8 @@ HP
 Graphic-Mode HP-GL/2
     Gimp-Settings: Picture-Settings x&y-Resolution 600dpi; Ignore Page magins  
 * HP LaserJet CP 1025nw
-  * No success yet with pdf printed with mac preview
-  * No success yet from linux
-  * Success with 600dpi (tttool --dpi 600 oid-code) on Mac with gimp, quality setting best, resolution set to 600dpi, no centering, oid only, grayscale, no testing yet with color
+  * No success yet with pdf
+  * Success with kompass example from make magazine with 600dpi (tttool --dpi 600 oid-code) on Mac and Linux with gimp, quality setting best (normal for linux), no centering, oid over images works ok (not over dark parts)
     
 Kyocera
 * Kyocera 4551ci 
