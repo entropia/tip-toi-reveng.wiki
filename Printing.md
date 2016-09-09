@@ -90,7 +90,11 @@ Graphic-Mode HP-GL/2
 * HP LaserJet CP 1025nw
   * No success yet with pdf
   * Success with kompass example from make magazine with 600dpi (tttool --dpi 600 oid-code) on Mac and Linux with gimp, quality setting best (normal for linux), no centering, oid over images works ok (not over dark parts)
-    
+* HP DeskJet 3630
+  * No success
+  * Very rarely works with new "player" TipToi. No at all with the old TipToi.
+  * Tried different `--dpi` and `--pixel-size` without any improvement
+
 Kyocera
 * Kyocera 4551ci 
   * Success: using gimp, (600 dpi)
