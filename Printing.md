@@ -105,6 +105,11 @@ Samsung
   * Success: using gimp, even printing colours and the patterns in one go.
 * [Samsung SCX-4500](http://www.samsung.com/us/support/owners/product/SCX-4500)
   * Success: using [ttaudio](https://github.com/sidiandi/ttaudio/blob/master/README.md)
+* Samsung M2020 Series - Genauer: **Xpress 2026W** oder auch Xpress 2026 (Gekauft: 17.10.2016 für rund 80€
+  * Erfolgreich gedruckt mit folgenden Einstellungen:
+    * Qualität: Hohe Auflösung
+    * Schriftart/Text: Maximal und Haken bei "Gesamten Text schwarz drucken"
+    * Papierart: Archiv --> Da dies recht Dukel wird, lege ich via Photoshop immer eine Weiße Ebene über den Code mit Deckkraft 65%.
 
 Sharp
 * Sharp MX-3610N 
