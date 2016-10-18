@@ -109,6 +109,7 @@ Samsung
   * Erfolgreich gedruckt mit folgenden Einstellungen:
     * Qualität: Hohe Auflösung
     * Schriftart/Text: Maximal und Haken bei "Gesamten Text schwarz drucken"
+    * Kantenhervorhebung: Aktiviert
     * Papierart: Archiv --> Da dies recht Dukel wird, lege ich via Photoshop immer eine Weiße Ebene über den Code mit Deckkraft 65%.
 
 Sharp
