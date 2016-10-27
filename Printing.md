@@ -28,7 +28,7 @@ Here you can find information on how to sucessfully print OIDs along with a hard
 
 
 # Success stories
-Brother
+## Brother
 * Brother DCP-7030 as a network printer (CUPS)
   * Moderate Success with HQ 1200 mode (The HQ 1200 option uses resolution enhancement to achieve a 1'200dpi-like print)
   * Recognition success dropped *after* changing toner cassette
@@ -54,18 +54,18 @@ Brother
 * Brother MFC-L2700DW - Success
 * Brother DCP-585CW - Fail
 
-Canon
+## Canon
 * LBP 1760(e) b/w PCL 5e on Windows 7x64
   * Resolution 1200 dpi , raster
   * all image enhancement/eco features disabled
   * GIMP 2.8
 
-Epson
+## Epson
 * Epson Home XP 322 on Windows 7
   * Success: 600 dpi OID, printed with 'extra fine' settings
   * seems to be the first ink-jet printer with reported success
 
-HP
+## HP
 * HP Color LaserJet Pro MFP M476dw PCL 6
   * Success with High Quality Print Setting (test pdf-page form OIDProducer with sonix 1.5G 600dpi)
   * Very well recognised by the pen (some more codes than 4x4 was recognized
@@ -98,12 +98,12 @@ Graphic-Mode HP-GL/2
   * Very rarely works with new "player" TipToi. No at all with the old TipToi.
   * Tried different `--dpi` and `--pixel-size` without any improvement
 
-Kyocera
+## Kyocera
 * Kyocera 4551ci 
   * Success: using gimp, (600 dpi)
   * bei Bildbearbeitung im Druckersetup "Text schwarz drucken" und "Grautöne mit schwarzen Toner drucken" anhaken
 
-Samsung
+## Samsung
 * Samsung CLP-670 Series PS
   * Success: using gimp, even printing colours and the patterns in one go.
 * [Samsung SCX-4500](http://www.samsung.com/us/support/owners/product/SCX-4500)
@@ -121,11 +121,11 @@ Samsung
     * Unter GRAFIK --> QUALITÄT --> "Hohe Auflösung"
     * Unter GRAFIK --> SCHRIFTART/TEXT --> Haken bei "Gesamten Text schwarz drucken
 
-Sharp
+## Sharp
 * Sharp MX-3610N 
   * Success on windows 7 prof with original Sharp Network driver
 
-Xerox
+## Xerox
 * Xerox WorkCentre (7xxx model)
   * Success with High Quality Print Setting (assume it's 1200 dpi)
   * Very well recognised by the pen
