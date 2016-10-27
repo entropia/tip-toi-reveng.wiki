@@ -46,10 +46,13 @@ Brother
     * Graphics quality: Graphics
     * All other settings default
 * Brother MFC-L2740DW b/w laser as network printer (Windows or Linux with brother drivers)
-  * Resolution 1200 dpi HQ
-  * Graphics quality: Graphics
-  * all image enhancement features disabled
-  * no scaling
+  * Success:
+    * Resolution 1200 dpi HQ
+    * Graphics quality: Graphics
+    * all image enhancement features disabled
+    * no scaling
+* Brother MFC-L2700DW - Success
+* Brother DCP-585CW - Fail
 
 Canon
 * LBP 1760(e) b/w PCL 5e on Windows 7x64
@@ -105,12 +108,18 @@ Samsung
   * Success: using gimp, even printing colours and the patterns in one go.
 * [Samsung SCX-4500](http://www.samsung.com/us/support/owners/product/SCX-4500)
   * Success: using [ttaudio](https://github.com/sidiandi/ttaudio/blob/master/README.md)
-* Samsung M2020 Series - Genauer: [Xpress 2026W](http://amzn.to/2eaWpxc) oder auch Xpress 2026 (Gekauft: 17.10.2016 für rund 80€
-  * Erfolgreich gedruckt mit folgenden Einstellungen:
+* [Samsung M2020 - Xpress 2026W](http://amzn.to/2eaWpxc)
+  * Success:
     * Qualität: Hohe Auflösung
     * Schriftart/Text: Maximal und Haken bei "Gesamten Text schwarz drucken"
     * Kantenhervorhebung: Aktiviert
-    * Papierart: Archiv --> Da dies recht Dukel wird, lege ich via Photoshop immer eine Weiße Ebene über den Code mit Deckkraft 65%.
+    * Papierart: Archiv --> Da dies recht dunkel wird, lege ich via Photoshop immer eine weiße Ebene über den Code mit Deckkraft 65%.
+* Samsung M2020 Series - Xpress 2026W:
+  * Habe ein farbiges Bild mit meinem Tintenstrahldrucker (Brother DCP-585CW - Der kann die Kodierung übrigens _nicht_ drucken) gedruckt. Dann die Kodierung mit dem Samsung-Laserdrucker darübergedruckt.
+  * Das Ergebnis hat überzeugt: Selbst in recht dunklen Bereichen hat der Stift (der neue mit Player) einwandfrei funktioniert.
+  * Meine Druckeinstellungen:
+    * Unter GRAFIK --> QUALITÄT --> "Hohe Auflösung"
+    * Unter GRAFIK --> SCHRIFTART/TEXT --> Haken bei "Gesamten Text schwarz drucken
 
 Sharp
 * Sharp MX-3610N 
