@@ -113,13 +113,9 @@ Graphic-Mode HP-GL/2
     * Qualität: Hohe Auflösung
     * Schriftart/Text: Maximal und Haken bei "Gesamten Text schwarz drucken"
     * Kantenhervorhebung: Aktiviert
-    * Papierart: Archiv --> Da dies recht dunkel wird, lege ich via Photoshop immer eine weiße Ebene über den Code mit Deckkraft 65%.
-* Samsung M2020 Series - Xpress 2026W:
-  * Habe ein farbiges Bild mit meinem Tintenstrahldrucker (Brother DCP-585CW - Der kann die Kodierung übrigens _nicht_ drucken) gedruckt. Dann die Kodierung mit dem Samsung-Laserdrucker darübergedruckt.
-  * Das Ergebnis hat überzeugt: Selbst in recht dunklen Bereichen hat der Stift (der neue mit Player) einwandfrei funktioniert.
-  * Meine Druckeinstellungen:
-    * Unter GRAFIK --> QUALITÄT --> "Hohe Auflösung"
-    * Unter GRAFIK --> SCHRIFTART/TEXT --> Haken bei "Gesamten Text schwarz drucken
+    * Papierart: Archiv --> Da dies recht dunkel wird, lege ich via Photoshop immer eine weiße Ebene über den Code 
+    * Habe ein farbiges Bild mit meinem Tintenstrahldrucker (Brother DCP-585CW - Der kann die Kodierung übrigens _nicht_ drucken) gedruckt.
+    * Das Ergebnis hat überzeugt: Selbst in recht dunklen Bereichen hat der Stift (der neue mit Player) einwandfrei funktioniert.
 
 ## Sharp
 * Sharp MX-3610N 
