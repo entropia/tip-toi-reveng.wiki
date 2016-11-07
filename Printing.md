@@ -122,7 +122,7 @@ Graphic-Mode HP-GL/2
     * Schriftart/Text: Haken bei "Gesamten Text schwarz drucken" (optional)
     * Toner-Sparbetrieb: Aus
     * Helligkeit: Dunkel
-    * Farbbilder kamen aus einem Epson Expression Home XP-445. Normalpapier und Photopapier als Grundlage und danach die OID über den ML 1640 gedruckt. Farbbilder habe ich nicht weiter bearbeitet.
+    * Farbbilder kamen aus einem Epson Expression Home XP-445(kann die OID nicht drucken). Normalpapier und Photopapier als Grundlage und danach die OID über den ML 1640 gedruckt. Farbbilder habe ich nicht weiter bearbeitet. Selbst in dunklen Bereichen hat es gut funktioniert mit dem neuen Stift mit Player.
   * No Success:
     * mit "Samsung Universal Print Driver"
 
