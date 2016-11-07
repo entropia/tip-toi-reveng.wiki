@@ -111,7 +111,7 @@ Graphic-Mode HP-GL/2
 * [Samsung M2020 - Xpress 2026W](http://amzn.to/2eaWpxc)
   * Success:
     * Qualität: Hohe Auflösung
-    * Schriftart/Text: Maximal und Haken bei "Gesamten Text schwarz drucken"
+    * Schriftart/Text: Maximal und Haken bei "Gesamten Text schwarz drucken" (optional)
     * Kantenhervorhebung: Aktiviert
     * Papierart: Archiv --> Da dies recht dunkel wird, lege ich via Photoshop immer eine weiße Ebene über den Code 
     * Habe ein farbiges Bild mit meinem Tintenstrahldrucker (Brother DCP-585CW - Der kann die Kodierung übrigens _nicht_ drucken) gedruckt.
