@@ -116,6 +116,14 @@ Graphic-Mode HP-GL/2
     * Papierart: Archiv --> Da dies recht dunkel wird, lege ich via Photoshop immer eine weiße Ebene über den Code 
     * Habe ein farbiges Bild mit meinem Tintenstrahldrucker (Brother DCP-585CW - Der kann die Kodierung übrigens _nicht_ drucken) gedruckt.
     * Das Ergebnis hat überzeugt: Selbst in recht dunklen Bereichen hat der Stift (der neue mit Player) einwandfrei funktioniert.
+* [Samsung ML 1640](http://www.samsung.com/de/support/model/ML-1640/SEE)
+  * Success:
+    * Qualität: Beste
+    * Schriftart/Text: Haken bei "Gesamten Text schwarz drucken"
+    * Toner-Sparbetrieb: Aus
+    * Helligkeit: Dunkel
+    * Farbbilder kamen aus einem Epson Expression Home XP-445. Normalpapier und Photopapier als Grundlage und danach die OID über den ML 1640 gedruckt. Farbbilder habe ich nicht weiter bearbeitet.
+
 
 ## Sharp
 * Sharp MX-3610N 
