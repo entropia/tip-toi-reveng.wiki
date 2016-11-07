@@ -119,7 +119,7 @@ Graphic-Mode HP-GL/2
 * [Samsung ML 1640](http://www.samsung.com/de/support/model/ML-1640/SEE)
   * Success:
     * Qualität: Beste
-    * Schriftart/Text: Haken bei "Gesamten Text schwarz drucken"
+    * Schriftart/Text: Haken bei "Gesamten Text schwarz drucken" Optional
     * Toner-Sparbetrieb: Aus
     * Helligkeit: Dunkel
     * Farbbilder kamen aus einem Epson Expression Home XP-445. Normalpapier und Photopapier als Grundlage und danach die OID über den ML 1640 gedruckt. Farbbilder habe ich nicht weiter bearbeitet.
