@@ -111,7 +111,7 @@ Graphic-Mode HP-GL/2
 * [Samsung M2020 - Xpress 2026W](http://amzn.to/2eaWpxc)
   * Success:
     * Qualität: Hohe Auflösung
-    * Schriftart/Text: Maximal und Haken bei "Gesamten Text schwarz drucken" (optional)
+    * Schriftart/Text: Maximal und Haken bei "Gesamten Text schwarz drucken" 
     * Kantenhervorhebung: Aktiviert
     * Papierart: Archiv --> Da dies recht dunkel wird, lege ich via Photoshop immer eine weiße Ebene über den Code 
     * Habe ein farbiges Bild mit meinem Tintenstrahldrucker (Brother DCP-585CW - Der kann die Kodierung übrigens _nicht_ drucken) gedruckt.
@@ -119,10 +119,12 @@ Graphic-Mode HP-GL/2
 * [Samsung ML 1640](http://www.samsung.com/de/support/model/ML-1640/SEE)
   * Success:
     * Qualität: Beste
-    * Schriftart/Text: Haken bei "Gesamten Text schwarz drucken" Optional
+    * Schriftart/Text: Haken bei "Gesamten Text schwarz drucken" (optional)
     * Toner-Sparbetrieb: Aus
     * Helligkeit: Dunkel
     * Farbbilder kamen aus einem Epson Expression Home XP-445. Normalpapier und Photopapier als Grundlage und danach die OID über den ML 1640 gedruckt. Farbbilder habe ich nicht weiter bearbeitet.
+  * No Success:
+    * mit "Samsung Universal Print Driver"
 
 
 ## Sharp
