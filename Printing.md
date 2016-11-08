@@ -93,6 +93,9 @@ Graphic-Mode HP-GL/2
 * HP LaserJet CP 1025nw
   * No success yet with pdf
   * Success with kompass example from make magazine with 600dpi (tttool --dpi 600 oid-code) on Mac and Linux with gimp, quality setting best (normal for linux), no centering, oid over images works ok (not over dark parts)
+* HP Laserjet P1005
+  * Ubuntu 14.04: [HPLIP](http://hplipopensource.com/hplip-web/index.html)(3.15.11) did not seem to work (neither PDF nor GIMP)
+  * HP Windows Driver worked fine (600 or 1200 DPI, both produced acceptable results), GIMP was used for printing
 * HP DeskJet 3630
   * No success
   * Very rarely works with new "player" TipToi. No at all with the old TipToi.
