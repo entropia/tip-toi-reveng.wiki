@@ -125,7 +125,12 @@ Graphic-Mode HP-GL/2
     * Farbbilder kamen aus einem Epson Expression Home XP-445(kann die OID nicht drucken). Normalpapier und Photopapier als Grundlage und danach die OID über den ML 1640 gedruckt. Farbbilder habe ich nicht weiter bearbeitet. Selbst in dunklen Bereichen hat es gut funktioniert mit dem neuen Stift mit Player.
   * No Success:
     * mit "Samsung Universal Print Driver"
-
+* Samsung CLX-3180
+  * Success:
+      * Printed with GIMP for Windows
+      * Driver: Samsung CLX-3180 Series Class Driver (Windows)
+      * Worked for 600DPI and 1200DPI
+      * Color-Settings: Black & White
 
 ## Sharp
 * Sharp MX-3610N 
