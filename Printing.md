@@ -55,10 +55,20 @@ Here you can find information on how to sucessfully print OIDs along with a hard
 * Brother DCP-585CW - Fail
 
 ## Canon
-* LBP 1760(e) b/w PCL 5e on Windows 7x64
+* Canon LBP 1760(e) b/w PCL 5e on Windows 7x64
   * Resolution 1200 dpi , raster
   * all image enhancement/eco features disabled
   * GIMP 2.8
+
+* Canon LBP 5050N on Windows 10x64
+  * Success:
+    * OID mit tttool --dpi 1200 --pixel-size 2 --code-dim 100 oid-code
+    * GIMP 2.8 A5 1200dpi
+      * Export als Bitmap
+      * Export als PDF
+    * Bitmap druck über IrVanView
+    * PDF druck über PDF-Exchange-Viewer
+      * Glättungsfunktionen ausgeschaltet
 
 ## Epson
 * Epson Home XP 322 on Windows 7
@@ -105,6 +115,15 @@ Graphic-Mode HP-GL/2
 * Kyocera 4551ci 
   * Success: using gimp, (600 dpi)
   * bei Bildbearbeitung im Druckersetup "Text schwarz drucken" und "Grautöne mit schwarzen Toner drucken" anhaken
+
+## Ricoh
+* Ricoh Afiko MP C4502
+ * Success:
+    * OID mit tttool --dpi 1200 --pixel-size 2 --code-dim 100 oid-code
+    * GIMP 2.8 A5 1200dpi
+      * druck direkt über GIMP
+    * Druckqualität Standrd: Auflösung 600 x 600 dpi
+    * Druckqualität Erweit.: Allen Text schwarz drucken
 
 ## Samsung
 * Samsung CLP-670 Series PS
