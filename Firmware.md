@@ -139,7 +139,7 @@ So obviously the checksums of the testfiles are contained in the firmware.
 
 ### Audio formats
 Supported:  
-OGG, MP3  (with a stereo sound quality at the headphone jack comparable to an MP3 player!)  
+WAV, OGG, MP3  (with a stereo sound quality at the headphone jack comparable to an MP3 player!)  
 
 Not supported:  
 AAC/MP4
