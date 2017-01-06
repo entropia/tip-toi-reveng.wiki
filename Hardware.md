@@ -37,7 +37,10 @@ Changes from previous revision:
   * 10 x 10 mm² body size -> 7 x 7 mm² body size  
   * 0.5 mm pin pitch -> 0.4 mm pin pitch
 
-(please provide images of front and back side)
+![front of PCB](https://raw.githubusercontent.com/Schwoggel/tiptoiB5/master/tiptoi-b5-front1.jpg)
+
+![back of PCB](https://raw.githubusercontent.com/Schwoggel/tiptoiB5/master/tiptoi-b5-back1.jpg)
+
 
 ***
 
