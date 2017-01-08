@@ -40,6 +40,7 @@ Here you can find information on how to sucessfully print OIDs along with a hard
 * Brother MFC-L2700DW b/w laser as a network printer (Mac OS X with brother drivers)
   * This is a relatively affordable (~170 EUR) consumer grade laser printer which seems to work out of the box:
   * 1200 dpi patterns created with default settings in tttool work on white background
+  * best/most reproducible results were obtained with --dpi 1200 and --pixel-size 3 on white background (and only on white background)
   * PNGs were printed from Preview with 100% scaling
   * Relevant printer driver settings:
     * Resolution: 1200 dpi HQ
