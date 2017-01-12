@@ -9,7 +9,7 @@ On this page we collect various ideas regarding this project.
 * Integrate the names of your children into existing books (personalization)
 * Use Tiptoi for visually impaired and blind people ([example](https://www.youtube.com/watch?v=ePE0-U73Ajc))
 * Implement an [interactive treasure hunt](http://mycvs.org/post/110330262976/interactive-treasure-hunt-with-tip-toi-the)
-* Connect the Tiptoi via audio cable with PC and control actions on PC (open websites, control Tiptoi simulator, ...)
+* Connect the Tiptoi via audio cable with a PC for triggering actions on the PC (open websites, control Tiptoi simulator, ...)
 
 # Ideas for [tttool](https://github.com/entropia/tip-toi-reveng)
 * Add a command which integrates the debug output into an existing .gme file. It could be triggered by tipping 5 times on the start icon.
