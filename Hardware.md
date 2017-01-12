@@ -64,9 +64,9 @@ Changes from previous revision:
 
 # Revision R5 (with mp3 player) (4G)
 
-![front side](https://cloud.githubusercontent.com/assets/6320356/16057760/c486d95e-327b-11e6-8578-9edaf76799d9.JPG)
-![back side](https://cloud.githubusercontent.com/assets/6320356/16057759/c4864c82-327b-11e6-9a66-5db805c00513.JPG)
-![oid sensor](https://cloud.githubusercontent.com/assets/6320356/16057736/ada026dc-327b-11e6-9772-8f47a654c8b7.JPG)
+![front side](https://cloud.githubusercontent.com/assets/6303021/21908420/f70e5002-d913-11e6-98eb-a0ccf99ac5a4.jpg)
+![back side](https://cloud.githubusercontent.com/assets/6303021/21908425/f9f543ca-d913-11e6-8f78-c8503731f379.jpg)
+![oid sensor](https://cloud.githubusercontent.com/assets/6303021/21908587/90cad210-d914-11e6-82cf-9ee0fdb7ebb2.jpg)
 
 ***
 
