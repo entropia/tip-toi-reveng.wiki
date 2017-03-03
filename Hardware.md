@@ -83,14 +83,16 @@ The WE signal is clocked with about 7.24 MHz from pin 60 of the main controller.
 
 * Hynix HY27UF084G2B  
 NAND 512 MB (512 Mbit x 8)  
+Package: TSOP-48
 
 * Hynix H27UAG8T2BTR  
 NAND 2 MB (2 Gbit x 8)  
+Package: TSOP-48
 <http://www.farnell.com/datasheets/1641691.pdf>  
 
 * Micron 29F32G08CBACA  
 NAND 32 Gbit (32 Gbit x 8)  
-<http://www.micron.com/parts/nand-flash/mass-storage/mt29f32g08cbacawp>  
+
 
 ## OID 1.5 image decoder
 Sonix SN9P601FG-301  
