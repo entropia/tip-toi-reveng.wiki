@@ -90,6 +90,7 @@ Here you can find information on how to sucessfully print OIDs along with a hard
    * Success: using gimp
 * HP Laserjet 4050 (600dpi) on Windows10, Windows7, Vista, Ubuntu 12.04, Ubuntu 14.04 
    * Success:  Using original HP-Toner, made Problems with cheap Replacement-Toner (drivers like recognized from operating system as network printer)
+* HP LaserJet 4250, black and white, 600 dpi, Linux Debian Jessie with CUPS+Gutenprint v5.2.10 
 * HP Laserjet 5
   * Success on Windows 7 with HP driver
     Printer Settings: 600x600dpi; Enhanced Print Functions ON; Print Optimizer ON; Economy-Mode OFF; REt ON; 
