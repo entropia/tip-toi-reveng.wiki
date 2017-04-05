@@ -112,6 +112,9 @@ Graphic-Mode HP-GL/2
   * No success
   * Very rarely works with new "player" TipToi. No at all with the old TipToi.
   * Tried different `--dpi` and `--pixel-size` without any improvement
+* HP Photosmart 8050
+  * HP Windows Driver for Windows 7
+  * 1200x1200 dpi printed with gimp or openoffice word embedded image
 
 ## Kyocera
 * Kyocera 4551ci 
