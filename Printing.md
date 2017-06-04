@@ -52,6 +52,14 @@ Here you can find information on how to sucessfully print OIDs along with a hard
     * Graphics quality: Graphics
     * all image enhancement features disabled
     * no scaling
+* Brother MFC-L2700DW (network printer, macOS, Brother driver (CUPS))
+  * 1200 dpi created with default `tttool` settings
+  * printed from Preview with 100% scaling
+  * tested on white background 
+  * Relevant printer driver settings:
+    * Resolution: HQ 1200
+    * **Graphics quality: Text** (Graphics did **not** work for me)
+    * Improve Print Output: Improve Toner Fixing (marginally better ?)
 * Brother MFC-L2700DW - Success
 * Brother DCP-585CW - Fail
 
