@@ -41,14 +41,15 @@ Known commands are:
  * `FFF7` (written `$r^=m`): bitwise **xor** to register `$r` the value of `m`
  * `FFF8` (written `Neg($r)`): **negate** register `$r`.
  * `FFF9` (written `$r:=m`): **set** register `$r` to `m` or value of `$m`
- * `FFE0` (written `P()`: **play one** random sample of the media list
- * `FFE1` (written `P()`: **play all** samples of the media list
+ * `FFE0` (written `P*()`: **play one** random sample of the media list
+ * `FFE1` (written `PA*()`: **play all** samples of the media list
  * `FFE8` (written `P(m)`): **play** audio referenced by the **`m`th entry** in the indices list.
- * `FB00` (written `P(b-a)`): **play all** samples from that inclusive **range**. `a` := lowbyte(`m`), `b` := highbyte(`m`)
+ * `FB00` (written `PA(b-a)`): **play all** samples from that inclusive **range**. `a` := lowbyte(`m`), `b` := highbyte(`m`)
  * `FC00` (written `P(b-a)`): **play one** random sample from that inclusive **range**. `a` := lowbyte(`m`), `b` := highbyte(`m`)
  * `FD00` (written `G(m)`): **begin game** `m`.
  * `F8FF` (written `J(m)`): **jump** to script `m`.
  * `FAFF` (written `C`): **cancel game** mode.
+ * `FF00` (written `T($register,123)`): Timer action.
 
 Currently unknown commands are `FE00` and `FF00` (in theory there can be more but these have been seen in the wild, at least). `FE00` seems to have something to do with timers and random numbers.
 
