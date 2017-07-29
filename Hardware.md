@@ -150,6 +150,7 @@ Sonix SNM9S102C2200A (not yet confirmed by IC marking)
 - built-in IR LEDs
 
 <http://www.sonix.com.tw/article-cn-1664-7097>
+[SNM9S102C2200A Spec v1.0 (pdf)](http://www.sonix.com.tw/files/1/5041E7ED1569E91DE050007F0100790E)
 
 ## Encryption IC
 Chomptech ZC90B (in version sold in 2010: ZC90)  
