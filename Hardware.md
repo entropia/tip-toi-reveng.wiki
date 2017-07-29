@@ -99,6 +99,8 @@ Sonix SN9P601FG-301
 LQFP48, crystal/RC, LVD & LDO built in, 2-wire interface V2 data output  
 <http://www.sonix.com.cn/article-tw-1639-6656>  
 
+[Specs of SN9P601FG (pdf)](http://www.sonix.com.tw/files/1/0A752D32E75CAF1AE05012ACA96428EE)
+
 7 test vias next to Sonix SN9P601FG-301:  
 (via 1 = located next to the tip of the pen)  
 Via 1: 3.4 V when powered on; very slowly discharging from about 300 mV after power-off  
