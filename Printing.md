@@ -184,3 +184,10 @@ Graphic-Mode HP-GL/2
   * Success with High Quality Print Setting (assume it's 1200 dpi)
   * Very well recognised by the pen
   * Pattern is "visible" with naked eye
+
+* Xerox WorkCentre 6515
+  * Success:
+    * High quality setting
+    * PDF did not work (output scaled)
+    * PS uploaded to printer via browser worked
+    * Patterns well recognised by the pen
