@@ -152,6 +152,7 @@ Graphic-Mode HP-GL/2
     * Papierart: Archiv --> Da dies recht dunkel wird, lege ich via Photoshop immer eine weiße Ebene über den Code 
     * Habe ein farbiges Bild mit meinem Tintenstrahldrucker (Brother DCP-585CW - Der kann die Kodierung übrigens _nicht_ drucken) gedruckt.
     * Das Ergebnis hat überzeugt: Selbst in recht dunklen Bereichen hat der Stift (der neue mit Player) einwandfrei funktioniert.
+    * Druckeinstellungen gibt es hier als Download: http://tiptoi.as-webstyling.de/download.php
   * Success2 (OS X):
     * Codegenerierung: oid-code [OIDnr] --dpi 1200 --code-dim [Breitemm]x[Höhemm] --pixel-size 3
     * Qualität: Hohe Auflösung, Toner-Sparbetrieb: AUS, Kantenhervorhebung: Maximal
