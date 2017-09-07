@@ -14,7 +14,7 @@
 * [Okteta-Strukturdefinition](https://github.com/sengels/okteta-gme) extends the KDE hex editor Okteta making it capable of showing the structrue of Tiptoi GME files
 * [ttaudio](https://github.com/sidiandi/ttaudio) Ein Tool zum komfortablen Erstellen von gme-Files und Ausdrucken, um mit dem Tiptoi Hörbücher (und auch Musikalben) anhören zu können. 
 
-#Hardware
+# Hardware
 * [Here](http://husmanns.ch/?page_id=7) you can see how to replace a broken speaker.
 * [How to repair a broken Tiptoi speaker](https://www.youtube.com/watch?v=LfQDjs2rB0g) (German)
 * [Tiptoi hardware description] (https://books.google.de/books?id=xr5mqyeBUrQC&pg=PA74&lpg=PA74&dq=tiptoi+firmware&source=bl&ots=_qy1jaiefQ&sig=LtA403-5b3L9GNEampoz7AfBK8I&hl=de&sa=X&ei=2fSvVI3eJMm3PKWHgIgB&ved=0CEAQ6AEwBTgU#v=onepage&q=tiptoi%20firmware&f=false) Excerpt of a book that describes some details fo the Tiptoi hardware. It states the CPU is a ARM9 cpu.
