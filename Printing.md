@@ -32,6 +32,8 @@ Here you can find information on how to sucessfully print OIDs along with a hard
 * Brother DCP-7030 as a network printer (CUPS)
   * Moderate Success with HQ 1200 mode (The HQ 1200 option uses resolution enhancement to achieve a 1'200dpi-like print)
   * Recognition success dropped *after* changing toner cassette
+* Brother HL-2135W (USB / Windows 7)
+  * Parameters --dpi 600 --pixel-size 2 worked perfectly printed on foil to enhance a non-tiptoi product.
 * Brother MFC-9340CDW as network printer from Mac OS X or Windows 7
   * Success with 600 dpi and doubled pixel size (`tttool --dpi 600 oid-code`), printed with Gimp. In Gimp set the resolution manually to 600 dpi for printing. Disable centering. Align picture to the bottom and left. Other alignments may cause the image to be scaled.
   * Works on white background and fully saturated red/blue/green backgrounds at least.
