@@ -62,7 +62,7 @@ Changes from previous revision:
 ![front side of PCB](https://cloud.githubusercontent.com/assets/6303021/6306394/88476610-b933-11e4-946e-32baa63ea3ab.jpg)  
 ![back side of PCB](https://cloud.githubusercontent.com/assets/6303021/6306397/94943b5a-b933-11e4-9d2a-180674618de8.jpg)  
 
-# Revision R5 (with mp3 player) (4G)
+# Revision R5
 
 ![front side](https://cloud.githubusercontent.com/assets/6303021/21908420/f70e5002-d913-11e6-98eb-a0ccf99ac5a4.jpg)
 ![back side](https://cloud.githubusercontent.com/assets/6303021/21908425/f9f543ca-d913-11e6-8f78-c8503731f379.jpg)
