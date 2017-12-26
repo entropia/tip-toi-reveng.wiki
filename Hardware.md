@@ -4,19 +4,19 @@ Here is a list of the hardware revision that have been seen so far. See below fo
 
 <sub>Feature/Revision</sub> | <sub>A4         | <sub>B5           | <sub>B6 (2GB)     | <sub>B6 (4GB)   | <sub>R5 |
 -----------------------|-------------------|-------------------|-------------------|-----------------|-----------------|
-<sub>**Date**          | <sub>2010.3.26    | <sub>2010.11.29   | <sub>2012.2.14    | <sub>2012.2.14  | 2014.8.26 |
-<sub>**PCB Revision**  | <sub>1391A4       | <sub>1391B5       | <sub>1391B6       | <sub>1391B6     | 1742R5 |
-<sub>**PCB thickness** | <sub>0.7 mm       | <sub>?            | <sub>0.8 mm       | <sub>0.8 mm     | ? |
-<sub>**Controller**    | <sub>ZC3201       | <sub>ZC3202N      | <sub>ZC3202N      | <sub>ZC3202N    | ZC3203L |
-<sub>**Quartz**        | <sub>24 MHz       | <sub>?            | <sub>12 MHz       | <sub>12 Mhz     | ? |
-<sub>**Flash size**    | <sub>512 MB       | <sub>512 MB       | <sub>2 GB         | <sub>4 GB       | 4 GB |
-<sub>**Usable flash size** | <sub>464 MB   | <sub>464 MB       | <sub>1.71 GB      | <sub>           | ? |
-<sub>**Flash type**    | <sub>HY27UF084G2B | <sub>HY27UF084G2B | <sub>H27UAG8T2BTR | <sub>MT29F32G08CBACA | ? |
-<sub>**EEPROM**        | <sub>FM24C02B     | <sub>FM24C02B     | <sub>FM24C02B     | <sub>FM24C02B   | ? |
-<sub>**Encryption IC** | <sub>ZC90         | <sub>ZC90         | <sub>ZC90B        | <sub>ZC90B      | ? |
-<sub>**Fuse RT1**      |<sub>no            | <sub>yes          |<sub>yes           | <sub>yes         | ? |
-<sub>**Amplifier**     | <sub>8891UL       |                   | <sub>8891UL       | <sub>8891UL     | ? |
-<sub>**Speaker**       | <sub>8 Ohm, 0.3 W |                   |                   |                 | ? |
+<sub>**Date**          | <sub>2010.3.26    | <sub>2010.11.29   | <sub>2012.2.14    | <sub>2012.2.14  | <sub>2014.8.26 |
+<sub>**PCB Revision**  | <sub>1391A4       | <sub>1391B5       | <sub>1391B6       | <sub>1391B6     | <sub>1742R5 |
+<sub>**PCB thickness** | <sub>0.7 mm       | <sub>?            | <sub>0.8 mm       | <sub>0.8 mm     | <sub>? |
+<sub>**Controller**    | <sub>ZC3201       | <sub>ZC3202N      | <sub>ZC3202N      | <sub>ZC3202N    | <sub>ZC3203L |
+<sub>**Quartz**        | <sub>24 MHz       | <sub>?            | <sub>12 MHz       | <sub>12 Mhz     | <sub>? |
+<sub>**Flash size**    | <sub>512 MB       | <sub>512 MB       | <sub>2 GB         | <sub>4 GB       | <sub>4 GB |
+<sub>**Usable flash size** | <sub>464 MB   | <sub>464 MB       | <sub>1.71 GB      | <sub>           | <sub>? |
+<sub>**Flash type**    | <sub>HY27UF084G2B | <sub>HY27UF084G2B | <sub>H27UAG8T2BTR | <sub>MT29F32G08CBACA | <sub>? |
+<sub>**EEPROM**        | <sub>FM24C02B     | <sub>FM24C02B     | <sub>FM24C02B     | <sub>FM24C02B   | <sub>? |
+<sub>**Encryption IC** | <sub>ZC90         | <sub>ZC90         | <sub>ZC90B        | <sub>ZC90B      | <sub>? |
+<sub>**Fuse RT1**      |<sub>no            | <sub>yes          |<sub>yes           | <sub>yes        | <sub>? |
+<sub>**Amplifier**     | <sub>8891UL       |                   | <sub>8891UL       | <sub>8891UL     | <sub>? |
+<sub>**Speaker**       | <sub>8 Ohm, 0.3 W |                   |                   |                 | <sub>? |
 <sub>**OID Decoder**   | <sub>SN9P601FG-301| <sub>SN9P601FG-301|<sub>SN9P601FG-301 | <sub>SN9P601FG-301   | SN9P701(?) |
 <sub>**S/N**           | <sub>AB......<br> G0......     | <sub>AD......          | <sub>CA......?<br> CC......<br> CD......     | <sub>DC......?<br> DD......?| ? |
 ***
