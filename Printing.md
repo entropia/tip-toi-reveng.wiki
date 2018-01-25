@@ -2,7 +2,7 @@ Here you can find information on how to sucessfully print OIDs along with a hard
 
 # Tips and tricks
 * print in 1200dpi if possible, sometimes 600dpi seem to work, too
-* play around with the quality settings, resolution, contrast
+* play around with the quality settings, resolution, contrast (particularly graphics/image/text quality optimization settings can have a big impact)
 * use different paper
 * try black-and-white versus color prints
 * try to lighten up your picture
