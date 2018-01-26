@@ -171,6 +171,22 @@ Graphic-Mode HP-GL/2
     * Farbbilder kamen aus einem Epson Expression Home XP-445(kann die OID nicht drucken). Normalpapier und Photopapier als Grundlage und danach die OID über den ML 1640 gedruckt. Farbbilder habe ich nicht weiter bearbeitet. Selbst in dunklen Bereichen hat es gut funktioniert mit dem neuen Stift mit Player.
   * No Success:
     * mit "Samsung Universal Print Driver"
+
+* [Samsung Xpress SL-M2835DW](https://support.hp.com/us-en/product/Samsung-Xpress-SL-M2835-Laser-Printer-series/16462889/model/16462891)
+  * Success
+    * Ravensburger 00700 (tiptoi v2)
+    * macOS 10.12.6, using [ttmp32gme v 0.22](https://github.com/thawn/ttmp32gme) , printing with Firefox 58.0 (Chromium 62.03 did not work)
+      
+    * ``tttool --dpi 1200 --pixel-size 3  --code-dim 24 oid-code 2065``
+    * Driver: 
+        * M283x Series Print Driver for Mac OS V1.03.00
+        * Easy Printer Manager V1.03.38   
+    * Quality settings (Easy Printer Manager): 
+      * Eco mode = Off
+      * Resolution = Standard
+      * Clear Text = Minimum
+      * Print density = 0
+
 * Samsung CLX-3180
   * Success:
       * Printed with GIMP for Windows
