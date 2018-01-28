@@ -38,14 +38,14 @@ It is currently unknown what `MT` in some of the file names stands for (maybe th
 # .tiptoi.log
 There's a hidden file on the pen which indicates the language of the stick. Here is the content of that file:
 
-    00000000  XX XX XX XX XX XX XX XX  ff ff ff ff ff ff ff ff  |XXXXXXXX........|
+    00000000  41 42 31 32 33 34 35 36  ff ff ff ff ff ff ff ff  |AB123456........|
     00000010  4e 30 30 33 38 00 00 00  00 00 ff ff ff ff ff ff  |N0038...........|
     00000020  47 45 52 4d 41 4e 00 00  00 00 ff ff ff ff ff ff  |GERMAN..........|
     00000030  33 32 30 32 4e 00 00 00  00 00 ff ff ff ff ff ff  |3202N...........|
 
 This file consists of four "lines":
 
-* the serial number of the pen (has been replaced by XX in this example).
+* the serial number of the pen (has been replaced by AB123456 in this example).
 * firmware version (a string that can be found in the firmware update files as well.)  This is updated on every boot of the pen.
 * the language of the pen's firmware
 * the processor name
