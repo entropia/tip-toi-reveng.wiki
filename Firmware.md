@@ -64,7 +64,7 @@ Clearly the first character corresponds to the language except for the German fi
 
 For the ZC3201 based devices the current firmware is v136 (last check 2015-02-06).
 
-#How to switch the language of the pen
+# How to switch the language of the pen
 * swap the number of the desired language with the number of the current language in `LanguageInfo.txt`. If the file is missing you can create one yourself, see above for the format
 * place the update file of the new language on the pen (the correct filename is to be found in `LanguageInfo.txt`) 
 * boot pen. It will tell you (in the new language) that is updating, then reboot
