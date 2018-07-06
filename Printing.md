@@ -126,6 +126,10 @@ Graphic-Mode HP-GL/2
   * Succcess
   * HP Windows Driver for Windows 7
   * 1200x1200 dpi printed with gimp or openoffice writer embedded image
+* HP Color Laserjet 1600 (600 dpi printer)
+  * Linux with CUPS, foo2hp driver
+  * No success with 2x2 pixel PNG images, very poor detection with 4x4 images
+  * Success with SVG vector images that are converted to PDF with rsvg-convert.
 
 ## Kyocera
 * Kyocera 4551ci 
