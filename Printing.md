@@ -1,5 +1,7 @@
 Here you can find information on how to sucessfully print OIDs along with a hardware compatibility list.
 
+A good starting point to test whether the problem is your handling of the oids or the printer itself is to print the [test PDF from Ravensburger](https://www.tiptoi.com/content/wcm/mediadata/tiptoicode_Navigationsleiste.pdf).
+
 # Tips and tricks
 * print in 1200dpi if possible, sometimes 600dpi seem to work, too
 * play around with the quality settings, resolution, contrast (particularly graphics/image/text quality optimization settings can have a big impact)
