@@ -1,7 +1,7 @@
 ## Welcome to the Tip-Toi-Reveng Wiki!
 
 Please select one of the categories on the right and feel invited to contribute and extend this knowledge. 
-If you have any more information about this amazing pen you like to share, we appreciate if you send an email. Please write to <mailto:tiptoi@lists.nomeata.de>.
+If you have any more information about this amazing pen you like to share, we appreciate if you send an email. Please write to <tiptoi@lists.nomeata.de>.
 
 
 **IMPORTANT:**  
