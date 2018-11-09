@@ -174,6 +174,10 @@ first: pin 4, second: pin 7
 8891UL  
 1.0 Watt
 
+## Speaker
+similar to Kingstate KDMG20008  
+(see for example https://ch.farnell.com/kingstate/kdmg20008/lautsprecher-micro/dp/1502730?Ntt=1502730)
+
 ## Quartz
 12.000 MHz
 
