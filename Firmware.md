@@ -34,6 +34,41 @@ Upto now these have been identified/found on the Ravensburger site.
 
 It is currently unknown what `MT` in some of the file names stands for (maybe there are different hardware revisions that need a slightly different firmware; current suspicion is that the MT firmware supports Micron Technology flash memory for the 4 GB version of the pen). The `3202` is the short name of the main processor Chomptech ZC3202N.
 
+# URLs
+The (current) firmware images can downloaded here, there's no known location for previous firmware files:
+   * German: https://www.tiptoi.com/de/start/anleitung-haendischer-download/aktualisierung-der-firmware/index.html
+   * Italian: https://www.ravensburger.com/it/tiptoi/download/index.html
+   * Dutch: https://www.ravensburger.com/nl/tiptoi/tiptoi-downloads/index.html
+   * Russian: https://www.ravensburger.com/ru/%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8/index.html
+   * French: https://www.ravensburger.com/fr/tiptoi/tiptoi-t%C3%A9l%C3%A9chargements/index.html
+
+Deep links (for 1st generation pen):
+* http://static.tiptoi.com/db/firmware/update encrypt normal freq.upd
+* http://static.tiptoi.com/db/firmware/update encrypt normal freq.upd
+* http://static.tiptoi.com/db/firmware/update encrypt normal freq.upd
+* http://static.tiptoi.com/db/firmware/update encrypt normal freq.upd
+* http://static.tiptoi.com/db/firmware/update encrypt normal freq.upd
+
+Deep links (for 2nd generation pen):
+* http://static.tiptoi.com/db/firmware/Update3202_dl.upd
+* http://static.tiptoi.com/db/firmware/Update3202_fr.upd
+* http://static.tiptoi.com/db/firmware/Update3202_it.upd
+* http://static.tiptoi.com/db/firmware/Update3202_nl.upd
+
+Deep links (for 2nd generation pen with MT chip):
+* http://static.tiptoi.com/db/firmware/update3202MT.upd
+* http://static.tiptoi.com/db/firmware/Update3202MT_fr.upd
+* http://static.tiptoi.com/db/firmware/Update3202MT_it.upd
+* http://static.tiptoi.com/db/firmware/Update3202MT_nl.upd
+* http://static.tiptoi.com/db/firmware/Update3202MT_ru.upd
+
+Deep links (for 3rd generation pen with audio player):
+* http://static.tiptoi.com/db/firmware/Update3203L.upd
+* http://static.tiptoi.com/db/firmware/Update3203L_fr.upd
+* http://static.tiptoi.com/db/firmware/Update3203L_it.upd
+* http://static.tiptoi.com/db/firmware/Update3203L_nl.upd
+* http://static.tiptoi.com/db/firmware/Update3203L_ru.upd
+
 
 # .tiptoi.log
 There's a hidden file on the pen which indicates the language of the stick. Here is the content of that file:
