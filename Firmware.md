@@ -104,7 +104,7 @@ For the ZC3203L bases devices the current firmware is "2G0042 (for Germany).
 You can check the version of an upd file by looking at the end of the file using a hex editor or the "strings" tool on Linux. There a string that looks like "ANYKA_IDRAV2G0042". The right part after "RAV" is the firmware version.
 
 # How to switch the language of the pen
-* swap the number of the desired language with the number of the current language in `LanguageInfo.txt`. If the file is missing you can create one yourself, see above for the format
+* swap the number in the first column of the desired language with the number of the current language in `LanguageInfo.txt` (see above). If the file is missing you can create one yourself, see above for the format
 * place the update file of the new language on the pen (the correct filename is to be found in `LanguageInfo.txt`) 
 * boot pen. It will tell you (in the new language) that is updating, then reboot
 
