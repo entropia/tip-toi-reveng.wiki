@@ -43,11 +43,11 @@ The (current) firmware images can downloaded here, there's no known location for
    * French: https://www.ravensburger.com/fr/tiptoi/tiptoi-t%C3%A9l%C3%A9chargements/index.html
 
 Deep links (for 1st generation pen):
-* http://static.tiptoi.com/db/firmware/update encrypt normal freq.upd
-* http://static.tiptoi.com/db/firmware/update encrypt normal freq.upd
-* http://static.tiptoi.com/db/firmware/update encrypt normal freq.upd
-* http://static.tiptoi.com/db/firmware/update encrypt normal freq.upd
-* http://static.tiptoi.com/db/firmware/update encrypt normal freq.upd
+* [http://static.tiptoi.com/db/firmware/update encrypt normal freq.upd](http://static.tiptoi.com/db/firmware/update encrypt normal freq.upd)
+* [http://static.tiptoi.com/db/firmware/update encrypt normal freq.upd]
+* [http://static.tiptoi.com/db/firmware/update encrypt normal freq.upd]
+* [http://static.tiptoi.com/db/firmware/update encrypt normal freq.upd]
+* [http://static.tiptoi.com/db/firmware/update encrypt normal freq.upd]
 
 Deep links (for 2nd generation pen):
 * http://static.tiptoi.com/db/firmware/Update3202_dl.upd
