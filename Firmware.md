@@ -32,7 +32,7 @@ Upto now these have been identified/found on the Ravensburger site.
 * for Russia
     * Update3202MT_ru.upd
 
-It is currently unknown what `MT` in some of the file names stands for (maybe there are different hardware revisions that need a slightly different firmware; current suspicion is that the MT firmware supports Micron Technology flash memory for the 4 GB version of the pen). The `3202` is the short name of the main processor Chomptech ZC3202N.
+It is currently unknown what `MT` in some of the file names refers to (maybe there are different hardware revisions that need a slightly different firmware; current suspicion is that the MT firmware supports Micron Technology flash memory for the 4 GB version of the pen). The `3202` is the short name of the main processor Chomptech ZC3202N. The new pen with the audio player is probably the ZC3203.
 
 # URLs
 The (current) firmware images can downloaded here, there's no known location for previous firmware files:
@@ -97,7 +97,11 @@ The firmware version string seems to consist of maximum 10 characters. Current f
 
 Clearly the first character corresponds to the language except for the German firmware (Maybe the reason for this is Germany was the first market and they added that naming scheme after the introduction on the German market). The 'N' in the German firmware could refer to the Chomptech processor being called ZC3202N.
 
-For the ZC3201 based devices the current firmware is v136 (last check 2015-02-06).
+For the ZC3201 based devices the current firmware is v136 (last check 2018-11-13).
+
+For the ZC3203L bases devices the current firmware is "2G0042 (for Germany).
+
+You can check the version of an upd file by looking at the end of the file using a hex editor or the "strings" tool on Linux. There a string that looks like "ANYKA_IDRAV2G0042". The right part after "RAV" is the firmware version.
 
 # How to switch the language of the pen
 * swap the number of the desired language with the number of the current language in `LanguageInfo.txt`. If the file is missing you can create one yourself, see above for the format
@@ -112,7 +116,7 @@ The pen can run in several modes:
 * usb storage boot mode (flash firmware)
 
 ## Test mode
-Hold the volume-down button while pressing the power-on button to enter this mode (with the new Player Stick you might want to hold the skip-backwards button while pressing the power-on button to do so). The pen must not be connected via USB!
+Hold the volume-down button while pressing the power-on button to enter this mode (with the new Player pen you might want to hold the skip-backwards button while pressing the power-on button to do so). The pen must not be connected via USB!
 
 When entering that mode you first hear (in chinese) "Testmode" ("Toshe mo she"), "Start test of program" ("Cashe toshe ton tjio") followed by "Program test pass" ("ton tjio toshe dchin tao") or "Program test fail" ("ton tjio toshe she by"). You can now run some tests by pressing "+". Each press leads to the next test (in the order described here) being started:
    * "Start test of the tip of the pen" ("cashe toshe beat ho") followed by "Test of the tip of the pen passed" ("beat ho toshe dchin tao") or "Communication to the tip of the pen failed" ("beat ho toshe she by")
@@ -126,7 +130,7 @@ Instead of pressing "+" you can also press "-" to start these tests in order:
 
 In test mode you cannot change the volume or stop playback of test samples.
 
-New pens contain two dirs containing some test data (or results?):
+New pens have two dirs containing some test data (or results?):
 
     5196  1048576 Apr 13  2010 TestFile/Test1.bin
     5197  1048576 Apr 13  2010 TestFile/Test2.bin
@@ -138,7 +142,7 @@ New pens contain two dirs containing some test data (or results?):
 
 The files in the `TestFile` dir are 1MB in size. Their format is probably random data but their checksum seems to be contained in the firmware (see below). The `.wav` file is a test tone sample. If you remove those files they will be gone forever so better backup them. Who knows what they'll be good for in future?
 
-When the tests are run the pen is unresponsive for some time (it even cannot be powered off). Just wait some time and it will come back to normal. The test results will be written in to a file called `Prodtest.txt`. It will be recreated everytime the test is run. It starts with the byte 0x01 followed by one or more lines with the test results. Every line always ends in 0x0d 0x0a (Carriage Return and Linefeed). Content:
+When the tests are run the pen is unresponsive for some time (it cannot even be powered off). Just wait some time and it will come back to normal. The test results will be written in to a file called `Prodtest.txt`. It will be recreated every time the test is run. It starts with the byte 0x01 followed by one or more lines with the test results. Every line always ends in 0x0d 0x0a (Carriage Return and Linefeed). Content:
 
     <0x01>The Program File's checksum=0X62fa5e0<0x0d><0x0a>
     The Test1.bin File's checksum=0X51df7b1,checksum right!<0x0d><0x0a>
