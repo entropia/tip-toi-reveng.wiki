@@ -1,3 +1,6 @@
+# WARNING
+Always bear in mind that playing with the firmware and related files can lead to a broken pen. Currently there's no known way to revive such a pen. You have been warned!
+
 # Firmware updates
 Firmware updates are done by placing .upd files on the pen. There's a file called `LanguageInfo.txt` or `LanguageInfoMT.txt` (depending on the running firmware) on the pen which is supposed to define the names of the update files that the pen is looking for. The file contains a list like this:
 
