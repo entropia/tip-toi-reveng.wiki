@@ -35,7 +35,7 @@ Upto now these have been identified/found on the Ravensburger site.
 * for Russia
     * Update3202MT_ru.upd
 
-It is currently unknown what `MT` in some of the file names refers to (maybe there are different hardware revisions that need a slightly different firmware; current suspicion is that the MT firmware supports Micron Technology flash memory for the 4 GB version of the pen). The `3202` is the short name of the main processor Chomptech ZC3202N. The new pen with the audio player is probably the ZC3203.
+It is currently unknown what `MT` in some of the file names refers to (maybe there are different hardware revisions that need a slightly different firmware; current suspicion is that the MT firmware supports Micron Technology flash memory for the 4 GB version of the pen). The `3202` is the short name of the main processor Chomptech ZC3202N. The new pen with the audio player is probably the ZC3203L.
 
 # URLs
 The (current) firmware images can downloaded here, there's no known location for previous firmware files:
