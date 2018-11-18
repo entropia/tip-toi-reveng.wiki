@@ -2,7 +2,7 @@
 
 Here is a list of the hardware revision that have been seen so far. See below for the [component details](https://github.com/entropia/tip-toi-reveng/wiki/Hardware#component-details).
 
-<sub>Feature/Revision</sub> | <sub>[A4](#revision-a4)         | <sub>[B5](#revision-b5)           | <sub>[B6 (2 GB)](#revision-b6-2-gb)     | <sub>[B6 (4 GB)](#revision-b6-4-gb)   | <sub>[R5](#revision-r5) |
+<sub>Feature/Revision</sub> | <sub>[A4](#revision-a4)         | <sub>[B5](#revision-b5)           | <sub>[B6 (2 GB)](#revision-b6-2-gb)     | <sub>[B6 (4 GB)](#revision-b6-4-gb)   | <sub>[R5](#revision-r5) (with player)|
 -----------------------|-------------------|-------------------|-------------------|-----------------|-----------------|
 <sub>**Date**          | <sub>2010.3.26    | <sub>2010.11.29   | <sub>2012.2.14    | <sub>2012.2.14  | <sub>2014.8.26 |
 <sub>**PCB Revision**  | <sub>1391A4       | <sub>1391B5       | <sub>1391B6       | <sub>1391B6     | <sub>1742R5 |
