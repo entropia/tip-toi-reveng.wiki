@@ -3,6 +3,8 @@ The GME file format
 
 This is the result of reverse engineering (i.e. staring at hex codes for a long time), and might not always be accurate. Also, it is not complete; see the TODO list in [README.md](https://github.com/entropia/tip-toi-reveng/blob/master/README.md).
 
+The file format is also described in [GME-Format.md](https://github.com/entropia/tip-toi-reveng/blob/master/GME-Format.md). Unfortunately the information there tends to diverge from the information maintained here.
+
 The file format consists of these parts
  * a [[header|GME Header]], with offsets into
  * the data area, which includes the [[play scripts|GME Play script]], the [[games|GME Games]], the  [[audio files|GME Media file table]] and other stuff, and finally
