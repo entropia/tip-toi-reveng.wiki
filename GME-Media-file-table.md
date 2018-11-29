@@ -11,7 +11,6 @@ The media files themselves are encrypted using a simple scheme, using a magic XO
 
 The magic XOR value can be found by finding the number which makes the first 4 bytes of the first media file read `OggS` or `RIFF`.
 
-In the header at position `0x001c` there is raw XOR value that is used by the firmware to deduct the real XOR value. It might use some algorithm or a lookup table for that. For all seen TipToi gme files same raw XOR value here leads to same real XOR value. As of now ~55 different combinations have been identified by looking at exisiting gme files.
+In the header at position `0x001c` there is raw XOR value that is used by the firmware to deduct the real XOR value. It might use some algorithm or a lookup table for that. For all seen TipToi gme files same raw XOR value here leads to same real XOR value. As of now ~55 different combinations have been identified by looking at existing gme files.
 
-The purpose of the [[additional media file table|GME media file table]] is unknown, and so far it has been
-equal to the main audio table in all instances.
+The purpose of the [[additional media file table|GME media file table]] is unknown, and so far it has been equal to the main audio table in all instances. Maybe the [[media flag table|GME media flag table]] is applied only for one of those two.
