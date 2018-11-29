@@ -14,7 +14,7 @@ The header begins with these 8 32-bit numbers, listed with their offset:
  * Next is a 8 digit date string (`20111024`). The date string seems optional with one condition: if a language string follows the date must consist of at least one ASCII number.
  * Next is an optional language string. Currently known: `GERMAN`, `DUTCH`, `FRENCH`, `ITALIAN`, `RUSSIA`. If the language string is provided it must match the language of the firmware that is running on the pen (it is unclear where is is checked; the file .tiptoi.log is NOT taken into account here!) or the pen will ignore it. If the language is missing any TipToi pen will accept the file. The pen reads no more than 6 characters of the language string.
  * Next there is sequence of zeros up to and including to position 0x5f.
- * `0x0060`: 32bit offset to an [[additional media file table|GME Additional media file table]]
+ * `0x0060`: 32bit offset to an [[additional media file table|GME media file table]]
  * `0x0071`: 32bit offset to the [[playlistlist|GME Playlistlist]] for the the power-on sound (played, when the product is recognized. If 0, no sound is played.)
 
 The following entries might exist only from Version 2.10.0901 on:
