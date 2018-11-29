@@ -16,4 +16,4 @@ Only one "normal" register...
     (skipping 502 lines)
     0x000431E0: 00 01 00 00 00 01 00 00 00
 
-In "Die verrueckte Weltreise" this semms to be a list of (number of mediafiles - 1) 32bit values (0 or 1).
+In "Die verrueckte Weltreise" this seems to be a list of (_number of mediafiles_ - 1) 32bit values (0 or 1).
