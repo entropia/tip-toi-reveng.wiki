@@ -2,7 +2,7 @@ The media file table consists of pairs of offsets and length (both 32bit).
 There seems to be no explicit definition of the number of records in this list,
 so we simply look until either
  * the first media content referenced in the list begins,
- * or the [[additional media file table|GME Additional media file table]] appears, which is then followed by the first
+ * or the [[additional media file table|GME media file table]] appears, which is then followed by the first
    media content.
 
 The media files themselves are encrypted using a simple scheme, using a magic XOR value (`x`):
