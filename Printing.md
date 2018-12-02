@@ -26,8 +26,7 @@ Here you can find information on how to sucessfully print OIDs along with a hard
           -composite $FILE -geometry +0+1 -composite $OUTPUT
        shift
      done
-
-
+* When printing SVG-Based OID, try different browsers and applications. Firefox seems to work well.
 
 # Success stories
 ## Brother
