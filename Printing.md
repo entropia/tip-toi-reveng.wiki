@@ -131,6 +131,11 @@ Graphic-Mode HP-GL/2
   * Linux with CUPS, foo2hp driver
   * No success with 2x2 pixel PNG images, very poor detection with 4x4 images
   * Success with SVG vector images that are converted to PDF with rsvg-convert.
+* HP Laserjet 1010
+  * Linux with Cups, HP LaserJet 1010 Foomatic/pxl1010 driver
+  * No success with Cups, HP LaserJet 1010, hpcups 3.16.3 driver
+  * Printing SVGs using Firefox/Windows. Also printing to pfd and then to the printer.
+
 
 ## Kyocera
 * Kyocera 4551ci 
