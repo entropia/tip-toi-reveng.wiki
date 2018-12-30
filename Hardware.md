@@ -2,8 +2,10 @@
 
 Here is a list of the hardware revision that have been seen so far. See below for the [component details](https://github.com/entropia/tip-toi-reveng/wiki/Hardware#component-details).
 
-<sub>Feature/Revision</sub> | <sub>[A4](#revision-a4)         | <sub>[B5](#revision-b5)           | <sub>[B6 (2 GB)](#revision-b6-2-gb)     | <sub>[B6 (4 GB)](#revision-b6-4-gb)   | <sub>[R5](#revision-r5) (with player)| <sub>[R1 (with microphone, but without player)](#revision-r1-with-microphone-4-gb) |
+<sub>Feature/Revision</sub> | <sub>[A4](#revision-a4)         | <sub>[B5](#revision-b5)           | <sub>[B6 (2 GB)](#revision-b6-2-gb)     | <sub>[B6 (4 GB)](#revision-b6-4-gb)   | <sub>[R5](#revision-r5)| <sub>[R1](#revision-r1)|
 -----------------------|-------------------|-------------------|-------------------|-----------------|-----------------|------------------|
+<sub>**Media player**  | <sub>no           | <sub>no           | <sub>no           | <sub>no         | <sub>yes       | <sub>no       |
+<sub>**Microphone**    | <sub>no           | <sub>no           | <sub>no           | <sub>no         | <sub>no        | <sub>yes      |
 <sub>**Date**          | <sub>2010.3.26    | <sub>2010.11.29   | <sub>2012.2.14    | <sub>2012.2.14  | <sub>2014.8.26  | <sub>2018.2.7 |
 <sub>**PCB Revision**  | <sub>1391A4       | <sub>1391B5       | <sub>1391B6       | <sub>1391B6     | <sub>1742R5     | <sub>2182R1 |
 <sub>**PCB thickness** | <sub>0.7 mm       | <sub>?            | <sub>0.8 mm       | <sub>0.8 mm     | <sub>?          | <sub>? |
@@ -32,7 +34,8 @@ This is the first version which was available on the market.
 ***
 
 # Revision B5
-Changes from previous revision:
+
+Most important changes from previous revision:
 * improved controller ZC3202N instead of ZC3201  
   * 10 x 10 mm² body size -> 7 x 7 mm² body size  
   * 0.5 mm pin pitch -> 0.4 mm pin pitch
@@ -45,7 +48,8 @@ Changes from previous revision:
 ***
 
 # Revision B6 (2 GB)
-Changes from previous revision:
+
+Most important changes from previous revision:
 * larger flash memory (2 GB instead of 512 MB)
 * new version of encryption IC (ZC90B instead of ZC90)
 
@@ -57,19 +61,34 @@ Changes from previous revision:
 
 # Revision B6 (4 GB)
 
+Most important changes from previous revision:
 * larger flash memory (4 GB instead of 2 GB)
 
 ![front side of PCB](https://cloud.githubusercontent.com/assets/6303021/6306394/88476610-b933-11e4-946e-32baa63ea3ab.jpg)  
 ![back side of PCB](https://cloud.githubusercontent.com/assets/6303021/6306397/94943b5a-b933-11e4-9d2a-180674618de8.jpg)  
 
+
+***
+
 # Revision R5
+
+Most important changes from previous revision:
+* media player
+* ZC3203L instead of ZC3202N
 
 ![front side](https://cloud.githubusercontent.com/assets/6303021/21908420/f70e5002-d913-11e6-98eb-a0ccf99ac5a4.jpg)
 ![back side](https://cloud.githubusercontent.com/assets/6303021/21908425/f9f543ca-d913-11e6-8f78-c8503731f379.jpg)
 ![oid sensor](https://cloud.githubusercontent.com/assets/6303021/21908587/90cad210-d914-11e6-82cf-9ee0fdb7ebb2.jpg)
 
+
+***
+
+
 # Revision R1 (with microphone, 4 GB)
 
+Most important changes from previous revision:
+* microphone added
+* no media player anymore
 
 ![front side](https://user-images.githubusercontent.com/23215444/48795822-3cc21200-ecfe-11e8-8099-61b06213608f.jpg)
 ![back side](https://user-images.githubusercontent.com/23215444/48795827-3f246c00-ecfe-11e8-9c99-b790da7749a3.jpg)
