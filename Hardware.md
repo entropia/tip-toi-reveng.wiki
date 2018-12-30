@@ -84,7 +84,7 @@ Most important changes from previous revision:
 ***
 
 
-# Revision R1 (with microphone, 4 GB)
+# Revision R1
 
 Most important changes from previous revision:
 * microphone added
