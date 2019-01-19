@@ -14,7 +14,7 @@ Here is a list of the hardware revision that have been seen so far. See below fo
 <sub>**Flash size**    | <sub>512 MB       | <sub>512 MB       | <sub>2 GB         | <sub>4 GB       | <sub>4 GB       | <sub>4 GB |
 <sub>**Usable flash size** | <sub>464 MB   | <sub>464 MB       | <sub>1.71 GB      | <sub>           | <sub>?          | <sub>3.878 GB |
 <sub>**Flash type**    | <sub>HY27UF084G2B | <sub>HY27UF084G2B | <sub>H27UAG8T2BTR | <sub>MT29F32G08CBACA | <sub>H27UBG8T2CTR     | <sub>29F32G08CBADA |
-<sub>**EEPROM**        | <sub>FM24C02B     | <sub>FM24C02B     | <sub>FM24C02B     | <sub>FM24C02B   | <sub>?          | <sub>? |
+<sub>**EEPROM**        | <sub>FM24C02B     | <sub>FM24C02B     | <sub>FM24C02B     | <sub>FM24C02B   | <sub>FM24C02B          | <sub>? |
 <sub>**Encryption IC** | <sub>ZC90         | <sub>ZC90         | <sub>ZC90B        | <sub>ZC90B      | <sub>?          | <sub>? |
 <sub>**Fuse RT1**      |<sub>no            | <sub>yes          |<sub>yes           | <sub>yes        | <sub>?          | <sub>? |
 <sub>**Amplifier**     | <sub>8891UL       |                   | <sub>8891UL       | <sub>8891UL     | <sub>?          | <sub>? |
