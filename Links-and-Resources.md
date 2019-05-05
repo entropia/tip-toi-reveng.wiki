@@ -18,7 +18,7 @@
 # Hardware
 * [Here](http://husmanns.ch/?page_id=7) you can see how to replace a broken speaker.
 * [How to repair a broken Tiptoi speaker](https://www.youtube.com/watch?v=LfQDjs2rB0g) (German)
-* [Tiptoi hardware description] (https://books.google.de/books?id=xr5mqyeBUrQC&pg=PA74&lpg=PA74&dq=tiptoi+firmware&source=bl&ots=_qy1jaiefQ&sig=LtA403-5b3L9GNEampoz7AfBK8I&hl=de&sa=X&ei=2fSvVI3eJMm3PKWHgIgB&ved=0CEAQ6AEwBTgU#v=onepage&q=tiptoi%20firmware&f=false) Excerpt of a book that describes some details fo the Tiptoi hardware. It states the CPU is a ARM9 cpu.
+* [Tiptoi hardware description] (https://books.google.de/books?id=xr5mqyeBUrQC&pg=PA74&lpg=PA74&dq=tiptoi+firmware&source=bl&ots=_qy1jaiefQ&sig=LtA403-5b3L9GNEampoz7AfBK8I&hl=de&sa=X&ei=2fSvVI3eJMm3PKWHgIgB&ved=0CEAQ6AEwBTgU#v=onepage&q=tiptoi%20firmware&f=false) Excerpt of a book that describes some details for the Tiptoi hardware. It states the CPU type is a ARM9.
 * a suitable replacement speaker is offered by Conrad: [Miniaturlautsprecher Geräusch-Entwicklung: 89 ± 3 dB 8 Ω Nennbelastbarkeit: 0.5 W 560 Hz ± 20 % Inhalt: 1 St., Bestell-Nr. 716777 - 62](http://www.conrad.de/ce/de/product/716777/Miniaturlautsprecher-Geraeusch-Entwicklung-89-3-dB-8-Nennbelastbarkeit-05-W-560-Hz-20-Inhalt-1-St?ref=searchDetail) 
 
 # Others
