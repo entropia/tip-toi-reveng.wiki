@@ -1,6 +1,7 @@
 # Media
 * [Radio interview with tttool author Joachim Breitner](http://www.joachim-breitner.de/various/20150130_12h20_TipToi.mp3) (German)
-* [Podcast interview with tttool author Joachim Breitner](http://www.math.kit.edu/ianm4/seite/ma-papierrechner/de) (German)* [Ravensburger's Youtube channel](https://www.youtube.com/watch?v=QwaXRq15n0I&list=PLC019CA07E3373B69)  showing a lot of Tiptoi products in action
+* [Podcast interview with tttool author Joachim Breitner](http://www.math.kit.edu/ianm4/seite/ma-papierrechner/de) (German)
+* [Ravensburger's Youtube channel](https://www.youtube.com/watch?v=QwaXRq15n0I&list=PLC019CA07E3373B69)  showing a lot of Tiptoi products in action
 * [Interview with Tiptoi game author Marco Teubner](https://www.youtube.com/watch?v=ME9uszUCeP4#t=7m54s) (German)
 * [Tierfiguren by Pronwan](http://youtu.be/Yic57Y9VORA) showing self-made Tiptoi animal figurines. Also shows a way to implement randomness in games
 * [Printing tutorial by Pronwan](https://www.youtube.com/watch?v=4AjvjFM8GzM) (German with English subtitles)
@@ -20,7 +21,7 @@
 * [Tiptoi hardware description] (https://books.google.de/books?id=xr5mqyeBUrQC&pg=PA74&lpg=PA74&dq=tiptoi+firmware&source=bl&ots=_qy1jaiefQ&sig=LtA403-5b3L9GNEampoz7AfBK8I&hl=de&sa=X&ei=2fSvVI3eJMm3PKWHgIgB&ved=0CEAQ6AEwBTgU#v=onepage&q=tiptoi%20firmware&f=false) Excerpt of a book that describes some details fo the Tiptoi hardware. It states the CPU is a ARM9 cpu.
 * a suitable replacement speaker is offered by Conrad: [Miniaturlautsprecher Geräusch-Entwicklung: 89 ± 3 dB 8 Ω Nennbelastbarkeit: 0.5 W 560 Hz ± 20 % Inhalt: 1 St., Bestell-Nr. 716777 - 62](http://www.conrad.de/ce/de/product/716777/Miniaturlautsprecher-Geraeusch-Entwicklung-89-3-dB-8-Nennbelastbarkeit-05-W-560-Hz-20-Inhalt-1-St?ref=searchDetail) 
 
-#Others
+# Others
 * [Ravensburger](http://www.ravensburger.de), the vendor of the Tiptoi pen and related products.
 * Chomp Microelectronics, the company that made the Tiptoi (or the top level software at least) has two websites:
     * [Company website](http://www.chomptech.com)
