@@ -16,3 +16,6 @@ In this schema `‹productId›` is the ID of the "product" (book/game/…) whic
 
 ## The file format
 The files are WAV files xor-ed with the byte `0x6a`. More specifically the WAV files are encoded using PCM (signed, little-endian), a sample rate of 16&thinsp;kHz (exception: in "Die verrückte Weltreise", the recordings made for the blue bird have a sample rate of 8&thinsp;kHz, probably has to do with the high-pitched playback), 16 bits sample size, mono.
+
+## File conversion
+REC files can be simply converted to WAV files (and vice versa) using online tools like [CyberChef](https://gchq.github.io/CyberChef/#recipe=XOR(%7B'option':'Decimal','string':'106'%7D,'Standard',false)) so that recordings can be archived to the computer or replaced with music etc.
