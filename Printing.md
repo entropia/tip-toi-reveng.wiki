@@ -99,6 +99,9 @@ Here you can find information on how to sucessfully print OIDs along with a hard
 * HP Laserjet 1200 on Ubuntu 14.04
    * Success: using eog (Driver HP LaserJet 1200 pcl3, hpcups 3.14.3). Scale picture in printer settings to 100x100mm and set Quality to 'best'
    * Success: using gimp
+* HP Laserjet 1320 (1,200 dpi)
+   * Success with pdf
+   * Tested with Linux CUPS + HP LaserJet 1320 hpijs 3.16.11, High Quality printout mode
 * HP Laserjet 4050 (600dpi) on Windows10, Windows7, Vista, Ubuntu 12.04, Ubuntu 14.04 
    * Success:  Using original HP-Toner, made Problems with cheap Replacement-Toner (drivers like recognized from operating system as network printer)
 * HP LaserJet 4250, black and white, 600 dpi, Linux Debian Jessie with CUPS+Gutenprint v5.2.10 
