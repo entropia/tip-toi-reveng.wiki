@@ -46,6 +46,8 @@ The (current) firmware images can downloaded here, there's no known location for
    * Russian: https://www.ravensburger.com/ru/%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8/index.html
    * French: https://www.ravensburger.com/fr/tiptoi/tiptoi-t%C3%A9l%C3%A9chargements/index.html
 
+(2019-07-29: Deep links do not work anymore, research required)
+
 Deep links (for 1st generation pen):
 * http://static.tiptoi.com/db/firmware/update%20encrypt%20normal%20freq.upd
 * http://static.tiptoi.com/db/firmware/update%20encrypt%20normal%20freq.upd
@@ -105,7 +107,7 @@ For the ZC3201 based devices the current firmware is v136 (last check 2018-11-13
 
 For the ZC3203L bases devices the current firmware is "2G0042 (for Germany).
 
-You can check the version of an upd file by looking at the end of the file using a hex editor or the "strings" tool on Linux. There a string that looks like "ANYKA_IDRAV2G0042". The right part after "RAV" is the firmware version.
+You can check the version of an upd file by looking at the end of the file using a hex editor or the "strings" tool on Linux. There a string that looks like "ANYKA_IDRAV2G0042". The right part after "RAV" is the firmware version. "RAV" probably stands for "Ravensburger".
 
 # How to switch the language of the pen
 * swap the number in the first column of the desired language with the number of the current language in `LanguageInfo.txt` (see above). If the file is missing you can create one yourself, see above for the format
