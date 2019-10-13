@@ -234,7 +234,7 @@ The steps in one by one (method 1, for B6 models)
 3. Connect the pen via USB to the PC  
 4. Launch Burntool.exe (v3.0.18) and import the udp file update (ex: Update3202MT_fr.upd)
 4. Bridge GPIO13 and GND with a ~1 kOhm (820 Ohm also works) resistor
-5. Push the power button and hold the resistor in place. Now the pen should be in the USB Mass Storage Mode and the PC announce that a new device was found
+5. Push the power button and hold the resistor in place. Now the pen should be in the USB Storage Boot Mode
 6. Burntool detect the pen as ready and automatically start the flash, after the 100% (~2mn) you can remove the bridge/resistor and release the power button.
 7. Normally after restarting the pen, you should have a pen as new and functional
 
