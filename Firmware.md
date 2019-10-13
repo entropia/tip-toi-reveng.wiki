@@ -253,8 +253,8 @@ The steps in one by one (method 3, for A4 models)
 
 The USB Storage Boot Mode can be left by restarting the pen.
 
-About actually _flashing_ a new firmware user "clean31" reported this on github: 
+About actually _flashing with burntool_ user "clean31" reported this on github: 
 
-> But, after importing the upd file and check the update and the udisk options, you must connect the tiptoi with usb then hold the power button and maintain the resistor between GPIO13 and GND during all process.
+> [..] after importing the upd file and check the update and the udisk options, you must connect the tiptoi with usb then hold the power button and maintain the resistor between GPIO13 and GND during all process.
 
 (see https://github.com/entropia/tip-toi-reveng/issues/144#issuecomment-541413723 for possible updates).
