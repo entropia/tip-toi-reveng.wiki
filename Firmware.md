@@ -229,10 +229,15 @@ The pen has USB PID 038D and VID 04D6 in USB Storage Boot Mode and is recognized
 (Technical detail: the string "Snowbird2_Massboot>" and some other bytes are sent via GPIO13 in UART protocol with 38400 bps immediately after start-up)  
 
 The steps in one by one (method 1, for B6 models)  
-1. Remove the batteries  
-2. Connect the pen via USB to the PC  
-3. Bridge GPIO13 and GND with a ~1 kOhm (820 Ohm also works) resistor  
-4. Push the power button and remove the resistor after about 2 seconds. Now the pen should be in the USB Mass Storage Mode and the PC announce that a new device was found  
+1. Remove the batteries and wait 10s
+2. Insert the batteries and do not touch the power button
+3. Connect the pen via USB to the PC  
+4. Launch Burntool.exe (v3.0.18) and import the udp file update (ex: Update3202MT_fr.upd)
+4. Bridge GPIO13 and GND with a ~1 kOhm (820 Ohm also works) resistor
+5. Push the power button and hold the resistor in place. Now the pen should be in the USB Mass Storage Mode and the PC announce that a new device was found
+6. Burntool detect the pen as ready and automatically start the flash, after the 100% (~2mn) you can remove the bridge/resistor and release the power button.
+7. Normally after restarting the pen, you should have a pen as new and functional
+
 
 The steps in one by one (method 2, for B5 models)  
 1. Remove the batteries  
