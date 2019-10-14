@@ -216,9 +216,9 @@ The pen shows up with this data when plugged into a Linux PC and can be used jus
     sd 12:0:0:0: [sdd] Attached SCSI removable disk
 
 ## USB Storage Boot Mode (firmware flashing)
-This mode _should_ (to be confirmed) allow to write a new firmware by the Anyka Burn Tool.  
+This mode does (confirmed!) allow to write a new firmware by the Anyka Burn Tool.  
 
-It's triggered by shortly connecting GPIO13  during start-up, for example via a 1 kOhm resistor to ground. This can be easily done by connecting the pads in the marked area via a 1 kOhm resistor. A direct connection may work too but might maybe damage the pen.  For best reproduceability, the batteries should be removed for USB Storage Boot Mode.  
+It is initiated if GPIO13 is connected during start-up to ground. This can be easily done by connecting the pads in the marked area via a 1 kOhm resistor. A direct connection may work too but might maybe damage the pen.  
 
 As these two pads on the PCB are aligned with the two small holes in the battery compartment, it's not even necessary to open the pen to enter USB storage boot mode. The downside: a foil protects in older versions of the pen the two pads from outside access. With a slight modification of this foil, access via the two holes should be possible. For version B6 (4 GB) this workaround is not necessary because the foil has a cutout at right place.
 
@@ -228,18 +228,19 @@ The pen has USB PID 038D and VID 04D6 in USB Storage Boot Mode and is recognized
 ![](https://cloud.githubusercontent.com/assets/6303021/6094668/8e8628c6-af34-11e4-8e17-63ef2af71007.gif)  
 (Technical detail: the string "Snowbird2_Massboot>" and some other bytes are sent via GPIO13 in UART protocol with 38400 bps immediately after start-up)  
 
-The steps in one by one (method 1, for B6 models)  
-1. Remove the batteries and wait 10s
-2. Insert the batteries and do not touch the power button
-3. Connect the pen via USB to the PC  
-4. Launch Burntool.exe (v3.0.18) and import the udp file update (ex: Update3202MT_fr.upd)
-4. Bridge GPIO13 and GND with a ~1 kOhm (820 Ohm also works) resistor
-5. Push the power button and hold the resistor in place. Now the pen should be in the USB Storage Boot Mode
-6. Burntool detect the pen as ready and automatically start the flash, after the 100% (~2mn) you can remove the bridge/resistor and release the power button.
-7. Normally after restarting the pen, you should have a pen as new and functional
+The steps one by one (method 1, tested with B6 model):  
+1. Remove the batteries and wait 10 secs (to be sure that the pen is in a defined state).
+2. Insert the batteries but do not press the power button.
+3. Launch Burntool.exe (v3.0.18) and import the .upd file (ex: Update3202MT_fr.upd [if the pen has flash memory from Micron Technologies] or Update3202_fr.upd [if the pen has flash memory from other suppliers]).
+4. Bridge GPIO13 and GND with a ~1 kOhm resistor
+5. Push and hold the power button while the resistor is still in place. Now the pen should be in the USB Storage Boot Mode and you can remove the resistor.
+6. Connect the pen by USB to the PC and keep the power button pressed all the time (otherwise the pen turns itself off again).
+6. Burntool detects the pen as ready and automatically starts the flash process after a short time.
+7. After the 100% mark has been reached (in between 15 secs and 2 mins), you can release the power button and disconnect the pen from USB.
 
+After restarting the pen, you should have a pen as new and functional.
 
-The steps in one by one (method 2, for B5 models)  
+The steps one by one (method 2, for B5 models, maybe method 1 works too):  
 1. Remove the batteries  
 2. Insert the batteries  
 3. Connect the pen via USB to the PC  
