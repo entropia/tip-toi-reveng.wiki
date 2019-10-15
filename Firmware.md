@@ -236,7 +236,7 @@ The steps one by one (method 1, tested with B6 model):
 5. Push and hold the power button while the resistor is still in place. Now the pen should be in the USB Storage Boot Mode and you can remove the resistor.
 6. Connect the pen by USB to the PC and keep the power button pressed all the time (otherwise the pen turns itself off again).
 6. Burntool detects the pen as ready and automatically starts the flash process after a short time.
-7. After the 100% mark has been reached (in between 15 secs and 2 mins), you can release the power button and disconnect the pen from USB.
+7. After the 100% mark has been reached (in between 30 secs and 2 mins), you can release the power button and disconnect the pen from USB.
 
 After restarting the pen, you should have a pen as new and functional.
 
