@@ -28,6 +28,8 @@ GPIO9 (pin 37, accessible on B6 between R66 and R67) pulled to low (eg. by a 220
 
 <IMG SRC="https://user-images.githubusercontent.com/6303021/67005746-9932da80-f0e3-11e9-9efd-ff5635b9aa95.jpg" height=200 alt="Image of Chomptech ZC3202N">
 
+***
+
 ## Flash Memory
 The WE signal is clocked with about 7.24 MHz from pin 60 of the main controller.
 
@@ -44,6 +46,30 @@ Package: TSOP-48
 NAND 32 Gbit (32 Gbit x 8)  
 
 <IMG SRC="https://user-images.githubusercontent.com/6303021/67005750-99cb7100-f0e3-11e9-932e-b074b31fd0cb.jpg" height=200 alt="Image of Micron 29F32G08CBACA">
+
+***
+
+## OID 1.5 sensor module
+Sonix SNM9S102C2200A (not yet confirmed by IC marking)  
+- sensor IC: 3.0 - 3.6V
+- 12 mA (typ)., standby current: 50 µA (typ.)
+- runs with up to 8 MHz
+- 12-pin sensor module interface
+- Programmable exposure/gain control through serial bus
+- 2-bit nibble format for data output
+- 8-bit ADC resolution
+- built-in IR LEDs
+
+<http://www.sonix.com.tw/article-cn-1664-7097>
+[SNM9S102C2200A Spec v1.0 (pdf)](http://www.sonix.com.tw/files/1/5041E7ED1569E91DE050007F0100790E)
+
+<IMG SRC="https://user-images.githubusercontent.com/6303021/67024311-7cf36580-f104-11e9-988e-220c7523e392.jpg" height=200 alt="Image of head 1">
+<IMG SRC="https://user-images.githubusercontent.com/6303021/67024312-7cf36580-f104-11e9-9ba7-77146eef250e.jpg" height=200 alt="Image of head 2">
+<IMG SRC="https://user-images.githubusercontent.com/6303021/67024314-7cf36580-f104-11e9-9ee5-92b279b95f7d.jpg" height=200 alt="Image of sensor module 1">
+<IMG SRC="https://user-images.githubusercontent.com/6303021/67024315-7cf36580-f104-11e9-9178-a3c09b765800.jpg" height=200 alt="Image of sensor module 2">
+<IMG SRC="https://user-images.githubusercontent.com/6303021/67024316-7d8bfc00-f104-11e9-9e13-39252086bbbd.JPG" height=200 alt="Image of sensor">
+
+***
 
 ## OID 1.5 image decoder
 Sonix SN9P601FG-301  
@@ -66,6 +92,8 @@ Via 7: 3.4 V when powered on
 
 ![I2C data transmission to EEPROM](https://cloud.githubusercontent.com/assets/6303021/5927382/6a7fdeec-a672-11e4-83b9-9b2712ca2bf4.png)  
 yellow: via 4 (SCL), blue: via 3 (SDA)  
+
+***
 
 ## EEPROM
 Shanghai Fudan Microelectronics FM24C02B  
@@ -94,26 +122,7 @@ Content of EEPROM from Rev B6(4GB):
 `e0: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff    ................`  
 `f0: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff    ................`  
 
-
-## OID 1.5 sensor module
-Sonix SNM9S102C2200A (not yet confirmed by IC marking)  
-- sensor IC: 3.0 - 3.6V
-- 12 mA (typ)., standby current: 50 µA (typ.)
-- runs with up to 8 MHz
-- 12-pin sensor module interface
-- Programmable exposure/gain control through serial bus
-- 2-bit nibble format for data output
-- 8-bit ADC resolution
-- built-in IR LEDs
-
-<http://www.sonix.com.tw/article-cn-1664-7097>
-[SNM9S102C2200A Spec v1.0 (pdf)](http://www.sonix.com.tw/files/1/5041E7ED1569E91DE050007F0100790E)
-
-<IMG SRC="https://user-images.githubusercontent.com/6303021/67024311-7cf36580-f104-11e9-988e-220c7523e392.jpg" height=200 alt="Image of head 1">
-<IMG SRC="https://user-images.githubusercontent.com/6303021/67024312-7cf36580-f104-11e9-9ba7-77146eef250e.jpg" height=200 alt="Image of head 2">
-<IMG SRC="https://user-images.githubusercontent.com/6303021/67024314-7cf36580-f104-11e9-9ee5-92b279b95f7d.jpg" height=200 alt="Image of sensor module 1">
-<IMG SRC="https://user-images.githubusercontent.com/6303021/67024315-7cf36580-f104-11e9-9178-a3c09b765800.jpg" height=200 alt="Image of sensor module 2">
-<IMG SRC="https://user-images.githubusercontent.com/6303021/67024316-7d8bfc00-f104-11e9-9e13-39252086bbbd.JPG" height=200 alt="Image of sensor">
+***
 
 ## Encryption IC
 Chomptech ZC90B (in version sold in 2010: ZC90)  
@@ -133,22 +142,32 @@ first: pin 4, second: pin 7
 
 <IMG SRC="https://user-images.githubusercontent.com/6303021/67005748-99cb7100-f0e3-11e9-8afe-9e52ef4ee54e.jpg" height=200 alt="Image of ZC90B">
 
+***
+
 ## Audio Amplifier
 8891UL  
 1.0 Watt
 
 <IMG SRC="https://user-images.githubusercontent.com/6303021/67005747-9932da80-f0e3-11e9-8c7b-571761364cb3.jpg" height=200 alt="Image of 8891UL">
 
+***
+
 ## Speaker
 similar to Kingstate KDMG20008  
 (see for example https://ch.farnell.com/kingstate/kdmg20008/lautsprecher-micro/dp/1502730?Ntt=1502730)
 
+***
+
 ## Quartz
 12.000 MHz
+
+***
 
 ## Power button
 36-ms flashes with a period of 10.34 s  
 (measured at the via next to the green cable on the switch PCB)
+
+***
 
 ## Fuse
 This fuse protects the internal circuitry against overcurrent. It should have a resistance of 0 Ohm.
