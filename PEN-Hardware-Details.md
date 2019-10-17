@@ -4,7 +4,29 @@
 Chomptech ZC3202N (in version A4: ZC3201)  
 64-pin LQFP, most probably an SoC provided by Anyka based on AK11XX with ARM926EJ-S core    
 <http://www.anyka.com/en/productInfo.aspx?id=77>
-  
+
+### Standard mode:
+* Boots from external flash memory and executes code from there
+* Power supply is controlled by the on-board circuitry (auto-hold)
+
+### Mass Storage Boot
+<i><b>(IMPORTANT: All information shown in this section was compiled from information freely available on the Internet and found out by own experiments. It is provided without any guarantee and may be wrong!)</b></i>
+
+GPIO13 (pin 39) pulled to low (eg. by a 1 kOhm resistor) during power-up:
+* The string "Snowbird2_Massboot>" and some other bytes are sent via GPIO13 in UART protocol with 38400 bps immediately after start-up
+* Ready for firmware update via USB
+* The TT is powered down as soon as the power button is released!
+
+### UART Boot
+<i><b>(IMPORTANT: All information shown in this section was compiled from information freely available on the Internet and found out by own experiments. It is provided without any guarantee and may be wrong!)</b></i>
+
+GPIO9 (pin 37, accessible on B6 between R66 and R67) pulled to low (eg. by a 220 Ohm resistor) during power-up:
+* The string "SNOWBIRD2-BIOS>#" is sent via GPIO13 (pin 39) in UART protocol with 38400 bps immediately after start-up
+* Commands can be sent to the SOC via GPIO12 (pin 36): "download", "setvalue", "go", "dump"
+* BIOS: 0x00000000 - 0x0000FFFF
+* The TT is powered down as soon as the power button is released!
+
+
 ![Image of Chomptech ZC3202N](https://user-images.githubusercontent.com/6303021/67005746-9932da80-f0e3-11e9-9efd-ff5635b9aa95.jpg)
 
 ## Flash Memory
