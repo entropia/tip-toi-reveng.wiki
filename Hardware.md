@@ -101,7 +101,9 @@ Most important changes from previous revision:
 ## Main controller
 Chomptech ZC3202N (in version A4: ZC3201)  
 64-pin LQFP, most probably an SoC provided by Anyka based on AK11XX with ARM926EJ-S core    
-<http://www.anyka.com/en/productInfo.aspx?id=77>  
+<http://www.anyka.com/en/productInfo.aspx?id=77>
+  
+![Image of Chomptech ZC3202N](https://user-images.githubusercontent.com/6303021/67005746-9932da80-f0e3-11e9-9efd-ff5635b9aa95.jpg)
 
 ## Flash Memory
 The WE signal is clocked with about 7.24 MHz from pin 60 of the main controller.
@@ -118,6 +120,7 @@ Package: TSOP-48
 * Micron 29F32G08CBACA  
 NAND 32 Gbit (32 Gbit x 8)  
 
+![Image of Micron 29F32G08CBACA](https://user-images.githubusercontent.com/6303021/67005750-99cb7100-f0e3-11e9-932e-b074b31fd0cb.jpg)
 
 ## OID 1.5 image decoder
 Sonix SN9P601FG-301  
@@ -125,6 +128,8 @@ LQFP48, crystal/RC, LVD & LDO built in, 2-wire interface V2 data output
 <http://www.sonix.com.cn/article-tw-1639-6656>  
 
 [Specs of SN9P601FG (pdf)](http://www.sonix.com.tw/files/1/0A752D32E75CAF1AE05012ACA96428EE)
+
+![Image of Sonix SN9P601FG-301](https://user-images.githubusercontent.com/6303021/67005751-99cb7100-f0e3-11e9-8f97-a7bc4d0f1e60.jpg)
 
 7 test vias next to Sonix SN9P601FG-301:  
 (via 1 = located next to the tip of the pen)  
@@ -145,6 +150,8 @@ Shanghai Fudan Microelectronics FM24C02B
 <http://www.fmsh.com/xqitadmin/uploadFiles/20120306113321.pdf>  
 The first 48 bytes of the EEPROM content are read once about 2 s after power-on (probably for reading of OID configuration data).  
 As the EEPROM is connected directly to the OID decoder and only control codes and OID codes are transmitted between OID decoder and MCU, the EEPROM seems not to be used for storing MCU relevant information.  
+
+![Image of FM24C02B](https://user-images.githubusercontent.com/6303021/67005749-99cb7100-f0e3-11e9-98d6-2a24f3af0613.jpg)
 
 Content of EEPROM from Rev B6(4GB):  
 `00: 06 07 01 50 06 08 01 2c 04 73 01 2c 04 b8 00 00    ???P???,?s?,??..`  
@@ -195,9 +202,13 @@ Pin 8: constant low, probably GND
 ![ZC90B - Pin 7](https://cloud.githubusercontent.com/assets/6303021/5910108/204bb050-a5b7-11e4-86dd-d9112a0e1b91.png)  
 first: pin 4, second: pin 7
 
+![Image of ZC90B](https://user-images.githubusercontent.com/6303021/67005748-99cb7100-f0e3-11e9-8afe-9e52ef4ee54e.jpg)
+
 ## Audio Amplifier
 8891UL  
 1.0 Watt
+
+![Image of 8891UL](https://user-images.githubusercontent.com/6303021/67005747-9932da80-f0e3-11e9-8c7b-571761364cb3.jpg)
 
 ## Speaker
 similar to Kingstate KDMG20008  
