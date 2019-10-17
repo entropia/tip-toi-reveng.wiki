@@ -1,4 +1,4 @@
-Here is a list of the hardware revision that have been seen so far. See below for the [component details](https://github.com/entropia/tip-toi-reveng/wiki/Hardware#component-details).
+Here is a list of the hardware revision that have been seen so far. See here for the [component details](https://github.com/entropia/tip-toi-reveng/wiki/PEN-Hardware-Details).
 
 <sub>Feature/Revision</sub> | <sub>[A4](#revision-a4)         | <sub>[B3](#revision-b3)           | <sub>[B5](#revision-b5)           | <sub>[B6 (2 GB)](#revision-b6-2-gb)     | <sub>[B6 (4 GB)](#revision-b6-4-gb)   | <sub>[R5](#revision-r5)| <sub>[R1](#revision-r1)|
 -----------------------|-------------------|-------------------|-------------------|-------------------|-----------------|-----------------|------------------|
