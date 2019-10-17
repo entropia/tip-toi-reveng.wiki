@@ -22,7 +22,7 @@ GPIO13 (pin 39) pulled to low (eg. by a 1 kOhm resistor) during power-up:
 ### UART Boot
 <i><b>(IMPORTANT: All information shown in this section was compiled from information freely available on the Internet and confirmed by own experiments. It is provided without any guarantee and may contain mistakes!)</b></i>
 
-GPIO9 (pin 37, accessible on B6 between R66 and R67) pulled to low (eg. by a 220 Ohm resistor) during power-up:
+GPIO9 (pin 37, accessible on Revision B6 between R66 and R67) pulled to low (eg. by a 220 Ohm resistor) during power-up:
 * The string "SNOWBIRD2-BIOS>#" is sent via GPIO13 (pin 39) in UART protocol with 38400 bps immediately after start-up
 * Commands can be sent to the SOC via GPIO12 (pin 36): "download", "setvalue", "go", "dump"
 * BIOS: 0x00000000 - 0x0000FFFF
