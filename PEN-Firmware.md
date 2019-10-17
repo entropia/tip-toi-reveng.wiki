@@ -233,7 +233,7 @@ The steps one by one (method 1, tested with B6 model):
 2. Insert the batteries but do not press the power button.
 3. Launch Burntool.exe (v3.0.18) and import the .upd file (ex: Update3202MT_fr.upd [if the pen has flash memory from Micron Technologies] or Update3202_fr.upd [if the pen has flash memory from other suppliers]).
 4. Bridge GPIO13 and GND with a ~1 kOhm resistor
-5. Push and hold the power button while the resistor is still in place. Now the pen should be in the USB Storage Boot Mode and you can remove the resistor.
+5. Push and hold the power button while the resistor is still in place. Now the pen should be in the USB Storage Boot Mode and you can remove the resistor. If done correctly, you don't hear the chime sound (because the TT is not executing the TT software from the flash memory).
 6. Connect the pen by USB to the PC and keep the power button pressed all the time (otherwise the pen turns itself off again).
 6. Burntool detects the pen as ready and automatically starts the flash process after a short time.
 7. After the 100% mark has been reached (in between 30 secs and 2 mins), you can release the power button and disconnect the pen from USB.
