@@ -10,7 +10,7 @@ Chomptech ZC3202N (in version A4: ZC3201)
 * Power supply is controlled by the on-board circuitry (auto-hold)
 
 ### Mass Storage Boot
-<i><b>(IMPORTANT: All information shown in this section was compiled from information freely available on the Internet and found out by own experiments. It is provided without any guarantee and may be wrong!)</b></i>
+<i><b>(IMPORTANT: All information shown in this section was compiled from information freely available on the Internet and confirmed by own experiments. It is provided without any guarantee and may contain mistakes!)</b></i>
 
 GPIO13 (pin 39) pulled to low (eg. by a 1 kOhm resistor) during power-up:
 * The string "Snowbird2_Massboot>" and some other bytes are sent via GPIO13 in UART protocol with 38400 bps immediately after start-up
@@ -18,7 +18,7 @@ GPIO13 (pin 39) pulled to low (eg. by a 1 kOhm resistor) during power-up:
 * The TT is powered down as soon as the power button is released!
 
 ### UART Boot
-<i><b>(IMPORTANT: All information shown in this section was compiled from information freely available on the Internet and found out by own experiments. It is provided without any guarantee and may be wrong!)</b></i>
+<i><b>(IMPORTANT: All information shown in this section was compiled from information freely available on the Internet and confirmed by own experiments. It is provided without any guarantee and may contain mistakes!)</b></i>
 
 GPIO9 (pin 37, accessible on B6 between R66 and R67) pulled to low (eg. by a 220 Ohm resistor) during power-up:
 * The string "SNOWBIRD2-BIOS>#" is sent via GPIO13 (pin 39) in UART protocol with 38400 bps immediately after start-up
