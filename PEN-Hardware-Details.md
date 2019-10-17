@@ -1,4 +1,3 @@
-# Component Details
 (measured on Revision B6 (2GB) if not indicated differently)
 
 ## Main controller
