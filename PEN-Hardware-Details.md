@@ -26,8 +26,7 @@ GPIO9 (pin 37, accessible on B6 between R66 and R67) pulled to low (eg. by a 220
 * BIOS: 0x00000000 - 0x0000FFFF
 * The TT is powered down as soon as the power button is released!
 
-
-![Image of Chomptech ZC3202N](https://user-images.githubusercontent.com/6303021/67005746-9932da80-f0e3-11e9-9efd-ff5635b9aa95.jpg)
+<IMG SRC="https://user-images.githubusercontent.com/6303021/67005746-9932da80-f0e3-11e9-9efd-ff5635b9aa95.jpg" height=200 alt="Image of Chomptech ZC3202N">
 
 ## Flash Memory
 The WE signal is clocked with about 7.24 MHz from pin 60 of the main controller.
@@ -44,7 +43,7 @@ Package: TSOP-48
 * Micron 29F32G08CBACA  
 NAND 32 Gbit (32 Gbit x 8)  
 
-![Image of Micron 29F32G08CBACA](https://user-images.githubusercontent.com/6303021/67005750-99cb7100-f0e3-11e9-932e-b074b31fd0cb.jpg)
+<IMG SRC="https://user-images.githubusercontent.com/6303021/67005750-99cb7100-f0e3-11e9-932e-b074b31fd0cb.jpg" height=200 alt="Image of Micron 29F32G08CBACA">
 
 ## OID 1.5 image decoder
 Sonix SN9P601FG-301  
@@ -53,7 +52,7 @@ LQFP48, crystal/RC, LVD & LDO built in, 2-wire interface V2 data output
 
 [Specs of SN9P601FG (pdf)](http://www.sonix.com.tw/files/1/0A752D32E75CAF1AE05012ACA96428EE)
 
-![Image of Sonix SN9P601FG-301](https://user-images.githubusercontent.com/6303021/67005751-99cb7100-f0e3-11e9-8f97-a7bc4d0f1e60.jpg)
+<IMG SRC="https://user-images.githubusercontent.com/6303021/67005751-99cb7100-f0e3-11e9-8f97-a7bc4d0f1e60.jpg" height=200 alt="Image of Sonix SN9P601FG-301">
 
 7 test vias next to Sonix SN9P601FG-301:  
 (via 1 = located next to the tip of the pen)  
@@ -75,7 +74,7 @@ Shanghai Fudan Microelectronics FM24C02B
 The first 48 bytes of the EEPROM content are read once about 2 s after power-on (probably for reading of OID configuration data).  
 As the EEPROM is connected directly to the OID decoder and only control codes and OID codes are transmitted between OID decoder and MCU, the EEPROM seems not to be used for storing MCU relevant information.  
 
-![Image of FM24C02B](https://user-images.githubusercontent.com/6303021/67005749-99cb7100-f0e3-11e9-98d6-2a24f3af0613.jpg)
+<IMG SRC="https://user-images.githubusercontent.com/6303021/67005749-99cb7100-f0e3-11e9-98d6-2a24f3af0613.jpg" height=200 alt="Image of FM24C02B">
 
 Content of EEPROM from Rev B6(4GB):  
 `00: 06 07 01 50 06 08 01 2c 04 73 01 2c 04 b8 00 00    ???P???,?s?,??..`  
@@ -110,6 +109,12 @@ Sonix SNM9S102C2200A (not yet confirmed by IC marking)
 <http://www.sonix.com.tw/article-cn-1664-7097>
 [SNM9S102C2200A Spec v1.0 (pdf)](http://www.sonix.com.tw/files/1/5041E7ED1569E91DE050007F0100790E)
 
+<IMG SRC="https://user-images.githubusercontent.com/6303021/67024311-7cf36580-f104-11e9-988e-220c7523e392.jpg" height=200 alt="Image of head 1">
+<IMG SRC="https://user-images.githubusercontent.com/6303021/67024312-7cf36580-f104-11e9-9ba7-77146eef250e.jpg" height=200 alt="Image of head 2">
+<IMG SRC="https://user-images.githubusercontent.com/6303021/67024314-7cf36580-f104-11e9-9ee5-92b279b95f7d.jpg" height=200 alt="Image of sensor module 1">
+<IMG SRC="https://user-images.githubusercontent.com/6303021/67024315-7cf36580-f104-11e9-9178-a3c09b765800.jpg" height=200 alt="Image of sensor module 2">
+<IMG SRC="https://user-images.githubusercontent.com/6303021/67024316-7d8bfc00-f104-11e9-9e13-39252086bbbd.JPG" height=200 alt="Image of sensor">
+
 ## Encryption IC
 Chomptech ZC90B (in version sold in 2010: ZC90)  
 unknown spec  
@@ -126,13 +131,13 @@ Pin 8: constant low, probably GND
 ![ZC90B - Pin 7](https://cloud.githubusercontent.com/assets/6303021/5910108/204bb050-a5b7-11e4-86dd-d9112a0e1b91.png)  
 first: pin 4, second: pin 7
 
-![Image of ZC90B](https://user-images.githubusercontent.com/6303021/67005748-99cb7100-f0e3-11e9-8afe-9e52ef4ee54e.jpg)
+<IMG SRC="https://user-images.githubusercontent.com/6303021/67005748-99cb7100-f0e3-11e9-8afe-9e52ef4ee54e.jpg" height=200 alt="Image of ZC90B">
 
 ## Audio Amplifier
 8891UL  
 1.0 Watt
 
-![Image of 8891UL](https://user-images.githubusercontent.com/6303021/67005747-9932da80-f0e3-11e9-8c7b-571761364cb3.jpg)
+<IMG SRC="https://user-images.githubusercontent.com/6303021/67005747-9932da80-f0e3-11e9-8c7b-571761364cb3.jpg" height=200 alt="Image of 8891UL">
 
 ## Speaker
 similar to Kingstate KDMG20008  
