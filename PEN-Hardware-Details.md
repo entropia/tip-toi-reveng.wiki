@@ -1,5 +1,7 @@
 (measured on Revision B6 (2GB) if not indicated differently)
 
+![PCB overview](https://cloud.githubusercontent.com/assets/6303021/6306394/88476610-b933-11e4-946e-32baa63ea3ab.jpg)
+
 ## Main controller
 Chomptech ZC3202N (in version A4: ZC3201)  
 64-pin LQFP, most probably an SoC provided by Anyka based on AK11XX with ARM926EJ-S core    
