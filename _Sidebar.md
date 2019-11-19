@@ -1,4 +1,4 @@
-**The tiptoi pen**  
+**The Tiptoi pen**  
 [Revisions](PEN-Revisions)  
 [Firmware](PEN-Firmware)  
 [Hardware details](PEN-Hardware-Details)  
@@ -11,14 +11,14 @@
 [REC file (Recordings)](REC-file-format)  
 
 **Tips and Tricks**  
-[Switching Languages](Languages)  
+[Switching languages](Languages)  
 [Printing](Printing)  
 
 **Other resources**  
-[Links and Resources](Links-and-Resources)    
+[Links and resources](Links-and-Resources)    
 [Other pens](PEN-Other-Pens)  
 
 **Fun**  
-[Hidden Features in Ravensburger Books](Hidden-Features-in-Ravensburger-Books)  
+[Hidden features in Ravensburger books](Hidden-Features-in-Ravensburger-Books)  
 [Ideas](Ideas)  
 
