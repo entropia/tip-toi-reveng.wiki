@@ -169,6 +169,8 @@ similar to Kingstate KDMG20008
 36-ms flashes with a period of 10.34 s  
 (measured at the via next to the green cable on the switch PCB)
 
+Testpoints T2 and T3 can be used to add an extra On/Off Switch (Version 2 Pen)
+
 ***
 
 ## Fuse
