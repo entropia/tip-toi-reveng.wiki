@@ -2,11 +2,11 @@
 
 Tiptoi pens are sold for different languages. Every pen can only handle GME files that match the language of the pen. You cannot mix GME files from different languages on one pen without modifying them.
 
-You can also switch the language of a pen by doing some tricky procedure. There's also an official method, but that one is not available on all models of the pen.
+You can also switch the language of a pen by doing some tricky procedure. There's an official method, too, but that one is not available on all models of the pen.
 
 ## Modifing GME language
-There are several possibilities to switch the language of a GME file
-1. Change the language specific part with a hex editor. The location and the characteristics of the language definition can be found here:  https://github.com/entropia/tip-toi-reveng/wiki/GME-Header
+There are several possibilities to switch the language of a GME file:
+1. Change the language specific part with a hex editor. The location and the characteristics of the language definition can be found here: https://github.com/entropia/tip-toi-reveng/wiki/GME-Header
 2. disassemble the GME file with tttool, change the language in the resulting yaml file and reassemble the GME file. You will lose all the games with that approach.
 3. Use the planned language change feature when it's implemented (see https://github.com/entropia/tip-toi-reveng/issues/203)
 
