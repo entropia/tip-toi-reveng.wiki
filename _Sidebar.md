@@ -15,8 +15,7 @@
 [Printing](Printing)  
 
 **Other resources**  
-[Links and Resources](Links-and-Resources)  
-[OID (Optical ID) and codes](OID-(Optical-ID)-and-codes)  
+[Links and Resources](Links-and-Resources)    
 [Other pens](PEN-Other-Pens)  
 
 **Fun**  
