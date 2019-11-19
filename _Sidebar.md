@@ -1,4 +1,4 @@
-**Firmware**
-[**Hardware**](Hardware)
-[**Firmware**](Firmware)
-[**GME**](GME)
+**Main Topics**  
+[**Hardware**](Hardware)  
+[**Firmware**](Firmware)  
+[**GME-Format**](GME-Format)  
