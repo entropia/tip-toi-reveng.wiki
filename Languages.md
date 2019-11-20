@@ -9,6 +9,7 @@ There are several possibilities to switch the language of a GME file:
 1. Change the language specific part with a hex editor. The location and the characteristics of the language definition can be found here: https://github.com/entropia/tip-toi-reveng/wiki/GME-Header
 2. disassemble the GME file with tttool, change the language in the resulting yaml file and reassemble the GME file. You will lose all the games with that approach.
 3. Use the planned language change feature when it's implemented (see https://github.com/entropia/tip-toi-reveng/issues/203)
+4. use [ttbox](https://github.com/cleracruza/ttbox#gmeyaml-tooling)
 
 ## Modifying the pen language
 1. the tricky way: https://github.com/entropia/tip-toi-reveng/wiki/PEN-Firmware#how-to-switch-the-language-of-the-pen
