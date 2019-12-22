@@ -9,6 +9,7 @@ Chomptech ZC3202N (in version A4: ZC3201)
 
 ### Standard mode:
 * Boots from external flash memory and executes code from there
+* Currently only NAND flash has been seen in the field, but SPI flash is probably also supported by the firmware
 * Power supply is controlled by the on-board circuitry (auto-hold)
 
 ### Mass Storage Boot
