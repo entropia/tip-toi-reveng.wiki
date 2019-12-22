@@ -25,6 +25,10 @@ GPIO13 (pin 39) pulled to low (eg. by a 1 kOhm resistor) during power-up:
 GPIO9 (pin 37, accessible on Revision B6 between R66 and R67) pulled to low (eg. by a 220 Ohm resistor) during power-up:
 * The string "SNOWBIRD2-BIOS>#" is sent via GPIO13 (pin 39) in UART protocol with 38400 bps immediately after start-up
 * Commands can be sent to the SOC via GPIO12 (pin 36): "download", "setvalue", "go", "dump"
+* Commands need to be terminated with a carriage return character('\r')
+* Input should be sent character by character and not all at once, otherwise this may lead to "communication errors"
+* The data transmitted over UART is usually echoed back
+* Addresses need to be given as hexadecimal numbers without preceding "0x" prefix
 * BIOS: 0x00000000 - 0x0000FFFF
 * The TT is powered down as soon as the power button is released!
 
