@@ -1,5 +1,9 @@
 # WARNING
-Always bear in mind that playing with the firmware and related files can lead to a broken pen. Currently there's no known way to revive such a pen. You have been warned!
+**Always bear in mind that playing with the firmware and related files can lead to a broken pen. Currently might be no way to revive such a pen. You have been warned!**
+
+**Please see also [snowbirdopter](https://github.com/maehw/snowbirdopter) for more in-depth information!**
+***
+
 
 # Firmware updates
 Firmware updates are done by placing .upd files on the pen. There's a file called `LanguageInfo.txt` or `LanguageInfoMT.txt` (depending on the running firmware) on the pen which is supposed to define the names of the update files that the pen is looking for. The file contains a list like this:
@@ -264,3 +268,5 @@ About actually _flashing with burntool_ user "clean31" reported this on github:
 > [..] after importing the upd file and check the update and the udisk options, you must connect the tiptoi with usb then hold the power button and maintain the resistor between GPIO13 and GND during all process.
 
 (see https://github.com/entropia/tip-toi-reveng/issues/144#issuecomment-541413723 for possible updates).
+
+***
