@@ -209,6 +209,16 @@ Graphic-Mode HP-GL/2
       * Worked for 600DPI and 1200DPI
       * Color-Settings: Black & White
 
+* Samsung Xpress M2885FW
+  * Success:
+      * Printed pdf file created by tttoool from Xreader (Linux)
+      * Driver: Samsung M288x Series (Linux)
+      * Edge Enhancement: Off
+      * Toner Save: Off
+      * Quality: High Resolution
+      * Page Scaling: None
+      * Other settings may also work (not tested yet)
+
 ## Sharp
 * Sharp MX-3610N 
   * Success on windows 7 prof with original Sharp Network driver
