@@ -140,7 +140,9 @@ Graphic-Mode HP-GL/2
   * Linux with Cups, HP LaserJet 1010 Foomatic/pxl1010 driver
   * No success with Cups, HP LaserJet 1010, hpcups 3.16.3 driver
   * Printing SVGs using Firefox/Windows. Also printing to pfd and then to the printer.
-
+* HP PageWide MFP Pro 477dw (an office inkjet printer)
+  * Linux with CUPS, HP PageWide Pro 477 MFP Postscript driver
+  * Printing with 1200x1200dpi, either OID tables as PDF printed with evince or included in SVGs and printed with Inkscape.
 
 ## Kyocera
 * Kyocera 4551ci 
