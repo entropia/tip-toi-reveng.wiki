@@ -1,0 +1,1 @@
+This table has the same format as the other geme binaries table. Suspicion is this is for older pens.
