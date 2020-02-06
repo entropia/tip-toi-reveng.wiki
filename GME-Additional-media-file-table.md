@@ -1,0 +1,1 @@
+This table has the same format as the other media file table. Suspicion is this is for older pens.
