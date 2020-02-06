@@ -133,7 +133,7 @@ Example:
 * **a:** 16bit count  
 * **b:** a * 16bit oids  
 
-###gameidlist
+### gameidlist
 Example:
 
     0x00019FB0:    03 00 09 00 0A 00 0B 00
