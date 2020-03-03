@@ -5,9 +5,9 @@
 * [Interview with Tiptoi game author Marco Teubner](https://www.youtube.com/watch?v=ME9uszUCeP4#t=7m54s) (German)
 * [Tierfiguren by Pronwan](http://youtu.be/Yic57Y9VORA) showing self-made Tiptoi animal figurines. Also shows a way to implement randomness in games
 * [Printing tutorial by Pronwan](https://www.youtube.com/watch?v=4AjvjFM8GzM) (German with English subtitles)
-* [Pronwan's prototype of a Monkey Island Adventure for Tiptoi] (https://www.youtube.com/watch?v=UieoGOHULVw&feature=youtu.be)
+* [Pronwan's prototype of a Monkey Island Adventure for Tiptoi](https://www.youtube.com/watch?v=UieoGOHULVw&feature=youtu.be)
 * [Article about tttool in c't 08/15](http://www.heise.de/ct/ausgabe/2015-8-Eigene-Buecher-und-Spiele-fuer-den-Tiptoi-vertonen-2578001.html) (German)
-* [TipToi GPN15 Presentation (PDF) by Joachim Breitner] (https://entropia.de/wiki/images/b/b3/GPN15-Tiptoi.pdf) (German, Chinese numbers of debug mode explained)
+* [TipToi GPN15 Presentation (PDF) by Joachim Breitner](https://entropia.de/wiki/images/b/b3/GPN15-Tiptoi.pdf) (German, Chinese numbers of debug mode explained)
 * [Tiptoi in the zoo of Karlsruhe](http://www.karlsruhe.de/b3/freizeit/zoo/zoopaedagogik/tiptoi.de)
 
 # Software
