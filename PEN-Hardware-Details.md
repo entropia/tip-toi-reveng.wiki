@@ -37,8 +37,9 @@ GPIO9 (pin 37, accessible on Revision B6 between R66 and R67) pulled to low (eg.
 
 ***
 
-## Flash Memory
+## NAND Flash Memory
 The WE signal is clocked with about 7.24 MHz from pin 60 of the main controller.
+The name of the NAND chip is output during normal operation and USB drive mode on GPIO13 repeatedly with 115.200 bps 8N1 (e.g. "Hynix H27UAG8T2B").
 
 * Hynix HY27UF084G2B  
 NAND 512 MB (512 Mbit x 8)  
