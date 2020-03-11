@@ -4,7 +4,7 @@
 
 ## Main controller
 Chomptech ZC3202N (in version A4: ZC3201)  
-64-pin LQFP, most probably an SoC provided by Anyka based on AK11XX with ARM926EJ-S core    
+64-pin LQFP, most probably an SoC provided by Anyka based on AK10XX with ARM926EJ-S core    
 <http://www.anyka.com/en/productInfo.aspx?id=77>
 
 ### Standard mode:
