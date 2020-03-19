@@ -7,7 +7,7 @@ Chomptech ZC3202N (in version A4: ZC3201); ChipID: "1090"
 64-pin LQFP, an SoC provided by Anyka based on AK10XX with ARM926EJ-S core  
 <http://www.anyka.com/en/productInfo.aspx?id=77>
 
-### Standard mode:
+### Standard mode
 * Boots from external flash memory and executes code from there (paging by MMU?)
 * Power supply is controlled by the on-board circuitry (auto-hold)
 
