@@ -113,7 +113,7 @@ Shanghai Fudan Microelectronics FM24C02B
 2 Kbit (256 x 8 bit)  
 <http://www.fmsh.com/xqitadmin/uploadFiles/20120306113321.pdf>  
 The first 48 bytes of the EEPROM content are read once about 2 s after power-on (probably for reading of OID configuration data).  
-As the EEPROM is connected directly to the OID decoder and only control codes and OID codes are transmitted between OID decoder and MCU, the EEPROM seems not to be used for storing MCU relevant information.  
+As the EEPROM is connected directly to the OID decoder and only control codes and OID codes are transmitted between OID decoder and SOC, the EEPROM seems not to be used for storing SOC relevant information.  
 
 <IMG SRC="https://user-images.githubusercontent.com/6303021/67005749-99cb7100-f0e3-11e9-98d6-2a24f3af0613.jpg" height=200 alt="Image of FM24C02B">
 
