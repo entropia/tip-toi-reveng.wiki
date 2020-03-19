@@ -3,13 +3,12 @@
 ![PCB overview](https://cloud.githubusercontent.com/assets/6303021/6306394/88476610-b933-11e4-946e-32baa63ea3ab.jpg)
 
 ## Main controller
-Chomptech ZC3202N (in version A4: ZC3201)  
-64-pin LQFP, most probably an SoC provided by Anyka based on AK10XX with ARM926EJ-S core    
+Chomptech ZC3202N (in version A4: ZC3201); ChipID: "1090"  
+64-pin LQFP, an SoC provided by Anyka based on AK10XX with ARM926EJ-S core  
 <http://www.anyka.com/en/productInfo.aspx?id=77>
 
 ### Standard mode:
-* Boots from external flash memory and executes code from there
-* Currently only NAND flash has been seen in the field, but SPI flash is probably also supported by the firmware
+* Boots from external flash memory and executes code from there (paging by MMU?)
 * Power supply is controlled by the on-board circuitry (auto-hold)
 
 ### Mass Storage Boot
@@ -25,7 +24,8 @@ GPIO13 (pin 39) pulled to low (eg. by a 1 kOhm resistor) during power-up:
 
 GPIO9 (pin 37, accessible on Revision B6 between R66 and R67) pulled to low (eg. by a 1 kOhm resistor) during power-up:
 * The string "SNOWBIRD2-BIOS>#" is sent via GPIO13 (pin 39) in UART protocol with 38400 bps immediately after start-up
-* Commands can be sent to the SOC via GPIO12 (pin 36): "download", "setvalue", "go", "dump"
+* Commands can be sent to the SOC via GPIO12 (pin 36): "download", "setvalue", "go", "dump"  
+Remark: Cut the connection between GPIO12 and the power button module for this purpose!
 * Commands need to be terminated with a carriage return character('\r')
 * Input should be sent character by character and not all at once, otherwise this may lead to "communication errors"
 * The data transmitted over UART is usually echoed back
@@ -34,6 +34,13 @@ GPIO9 (pin 37, accessible on Revision B6 between R66 and R67) pulled to low (eg.
 * The TT is powered down as soon as the power button is released!
 
 <IMG SRC="https://user-images.githubusercontent.com/6303021/67005746-9932da80-f0e3-11e9-9efd-ff5635b9aa95.jpg" height=200 alt="Image of Chomptech ZC3202N">
+<br><br>  
+
+Contact location in Rev. B6 | Circle
+--- | ---
+<IMG SRC="https://user-images.githubusercontent.com/6303021/77105010-3b514880-6a1d-11ea-991f-743c07136f38.jpg" height=200 alt="GND, GPIO13, RESET"> | green: RESET<br>red: GPIO13 (TXD)<br>blue: GND
+<IMG SRC="https://user-images.githubusercontent.com/6303021/77105055-4f954580-6a1d-11ea-9cb9-768a70ab5c7f.jpg" height=200 alt="GPIO9"> | red: GPIO9
+<IMG SRC="https://user-images.githubusercontent.com/6303021/77105098-5f148e80-6a1d-11ea-8b4f-e2f5b20febd7.jpg" height=200 alt="GPIO12"> | red: GPIO12 (RXD)
 
 ***
 
