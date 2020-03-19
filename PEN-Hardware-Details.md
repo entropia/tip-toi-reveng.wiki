@@ -106,9 +106,6 @@ Via 5: GND
 Via 6: 2.0 V when powered on  
 Via 7: 3.4 V when powered on  
 
-![I2C data transmission to EEPROM](https://cloud.githubusercontent.com/assets/6303021/5927382/6a7fdeec-a672-11e4-83b9-9b2712ca2bf4.png)  
-yellow: via 4 (SCL), blue: via 3 (SDA)  
-
 ***
 
 ## EEPROM
