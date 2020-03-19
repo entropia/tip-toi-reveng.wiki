@@ -220,6 +220,8 @@ The pen shows up with this data when plugged into a Linux PC and can be used jus
     sd 12:0:0:0: [sdd] Attached SCSI removable disk
 
 ## USB Storage Boot Mode (firmware flashing)
+Please see also [Hardware Details](https://github.com/entropia/tip-toi-reveng/wiki/PEN-Hardware-Details) section!
+
 This mode does (confirmed!) allow to write a new firmware by the Anyka Burn Tool.  
 
 It is initiated if GPIO13 is connected during start-up to ground. This can be easily done by connecting the pads in the marked area via a 1 kOhm resistor. A direct connection may work too but might maybe damage the pen.  
