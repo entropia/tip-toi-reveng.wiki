@@ -29,8 +29,9 @@ Remark: Cut the connection between GPIO12 and the power button module for this p
 * Commands need to be terminated with a carriage return character('\r')
 * Input should be sent character by character and not all at once, otherwise this may lead to "communication errors"
 * The data transmitted over UART is usually echoed back
-* Addresses need to be given as hexadecimal numbers without preceding "0x" prefix
-* BIOS: 0x00000000 - 0x0000FFFF
+* Addresses need to be given as hexadecimal numbers without "0x" prefix
+* BIOS: 0x00000000 - 0x0000FFFF, Registers: 0x04000000 - 0x040AFFFF, RAM: 0x08000000 - 0802FFFF
+* Check out _Realterm_ for communicating with the SOC (also for downloading of dumps and uploading of ARM code into RAM)
 * The TT is powered down as soon as the power button is released!
 
 <IMG SRC="https://user-images.githubusercontent.com/6303021/67005746-9932da80-f0e3-11e9-9efd-ff5635b9aa95.jpg" height=200 alt="Image of Chomptech ZC3202N">
