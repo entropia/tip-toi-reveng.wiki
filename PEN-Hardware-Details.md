@@ -39,9 +39,9 @@ Remark: Cut the connection between GPIO12 and the power button module for this p
 
 Contact location in Rev. B6 | Circle
 --- | ---
-<IMG SRC="https://user-images.githubusercontent.com/6303021/77105010-3b514880-6a1d-11ea-991f-743c07136f38.jpg" height=200 alt="GND, GPIO13, RESET"> | green: RESET<br>red: GPIO13 (TXD)<br>blue: GND
-<IMG SRC="https://user-images.githubusercontent.com/6303021/77105055-4f954580-6a1d-11ea-9cb9-768a70ab5c7f.jpg" height=200 alt="GPIO9"> | red: GPIO9
-<IMG SRC="https://user-images.githubusercontent.com/6303021/77105098-5f148e80-6a1d-11ea-8b4f-e2f5b20febd7.jpg" height=200 alt="GPIO12"> | red: GPIO12 (RXD)
+<IMG SRC="https://user-images.githubusercontent.com/6303021/77105010-3b514880-6a1d-11ea-991f-743c07136f38.jpg" height=200 alt="GND, GPIO13, RESET"> | green: RESET (pin 29)<br>red: GPIO13/TXD (pin 39)<br>blue: GND
+<IMG SRC="https://user-images.githubusercontent.com/6303021/77105055-4f954580-6a1d-11ea-9cb9-768a70ab5c7f.jpg" height=200 alt="GPIO9"> | red: GPIO9 (pin 37)
+<IMG SRC="https://user-images.githubusercontent.com/6303021/77105098-5f148e80-6a1d-11ea-8b4f-e2f5b20febd7.jpg" height=200 alt="GPIO12"> | red: GPIO12/RXD (pin 36)
 
 ***
 
