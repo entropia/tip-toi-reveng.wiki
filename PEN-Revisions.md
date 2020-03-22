@@ -81,7 +81,7 @@ Most important changes from previous revision:
 # Revision R6
 
 Most important changes from previous revision:
-* ?
+* cost-optimized update of R5
 
 ![back side](https://user-images.githubusercontent.com/6303021/77254454-557b6880-6c61-11ea-8ff6-9016d88b6a74.jpg)
 ![front side](https://user-images.githubusercontent.com/6303021/77254452-51e7e180-6c61-11ea-9584-c74862749ab3.jpg)
