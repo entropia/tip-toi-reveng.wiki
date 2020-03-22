@@ -1,7 +1,7 @@
 **The Tiptoi pen**  
 [Revisions](PEN-Revisions)  
-[Firmware](PEN-Firmware)  
 [Hardware details](PEN-Hardware-Details)  
+[Firmware](PEN-Firmware)  
 [OID and codes](PEN-Optical-ID-and-codes)  
 [Patents](PEN-Patents)  
 
