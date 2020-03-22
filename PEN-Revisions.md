@@ -38,9 +38,9 @@ Most important changes from previous revision:
   * 10 x 10 mm² body size -> 7 x 7 mm² body size  
   * 0.5 mm pin pitch -> 0.4 mm pin pitch
 
-![front of PCB](https://cloud.githubusercontent.com/assets/6303021/21908023/6628fc00-d912-11e6-9143-6ad331328342.jpg)
+![front of PCB](https://user-images.githubusercontent.com/6303021/77257037-1efa1980-6c72-11ea-8190-3eb74141bd9f.jpg)
 
-![back of PCB](https://cloud.githubusercontent.com/assets/6303021/21908022/645f1f3a-d912-11e6-8781-e048087f9806.jpg)
+![back of PCB](https://user-images.githubusercontent.com/6303021/77257039-21f50a00-6c72-11ea-92e1-b1fb4b1295eb.jpg)
 
 
 ***
