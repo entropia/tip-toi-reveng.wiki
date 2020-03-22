@@ -85,6 +85,9 @@ Sonix SNM9S102C2200A (not yet confirmed by IC marking)
 <IMG SRC="https://user-images.githubusercontent.com/6303021/67024315-7cf36580-f104-11e9-9178-a3c09b765800.jpg" height=200 alt="Image of sensor module 2">
 <IMG SRC="https://user-images.githubusercontent.com/6303021/67024316-7d8bfc00-f104-11e9-9e13-39252086bbbd.JPG" height=200 alt="Image of sensor">
 
+
+Same as found in Revision R5:  
+<IMG SRC="https://cloud.githubusercontent.com/assets/6303021/21908587/90cad210-d914-11e6-82cf-9ee0fdb7ebb2.jpg" height=200 alt="Image of sensor">
 ***
 
 ## OID 1.5 image decoder
