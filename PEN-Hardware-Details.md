@@ -67,7 +67,7 @@ NAND 32 Gbit (32 Gbit x 8)
 
 ## OID 1.5 sensor module
 Sonix SNM9S102C2200A (not yet confirmed by IC marking)  
-- sensor IC: 3.0 - 3.6V
+- CMOS digital image sensor IC Sonix SN9S102CE: 3.0 - 3.6V
 - 12 mA (typ)., standby current: 50 µA (typ.)
 - runs with up to 8 MHz
 - 12-pin sensor module interface
