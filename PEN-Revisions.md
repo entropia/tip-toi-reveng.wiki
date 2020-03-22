@@ -94,8 +94,8 @@ Most important changes from previous revision:
 * microphone added
 * no media player anymore
 
-![front side](https://user-images.githubusercontent.com/23215444/48795822-3cc21200-ecfe-11e8-8099-61b06213608f.jpg)
-![back side](https://user-images.githubusercontent.com/23215444/48795827-3f246c00-ecfe-11e8-9c99-b790da7749a3.jpg)
+![front side](https://user-images.githubusercontent.com/6303021/77255069-223ad880-6c65-11ea-9719-07a743c145ce.jpg)
+![back side](https://user-images.githubusercontent.com/6303021/77255071-2535c900-6c65-11ea-90b4-2219e152389e.jpg)
 
 
 
