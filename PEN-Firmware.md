@@ -6,7 +6,7 @@
 
 
 # Firmware updates
-Firmware updates are done by placing .upd files on the pen. There's a file called `LanguageInfo.txt` or `LanguageInfoMT.txt` (depending on the running firmware) on the pen which is supposed to define the names of the update files that the pen is looking for. The file contains a list like this:
+Firmware updates are done by placing .upd files on the pen. There's a file called `LanguageInfo.txt` (or `LanguageInfoMT.txt` or `LanguageInfo5E.txt`... depending on the running firmware) on the pen which is supposed to define the names of the update files that the pen is looking for. The file contains a list like this:
 
     3<0x0d><0x0a>
     999 GERMAN Update3202.upd<0x0d><0x0a>
