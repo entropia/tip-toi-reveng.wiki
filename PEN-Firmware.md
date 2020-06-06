@@ -50,35 +50,34 @@ The (current) firmware images can downloaded here, there's no known location for
    * Russian: https://www.ravensburger.com/ru/%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8/index.html
    * French: https://www.ravensburger.com/fr/tiptoi/tiptoi-t%C3%A9l%C3%A9chargements/index.html
 
-(2019-07-29: Deep links do not work anymore, research required)
-
 Deep links (for 1st generation pen):
-* http://static.tiptoi.com/db/firmware/update%20encrypt%20normal%20freq.upd
-* http://static.tiptoi.com/db/firmware/update%20encrypt%20normal%20freq.upd
-* http://static.tiptoi.com/db/firmware/update%20encrypt%20normal%20freq.upd
-* http://static.tiptoi.com/db/firmware/update%20encrypt%20normal%20freq.upd
-* http://static.tiptoi.com/db/firmware/update%20encrypt%20normal%20freq.upd
+* https://cdn.ravensburger.de/db/firmware/update%20encrypt%20normal%20freq.upd
+* https://cdn.ravensburger.de/db/firmware/update%20encrypt%20normal%20freq.upd
+* https://cdn.ravensburger.de/db/firmware/update%20encrypt%20normal%20freq.upd
+* https://cdn.ravensburger.de/db/firmware/update%20encrypt%20normal%20freq.upd
+* https://cdn.ravensburger.de/db/firmware/update%20encrypt%20normal%20freq.upd
 
 Deep links (for 2nd generation pen):
-* http://static.tiptoi.com/db/firmware/Update3202_dl.upd
-* http://static.tiptoi.com/db/firmware/Update3202_fr.upd
-* http://static.tiptoi.com/db/firmware/Update3202_it.upd
-* http://static.tiptoi.com/db/firmware/Update3202_nl.upd
+* https://cdn.ravensburger.de/db/firmware/Update3202_dl.upd
+* https://cdn.ravensburger.de/db/firmware/Update3202_fr.upd
+* https://cdn.ravensburger.de/db/firmware/Update3202_it.upd
+* https://cdn.ravensburger.de/db/firmware/Update3202_nl.upd
 
 Deep links (for 2nd generation pen with MT chip):
-* http://static.tiptoi.com/db/firmware/update3202MT.upd
-* http://static.tiptoi.com/db/firmware/Update3202MT_fr.upd
-* http://static.tiptoi.com/db/firmware/Update3202MT_it.upd
-* http://static.tiptoi.com/db/firmware/Update3202MT_nl.upd
-* http://static.tiptoi.com/db/firmware/Update3202MT_ru.upd
+* https://cdn.ravensburger.de/db/firmware/update3202MT.upd
+* https://cdn.ravensburger.de/db/firmware/Update3202MT_fr.upd
+* https://cdn.ravensburger.de/db/firmware/Update3202MT_it.upd
+* https://cdn.ravensburger.de/db/firmware/Update3202MT_nl.upd
+* https://cdn.ravensburger.de/db/firmware/Update3202MT_ru.upd
 
 Deep links (for 3rd generation pen with audio player):
-* http://static.tiptoi.com/db/firmware/Update3203L.upd
-* http://static.tiptoi.com/db/firmware/Update3203L_fr.upd
-* http://static.tiptoi.com/db/firmware/Update3203L_it.upd
-* http://static.tiptoi.com/db/firmware/Update3203L_nl.upd
-* http://static.tiptoi.com/db/firmware/Update3203L_ru.upd
+* https://cdn.ravensburger.de/db/firmware/Update3203L.upd
+* https://cdn.ravensburger.de/db/firmware/Update3203L_fr.upd
+* https://cdn.ravensburger.de/db/firmware/Update3203L_it.upd
+* https://cdn.ravensburger.de/db/firmware/Update3203L_nl.upd
+* https://cdn.ravensburger.de/db/firmware/Update3203L_ru.upd
 
+(Deep links for tiptoi® CREATE (Update5E.upd...)? ToDo)
 
 # .tiptoi.log
 There's a hidden file on the pen which indicates the language of the stick. Here is the content of that file:
