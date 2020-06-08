@@ -44,7 +44,7 @@ It is currently unknown what `MT` in some of the file names refers to (maybe the
 
 # URLs
 The (current) firmware images can downloaded here, there's no known location for previous firmware files:
-   * German: https://www.tiptoi.com/de/start/anleitung-haendischer-download/aktualisierung-der-firmware/index.html
+   * German: https://www.ravensburger.de/entdecken/ravensburger-marken/tiptoi/aktualisierung-der-firmware/index.html
    * Italian: https://www.ravensburger.com/it/tiptoi/download/index.html
    * Dutch: https://www.ravensburger.com/nl/tiptoi/tiptoi-downloads/index.html
    * Russian: https://www.ravensburger.com/ru/%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8/index.html
