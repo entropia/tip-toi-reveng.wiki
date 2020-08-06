@@ -151,12 +151,19 @@ Graphic-Mode HP-GL/2
 
 ## Ricoh
 * Ricoh Afiko MP C4502
- * Success:
+  * Success:
     * OID mit tttool --dpi 1200 --pixel-size 2 --code-dim 100 oid-code
     * GIMP 2.8 A5 1200dpi
       * druck direkt über GIMP
     * Druckqualität Standrd: Auflösung 600 x 600 dpi
     * Druckqualität Erweit.: Allen Text schwarz drucken
+* Rico Aficio MP 8001 RPCS
+  * Success with [ttmp32gme](https://github.com/thawn/ttmp32gme) with 1200 dpi and pixel-size 3
+    * 1200 dpi
+    * high quality
+    * dithering: picture
+    * antialiasing: picture
+    * "print all text black" activated
 
 ## Samsung
 * Samsung CLP-670 Series PS
