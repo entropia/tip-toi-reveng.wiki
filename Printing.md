@@ -144,6 +144,12 @@ Graphic-Mode HP-GL/2
   * Linux with CUPS, HP PageWide Pro 477 MFP Postscript driver
   * Printing with 1200x1200dpi, either OID tables as PDF printed with evince or included in SVGs and printed with Inkscape.
 
+## Konica Minolta
+* bizhub C300i
+  * Success: PDF produced by Inkscape 1.0, using 1200 DPI fill patterns from tttool.
+    Important: Use the printer's web-interface for printing
+    (printing the same PDF via Acrobat Reader on Win10 was *not* successful). 
+
 ## Kyocera
 * Kyocera 4551ci 
   * Success: using gimp, (600 dpi)
