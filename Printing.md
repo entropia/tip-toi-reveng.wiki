@@ -234,6 +234,9 @@ Graphic-Mode HP-GL/2
       * Page Scaling: None
       * Other settings may also work (not tested yet)
 
+* Samsung ML-2525W
+  * Success on Linux with ttmp32gme and Chrome - printing works flawlessly with 1200dpi, directly from the browser.
+
 ## Sharp
 * Sharp MX-3610N 
   * Success on windows 7 prof with original Sharp Network driver
