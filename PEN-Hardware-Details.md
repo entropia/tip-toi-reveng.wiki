@@ -154,7 +154,7 @@ Pin 8: constant low, probably GND
 
 ![ZC90B - Pin 4](https://cloud.githubusercontent.com/assets/6303021/5910076/cbf5a0a6-a5b6-11e4-9ee6-3108a1c4f2c1.png)
 ![ZC90B - Pin 7](https://cloud.githubusercontent.com/assets/6303021/5910108/204bb050-a5b7-11e4-86dd-d9112a0e1b91.png)  
-first: pin 4, second: pin 7
+left: pin 4, right: pin 7
 
 <IMG SRC="https://user-images.githubusercontent.com/6303021/67005748-99cb7100-f0e3-11e9-8afe-9e52ef4ee54e.jpg" height=200 alt="Image of ZC90B">
 
