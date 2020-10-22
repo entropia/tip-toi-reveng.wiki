@@ -140,7 +140,7 @@ Content of EEPROM from Rev B6(4GB):
 
 ***
 
-## Encryption IC
+## Crypto IC
 Chomptech ZC90B (in version sold in 2010: ZC90)  
 unknown spec  
 Pin 1: VDD (3.3 V)  
