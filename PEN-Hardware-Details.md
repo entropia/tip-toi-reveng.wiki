@@ -39,7 +39,7 @@ Remark: Cut the connection between GPIO12 and the power button module for this p
 <IMG SRC="https://user-images.githubusercontent.com/6303021/67005746-9932da80-f0e3-11e9-9efd-ff5635b9aa95.jpg" height=200 alt="Image of Chomptech ZC3202N">
 <br><br>  
 
-Contact location in Rev. B6 | Circle
+Contact locations in Rev. B6 | Circle
 --- | ---
 <IMG SRC="https://user-images.githubusercontent.com/6303021/77105010-3b514880-6a1d-11ea-991f-743c07136f38.jpg" height=200 alt="GND, GPIO13, RESET"> | green: RESET (pin 29)<br>red: GPIO13/TXD (pin 39)<br>blue: GND
 <IMG SRC="https://user-images.githubusercontent.com/6303021/77105055-4f954580-6a1d-11ea-9cb9-768a70ab5c7f.jpg" height=200 alt="GPIO9"> | red: GPIO9 (pin 37)
