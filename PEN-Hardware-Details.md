@@ -11,7 +11,7 @@ Chomptech ZC3202N (in version A4: ZC3201); ChipID: "1090"
 * Boots from external flash memory and executes code from there (paging by MMU?)
 * Power supply is controlled by the on-board circuitry (auto-hold)
 * The ID of the NAND flash is output with 115200 bps on GPIO13 (pin 39):
-<IMG SRC="https://user-images.githubusercontent.com/6303021/97111499-5dabf280-16df-11eb-853f-6caee22549ea.png">
+<IMG SRC="https://user-images.githubusercontent.com/6303021/97111680-8da7c580-16e0-11eb-9ee5-bc532f41ef53.png">
 
 ### Mass Storage Boot
 <i><b>(IMPORTANT: All information shown in this section was compiled from information freely available on the Internet and confirmed by own experiments. It is provided without any guarantee and may be erroneous!)</b></i>
