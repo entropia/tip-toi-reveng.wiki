@@ -65,6 +65,19 @@ Here you can find information on how to sucessfully print OIDs along with a hard
     * Improve Print Output: Improve Toner Fixing (marginally better ?)
 * Brother MFC-L2700DW - Success
 * Brother DCP-585CW - Fail
+* Brother HL-L3230CDW series
+  * On white background tested successfully with:
+    * "Document type" -> manual
+    * Document type settings menu: all image enhancement features disabled.
+    * 600 DPI (2400 made problems at first try so I aborted further tests)
+  * On colored images tested successfully with:
+    * "Document type" -> manual
+    * Document type settings menu:
+      * Disable all exempt the "Increase black printing" option
+    * 2400 DPI
+    * Tested following OID-generation settings with Photoshop on 2400 DPI-project:
+      * Increase dot size to 5 and export as PNG on noisy background
+      * Colour management set to printer in print settings 
 
 ## Canon
 * Canon LBP 1760(e) b/w PCL 5e on Windows 7x64
