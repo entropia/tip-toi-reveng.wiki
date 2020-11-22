@@ -32,6 +32,7 @@ The codes seem to be used in the following way (please correct if wrong):
 * 0 onwards: **M**edia-**OID**s - OIDs used to register a program, e.g. WWW_Bauernhof (1), WWW_Weltatlas (45), ...
 * 999 downwards: Language OIDs
 * 1000..14999: Objects/Items - **O**bject-**OID***s used within scripts of a Tip-Toi product especially to use the pen to identify interactive objects.
+* The raw-code 65535 is used as ignored code for neutral places on the paper. It can be generated with `tttool oid-code --raw 65535`
 
 For your own projects, it is suggested to use:
 * 900 onwards: MOIDs.
