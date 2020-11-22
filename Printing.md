@@ -73,8 +73,10 @@ Here you can find information on how to sucessfully print OIDs along with a hard
   * On colored images tested successfully with:
     * "Document type" -> manual
     * Document type settings menu:
-      * Disable all exempt the "Increase black printing" option
+      * Disable all exempt the "Increase black printing" option. Without this option you have to increase the OID dot-size at least on 6.
+      * "Improve pattern printing" seems to make the recognition of OIDs a bit more reliable
     * 2400 DPI
+    * Turn off the "Save Toner" option
     * Tested following OID-generation settings with Photoshop on 2400 DPI-project:
       * Increase dot size to 5 and export as PNG on noisy background
       * Colour management set to printer in print settings 
