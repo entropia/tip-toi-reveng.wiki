@@ -94,7 +94,7 @@ Here you can find information on how to sucessfully print OIDs along with a hard
         * Dropdown option "normal printing" (not "hard-proofing")
           * ICC profile rendering intents
             * Absolute Colorimetric
-      * Print
+      * Tried with printing OIDs separated from illustration
   * Printing too much OIDs in the roll (~ 30) with "Increase black printing" damaged my black photo conductor unit (PCU). This could also be caused trough other environmental factors but I want to mention it.
 
 ## Canon
