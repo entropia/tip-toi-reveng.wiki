@@ -67,19 +67,35 @@ Here you can find information on how to sucessfully print OIDs along with a hard
 * Brother DCP-585CW - Fail
 * Brother HL-L3230CDW series
   * On white background tested successfully with:
-    * "Document type" -> manual
+    * "Document type" -> "manual"
     * Document type settings menu: all image enhancement features disabled.
     * 600 DPI (2400 made problems at first try so I aborted further tests)
   * On colored images tested successfully with:
-    * "Document type" -> manual
-    * Document type settings menu:
-      * Disable all exempt the "Increase black printing" option. Without this option you have to increase the OID dot-size at least on 6.
-      * "Improve pattern printing" seems to make the recognition of OIDs a bit more reliable
-    * 2400 DPI
-    * Turn off the "Save Toner" option
-    * Tested following OID-generation settings with Photoshop on 2400 DPI-project:
-      * Increase dot size to 5 and export as PNG on noisy background
-      * Colour management set to printer in print settings 
+    * Set 1
+      * "Document type" -> "manual"
+      * Document type settings menu:
+        * Disable all exempt the "Increase black printing" option. Without this option you have to increase the OID dot-size at least on 6.
+        * "Improve pattern printing" seems to make the recognition of OIDs a bit more reliable
+      * 2400 DPI
+      * Turn off the "Save Toner" option
+      * Tested following OID-generation settings with Photoshop on 2400 DPI-project:
+        * Increase dot size to 5 and export as PNG on noisy background
+        * Colour management set to printer in print settings
+    * Set 2
+      * Document type:
+        * "image/picture" OR
+        * "manual"
+          * Document type settings menu:
+            * Disable all
+      * 2400 DPI printing (Printer supports only 600 and 2400)
+      * Turn off the "Save Toner" option
+      * Tested following OID-generation settings with Photoshop on 1200 DPI-project:
+        * Colour management set to printer in print settings
+        * Dropdown option "normal printing" (not "hard-proofing")
+          * ICC profile rendering intents
+            * Absolute Colorimetric
+      * Print
+  * Printing too much OIDs in the roll (~ 30) with "Increase black printing" damaged my black photo conductor unit (PCU). This could also be caused trough other environmental factors but I want to mention it.
 
 ## Canon
 * Canon LBP 1760(e) b/w PCL 5e on Windows 7x64
