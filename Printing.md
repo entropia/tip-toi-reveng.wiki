@@ -267,6 +267,8 @@ Graphic-Mode HP-GL/2
 
 * Samsung ML-2525W
   * Success on Linux with ttmp32gme and Chrome - printing works flawlessly with 1200dpi, directly from the browser.
+  * The driver shipped with Ubuntu 20.04 does not seem to print with 1200x1200dpi (at least it does not report it); there is a Linux driver on the Samsung website that support printing with 1200dpi.
+  * Printing from Gimp does not seem to work. So far I only had success by exporting from Gimp to a PDF, opening the PDF in Google Chrome, and printing from there. In Chrome, the option "Print as image" in the print dialog has to be disabled (which is the default setting).
 
 ## Sharp
 * Sharp MX-3610N 
