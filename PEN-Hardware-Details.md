@@ -196,7 +196,8 @@ The power button PCB is connected to the main PCB using four different cables:
 * The green cable connects #3 from the main PCB to #3 of the power button PCB. 
 * The blue cable connects #4 from the main PCB to #4 of the power button PCB. 
 
-
+<IMG SRC="https://user-images.githubusercontent.com/6305922/100770109-3262a480-33fd-11eb-932b-b887b7b505aa.jpg" height=200 alt="Power button PCB (front)">
+<IMG SRC="https://user-images.githubusercontent.com/6305922/100770107-31317780-33fd-11eb-80d4-587abd1a287e.jpg" height=200 alt="Power button PCB (back)">
 
 ***
 
