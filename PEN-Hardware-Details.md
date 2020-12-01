@@ -197,9 +197,11 @@ The power button PCB is connected to the main PCB using four cables:
 * The blue cable connects #4 from the main PCB to #4 of the power button PCB. 
 
 With wiring:
+
 <IMG SRC="https://user-images.githubusercontent.com/6305922/100770109-3262a480-33fd-11eb-932b-b887b7b505aa.jpg" height=200 alt="Power button (front)"> <IMG SRC="https://user-images.githubusercontent.com/6305922/100770107-31317780-33fd-11eb-80d4-587abd1a287e.jpg" height=200 alt="Power button (back)"> 
 
 Without wiring, more detailed:
+
 <IMG SRC="https://user-images.githubusercontent.com/6303021/100771036-380cba00-33fe-11eb-9940-1e5c2f29999e.jpg" height=200 alt="Power button PCB (front)"> <IMG SRC="https://user-images.githubusercontent.com/6303021/100771106-4bb82080-33fe-11eb-9ac5-f97fcf55922b.jpg" height=200 alt="Power button PCB (back)">
 
 
