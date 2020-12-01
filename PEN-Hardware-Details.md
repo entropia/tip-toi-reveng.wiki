@@ -194,7 +194,10 @@ The power button PCB is connected to the main PCB using four cables:
 * The red cable connects #1 from the main PCB to #1 of the power button PCB. 
 * The black cable connects #2 from the main PCB to #2 of the power button PCB. 
 * The green cable connects #3 from the main PCB to #3 of the power button PCB. 
-* The blue cable connects #4 from the main PCB to #4 of the power button PCB. 
+* The blue cable connects #4 from the main PCB to #4 of the power button PCB.
+
+The LED is connected between pins #1 and #2, the normally open (n.o.) switch is connected between pins #3 and #4.
+
 
 With wiring:
 
