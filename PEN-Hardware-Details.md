@@ -188,8 +188,8 @@ similar to Kingstate KDMG20008
 
 Testpoints T2 and T3 can be used to add an extra On/Off Switch (Version 2 Pen)
 
-At least in Rev. A4 the power button includes a LED. It is soldered on a separate tiny PCB labeled "1399A0" (or is it "1399AD"?).
-The power button PCB is connected to the main PCB using four different cables:
+At least in Rev. A4 the power button includes a LED. It is soldered on a separate tiny PCB labeled "1399A0".
+The power button PCB is connected to the main PCB using four cables:
 
 * The red cable connects #1 from the main PCB to #1 of the power button PCB. 
 * The black cable connects #2 from the main PCB to #2 of the power button PCB. 
@@ -198,6 +198,10 @@ The power button PCB is connected to the main PCB using four different cables:
 
 <IMG SRC="https://user-images.githubusercontent.com/6305922/100770109-3262a480-33fd-11eb-932b-b887b7b505aa.jpg" height=200 alt="Power button PCB (front)">
 <IMG SRC="https://user-images.githubusercontent.com/6305922/100770107-31317780-33fd-11eb-80d4-587abd1a287e.jpg" height=200 alt="Power button PCB (back)">
+<IMG SRC="https://user-images.githubusercontent.com/6303021/100771036-380cba00-33fe-11eb-9940-1e5c2f29999e.jpg" height=200 alt="Power button PCB (back)">
+<IMG SRC="https://user-images.githubusercontent.com/6303021/100771106-4bb82080-33fe-11eb-9ac5-f97fcf55922b.jpg" height=200 alt="Power button PCB (back)">
+
+
 
 ***
 
