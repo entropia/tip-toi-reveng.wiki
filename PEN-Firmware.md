@@ -149,7 +149,9 @@ New pens have two dirs containing some test data (or results?):
     5201  1048576 Apr 13  2010 TestFile/Test6.bin
     5203  1964880 Jan  5  2012 TestTone/Test1KHz.wav
 
-The files in the `TestFile` dir are 1MB in size. Their format is probably random data but their checksum seems to be contained in the firmware (see below). The `.wav` file is a test tone sample. If you remove those files they will be gone forever so better backup them. Who knows what they'll be good for in future?
+The files in the `TestFile` dir are 1MB in size. Their format looks at first like random data but all 6 files show a very similar statistical distribution:
+
+![](https://user-images.githubusercontent.com/6303021/102666462-46413100-4187-11eb-92b3-c1b284cc40c2.PNG)
 
 When the tests are run the pen is unresponsive for some time (it cannot even be powered off). Just wait some time and it will come back to normal. The test results will be written in to a file called `Prodtest.txt`. It will be recreated every time the test is run. It starts with the byte 0x01 followed by one or more lines with the test results. Every line always ends in 0x0d 0x0a (Carriage Return and Linefeed). Content:
 
@@ -183,7 +185,9 @@ And if you modify one of the files in the `TestFile` directory the pen detects t
 
 (the first byte of the file remains at 0x01)
 
-So obviously the checksums of the testfiles are contained in the firmware.
+So obviously the checksums-32 of the testfiles are contained in the firmware.
+
+The `.wav` file is a test tone sample. If you remove those files they will be gone forever so better backup them. Who knows what they'll be good for in future?
 
 ### Audio formats
 Supported:  
