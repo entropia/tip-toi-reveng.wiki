@@ -67,7 +67,7 @@ Here you can find information on how to sucessfully print OIDs along with a hard
 * Brother HL-L2300D
   * Success:
      * Resolution 1200 dpi HQ
-     * Text
+     * Quality Setings: Text
      * Tonerfixing on
      * TTTool Settings to 1200 and 4 (!) pixels, 3 as above didn't work for me but probably due to the printer being little less top notch
 * Brother DCP-585CW - Fail
