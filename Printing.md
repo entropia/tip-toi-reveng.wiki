@@ -180,6 +180,13 @@ Graphic-Mode HP-GL/2
 * HP PageWide MFP Pro 477dw (an office inkjet printer)
   * Linux with CUPS, HP PageWide Pro 477 MFP Postscript driver
   * Printing with 1200x1200dpi, either OID tables as PDF printed with evince or included in SVGs and printed with Inkscape.
+* HP Officejet Pro 8600 Tintenstrahl/inkjet (de)
+  * Papiertyp: HP Papier hochweiss (wichtig)
+  * Qualitätseinstellungen (Benutzerdefiniert):
+    * In Graustufen drucken: Nur schwarze Tinte
+    * Ausgabequalität: Optimal
+    * Text schwarz drucken: Aktivieren
+    
 
 ## Konica Minolta
 * bizhub C300i
