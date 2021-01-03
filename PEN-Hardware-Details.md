@@ -172,6 +172,9 @@ left: pin 4, right: pin 7
 ***
 
 ## Speaker
+
+Specification: 8 Ohms, 0.3 Watts
+
 similar to Kingstate KDMG20008  
 (see for example https://ch.farnell.com/kingstate/kdmg20008/lautsprecher-micro/dp/1502730?Ntt=1502730)
 
