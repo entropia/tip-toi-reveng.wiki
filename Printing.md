@@ -70,6 +70,13 @@ Here you can find information on how to sucessfully print OIDs along with a hard
      * Quality Setings: Text
      * Tonerfixing on
      * TTTool Settings to 1200 and 4 (!) pixels, 3 as above didn't work for me but probably due to the printer being little less top notch
+* Brother HL-L2350DW
+  * Used Foxit Reader when printing from PDFs. Disable 'Print as grayscale' and 'Print as image'
+  * Basic Printer Settings
+    * Resolution: HQ 1200
+    * Print Settings: Text
+  * Advanced Printer Settings
+    * Other Print Options - Density Adjustment: +3 
 * Brother DCP-585CW - Fail
 * Brother HL-L3230CDW series
   * On white background tested successfully with:
