@@ -22,6 +22,7 @@
 * a suitable replacement speaker is offered by Conrad: [Miniaturlautsprecher Geräusch-Entwicklung: 89 ± 3 dB 8 Ω Nennbelastbarkeit: 0.5 W 560 Hz ± 20 % Inhalt: 1 St., Bestell-Nr. 716777 - 62](http://www.conrad.de/ce/de/product/716777/Miniaturlautsprecher-Geraeusch-Entwicklung-89-3-dB-8-Nennbelastbarkeit-05-W-560-Hz-20-Inhalt-1-St?ref=searchDetail) 
 
 # Others
+* [tttool.entropia.de](http://tttool.entropia.de), the tttool page
 * [Ravensburger](http://www.ravensburger.de), the vendor of the Tiptoi pen and related products.
 * Chomp Microelectronics, the company that made the Tiptoi (or the top level software at least) has two websites:
     * [Company website](http://www.chomptech.com)
@@ -33,9 +34,7 @@
 * [Sonix](http://www.sonix.com.tw), the company that provided the OID solution (sensor module and image decoder)
 * [Joachim's blog posts regarding Tiptoi](https://www.joachim-breitner.de/blog/tag/Tiptoi)
 * [Tiptoi hacking](https://blogs.fsfe.org/guido/2014/05/tiptoi-hacking-und-systemanforderungen/) by Guido Arnold
-* [Tiptoi Hacking](http://www.nerd.junetz.de/blogbox/index.php?/archives/1377-T
-ipToi-Hacking.html) and [Tiptoi Hacking II](http://www.nerd.junetz.de/blogbox/in
-dex.php?/archives/1378-TipToi-Hacking-II.html) by Mr. Blog
+* [Tiptoi Hacking](http://www.nerd.junetz.de/blogbox/index.php?/archives/1377-TipToi-Hacking.html) and [Tiptoi Hacking II](http://www.nerd.junetz.de/blogbox/index.php?/archives/1378-TipToi-Hacking-II.html) by Mr. Blog
 * Discussion about Tiptoi on [Quadrierer.de](http://www.quadrierer.de/geekythinking/blog/?itemid=368)
 * Discussion about Tiptoi and the related TING pen, including discussion on how to print your own books: [Wie funktioniert die Erkennung beim Hörstift TING?](http://www.mikrocontroller.net/topic/214479) (German)
 
@@ -44,5 +43,5 @@ dex.php?/archives/1378-TipToi-Hacking-II.html) by Mr. Blog
    * [TING Produktpräsentation](http://www.mikrocontroller.net/attachment/152668/TING.pdf) with many details about printing
    * [TingelTangel](https://tingeltangel12.wordpress.com/) A tool to make own Ting books. 
 * [Meinstips](http://www.atlas-editions.de/meinStips/view.do)
-* [Toystick](http://www.toystick.de]
+* [Toystick](http://www.toystick.de)
 * [Pen Pal Whizz](http://www.jlb.com.sg/products/item/pen-pal-whizz.html) (also made by Chomptech)
