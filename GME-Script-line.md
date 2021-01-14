@@ -55,7 +55,8 @@ Currently unknown commands are `FE00` and `FF00` (in theory there can be more bu
 
 The commands `P`, `G` , `J` and `C` seem to ignore their registers, `C` also its parameter (which always is `FFFF`).
 
-### Example for "$0==1?: P(0) [0]":
+### Example for "$0==1?: P(0) [0]"
+Scriptline:  
 "01 00 | 00 00 00 F9 FF 01 01 00 | 01 00 | 00 00 E8 FF 01 00 00 | 01 00 | 00 00"
 
 <sup>_Please take into account that the numbers are stored in little endian format!_</sup>
