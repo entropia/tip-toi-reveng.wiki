@@ -55,6 +55,37 @@ Currently unknown commands are `FE00` and `FF00` (in theory there can be more bu
 
 The commands `P`, `G` , `J` and `C` seem to ignore their registers, `C` also its parameter (which always is `FFFF`).
 
+### Example for "$0==1?: P(0) [0]":
+"01 00 | 00 00 00 F9 FF 01 01 00 | 01 00 | 00 00 E8 FF 01 00 00 | 01 00 | 00 00"
+
+<sup>_Please take into account that the numbers are stored in little endian format!_</sup>
+
+**Number of conditionals:** "01 00"  
+0x0001 = 1 -> one conditional is defined
+
+**Conditional 1:** "00 00 00 F9 FF 01 01 00"  
+0x00 = 0 -> the first operand a is a register  
+0x0000 = 0 -> the number of this register is 0, i.e. the first operand a is the value in register 0  
+0xFFF9 -> the comparison is equality  
+0x01 = 1 -> the second operand b is an absolute value  
+0x0001 = 1 -> the value of the second operand b is 1  
+
+**Number of actions:** "01 00"  
+0x0001 = 1 -> one action is defined  
+
+**Action 1:** "00 00 E8 FF 01 00 00"  
+0x0000 = 0 -> use register 0  
+0xFFE8 -> Command "Play (m)"  
+0x01 = 1 -> the argument m is an absolute value  
+0x0000 = 0 -> the value of the argument m is 0  
+
+**Number of items in playlist:** "01 00"  
+0x0001 = 1 -> one item in the playlist
+
+**Item 1 in the playlist:** "00 00"  
+0x0000 = 0 -> reference to audio file 0
+
+
 ### Missing commands
 Commands that are expected to exist but have not been found or verified yet:
    * random number generation
