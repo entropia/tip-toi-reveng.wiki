@@ -12,4 +12,4 @@ Example from WWW Bauernhof
               bb bb bb bb
 
 **a:** 32bit counter (number of [[games|GME Games]])  
-**b:** a * 32bit pointer to game header  
+**b:** a * 32bit pointer to [game header](https://github.com/entropia/tip-toi-reveng/wiki/GME-Games)
