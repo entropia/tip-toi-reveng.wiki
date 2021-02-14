@@ -130,6 +130,11 @@ Here you can find information on how to sucessfully print OIDs along with a hard
 * Epson Home XP 322 on Windows 7
   * Success: 600 dpi OID, printed with 'extra fine' settings
   * seems to be the first ink-jet printer with reported success
+* Epson WF-3720 Series
+  * Success: Plain papers, High quality, Color or Grayscale, Custom color correction, everything else "off"
+  * Make sure to look on the "More Options" tab -> "Image Options"
+  * Original ink cartridges
+  * Tested with `ttaudio` printouts
 
 ## HP
 * HP Color LaserJet Pro MFP M476dw PCL 6
