@@ -42,7 +42,9 @@
 # Similar pens
 * Ting
    * [TING Produktpräsentation](http://www.mikrocontroller.net/attachment/152668/TING.pdf) with many details about printing
-   * [TingelTangel](https://tingeltangel12.wordpress.com/) A tool to make own Ting books. 
+   * [TingelTangel](https://tingeltangel12.wordpress.com/) A tool to make own Ting books.
+* BOOKii
+   * close to [Ting](https://www.ting-el-tangel.de/doku.php?id=bookii)
 * [Meinstips](http://www.atlas-editions.de/meinStips/view.do)
 * [Toystick](http://www.toystick.de)
 * [Pen Pal Whizz](http://www.jlb.com.sg/products/item/pen-pal-whizz.html) (also made by Chomptech)
