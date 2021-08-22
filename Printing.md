@@ -211,6 +211,10 @@ Graphic-Mode HP-GL/2
   * Success: using gimp, (600 dpi)
   * bei Bildbearbeitung im Druckersetup "Text schwarz drucken" und "Grautöne mit schwarzen Toner drucken" anhaken
 
+## Lexmark
+* Lexmark CX410dn
+  * Success: aus Photoshop CS 1200dpi
+
 ## Ricoh
 * Ricoh Afiko MP C4502
   * Success:
