@@ -8,3 +8,6 @@ Versteckte Funktionen in den Produkten:
     * Seite 1
         * Modus Entdecken
             * schlafendes Baby im Wohnhaus pupst nach 10 mal antippen (Normaler Text "Hier schläft Marie's kleiner Bruder Moritz")
+    * Seite 10: Welche Maschinen braucht der Bauer
+        * Modus Entdecken
+            * Spaziergänger auf dem Weg 10 mal antippen
