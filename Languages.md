@@ -6,8 +6,8 @@ You can also switch the language of a pen by doing some tricky procedure. There'
 
 ## Modifing GME language
 There are several possibilities to switch the language of a GME file:
-1. Use the language change feature, e.g., `tttool set-language FRENCH WWW_Bauernhof.gme` to set the language to FRENCH. Known language codes are GERMAN, DUTCH, FRENCH, ITALIA, RUSSIA, ENGLISH.  
-To change the language of all .gme files stored on the Tiptoi at once, Mac OS users can run the following code in a bash shell `for file in /Volumes/tiptoi/*.gme; do tttool set-language GERMAN $file; done`. REplace GERMAN with the desired language code.
+1. Use the language change feature, e.g., `tttool set-language FRENCH WWW_Bauernhof.gme` to set the language to `FRENCH`. Known language codes are `GERMAN`, `DUTCH`, `FRENCH`, `ITALIA`, `RUSSIA`, `ENGLISH`.  
+To change the language of all .gme files stored on the Tiptoi at once, Mac OS users can run the following code in a bash shell `for file in /Volumes/tiptoi/*.gme; do tttool set-language GERMAN $file; done`. Replace `GERMAN` with the desired language code.
 2. Change the language specific part with a hex editor. The location and the characteristics of the language definition can be found here: https://github.com/entropia/tip-toi-reveng/wiki/GME-Header
 3. disassemble the GME file with tttool, change the language in the resulting yaml file and reassemble the GME file. You will lose all the games with that approach.
 4. use [ttbox](https://github.com/cleracruza/ttbox#gmeyaml-tooling)
