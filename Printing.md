@@ -192,6 +192,9 @@ Graphic-Mode HP-GL/2
 * HP PageWide MFP Pro 477dw (an office inkjet printer)
   * Linux with CUPS, HP PageWide Pro 477 MFP Postscript driver
   * Printing with 1200x1200dpi, either OID tables as PDF printed with evince or included in SVGs and printed with Inkscape.
+* HP Officejet 6600 Tintenstrahl/inkjet
+  * Success on Mac OS: Printing single OID code PNGs generated with 600 DPI from the Preview app.
+  * Printersettings: 100% size, color, quality: Optimal
 * HP Officejet Pro 8600 Tintenstrahl/inkjet (de)
   * Papiertyp: HP Papier hochweiss (wichtig)
   * Qualitätseinstellungen (Benutzerdefiniert):
