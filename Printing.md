@@ -126,6 +126,19 @@ Here you can find information on how to sucessfully print OIDs along with a hard
     * PDF druck über PDF-Exchange-Viewer
       * Glättungsfunktionen ausgeschaltet
 
+* Canon imageRUNNER ADVANCE 525iZ
+  * Note: Never render to bitmap at any point. Always keep vector data.
+  * No Success: Linux with "Canon iR-ADV 525 PS" driver in vector mode
+  * Success: direct PDF print via USB
+    1. Media Creation
+      * Create oid codes as SVG.
+      * Increase dot size by 2 (pattern is very noticeable).
+      * Assemble SVG images into A4 PDF.
+      * Store PDF on USB drive.
+    2. Print Settings:
+      * 1200 dpi
+      * all gradation: high quality
+
 ## Epson
 * Epson Home XP 322 on Windows 7
   * Success: 600 dpi OID, printed with 'extra fine' settings
