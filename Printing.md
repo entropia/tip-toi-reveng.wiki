@@ -331,3 +331,8 @@ Graphic-Mode HP-GL/2
     * PDF did not work (output scaled)
     * PS uploaded to printer via browser worked
     * Patterns well recognised by the pen
+
+# Print Services
+## [TARGA-Fotos](https://www.targa-fotos.de/)
+* Fotobuch
+  * kein Erfolg: Schwarze Punkte werden durch CMY-Überlagerung emuliert. OID Muster werden zerstört.
