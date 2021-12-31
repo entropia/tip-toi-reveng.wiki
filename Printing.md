@@ -230,6 +230,8 @@ Graphic-Mode HP-GL/2
 ## Lexmark
 * Lexmark CX410dn
   * Success: aus Photoshop CS 1200dpi
+* Lexmark MS415dn
+  * Success: printing pdf (oid-table) with 600 dpi
 
 ## Ricoh
 * Ricoh Afiko MP C4502
