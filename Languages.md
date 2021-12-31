@@ -44,3 +44,6 @@ To change the language of all .gme files stored on the Tiptoi at once, Mac OS us
 >Wir möchten Sie zuletzt noch darüber informieren, dass der Create Stift mit Aufnahmefunktion  nicht umstellbar ist.
 >
 >Die Auslandsadaptionen mit den Artikelnummern 780 (F), 789 (NL), 790 (NL), 791 (NL), 792 (NL), 821 (RU) sind momentan innerhalb dieser Sprachen umstellbar, jedoch nicht für deutsche Inhalte geeignet.
+
+## About 3rd gen pens ("CREATE") "mit Aufnahmefunktion"
+At the moment (2021) this pens (normal and wlan) is not sold in France and the Netherlands. In these markets, the second gen pen with player is sold. Perhaps there is simply no non-German firmware for this pen yet. 
