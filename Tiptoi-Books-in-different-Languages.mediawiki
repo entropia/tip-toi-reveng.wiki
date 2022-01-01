@@ -18,3 +18,4 @@ Note: Everything becomes outdated very quickly - please always indicate the year
 |}
 
 
+<!- Link to Table as an draft for the next table - https://docs.google.com/spreadsheets/d/1aivzqQKwXNDtHo4eUXqnlkSCreFjVhCjuQoXNXfqW94/edit?usp=sharing ->
