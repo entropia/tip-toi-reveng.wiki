@@ -8,7 +8,7 @@ Note: Everything becomes outdated very quickly - please always indicate the year
 |-
 ! Language                              !! German              !! French         !! Dutch      !! Italian    !! Russian
 |-
-| Download Link to gme Data             || .                   || [https://www.ravensburger.fr/d%C3%A9couvrir/decouvrez-tiptoi/tiptoi-fichiers-audio/fichiers-audio-des-livres-tiptoi/index.html Tiptoi.fr] || . ||. ||  
+| Download Link to gme Data             || .                   || [https://www.ravensburger.fr/d%C3%A9couvrir/decouvrez-tiptoi/tiptoi-fichiers-audio/fichiers-audio-des-livres-tiptoi/index.html Tiptoi.fr] || [https://www.ravensburger.org/nl/ontdek/tiptoi/tiptoi-downloads/index.html tiptoi.nl] ||. ||  
 |-
 |Number of Books (date of information)  ||   .                 ||  27 (2021)     || 20 (2021)  || 9 (2021)   || 4 (2021)
 |-
