@@ -46,4 +46,5 @@ To change the language of all .gme files stored on the Tiptoi at once, Mac OS us
 >Die Auslandsadaptionen mit den Artikelnummern 780 (F), 789 (NL), 790 (NL), 791 (NL), 792 (NL), 821 (RU) sind momentan innerhalb dieser Sprachen umstellbar, jedoch nicht für deutsche Inhalte geeignet.
 
 ## About 3rd gen pens ("CREATE") "mit Aufnahmefunktion"
-At the moment (2021) this pens (normal and wlan) is not sold in France and the Netherlands. In these markets, the second gen pen with player is sold. Perhaps there is simply no non-German firmware for this pen yet. 
+At the moment (2021) this pens (normal and wlan) is not sold in France and the Netherlands. In these markets, the second gen pen with player is sold. As mentioned in [tiptoi-FAQ](https://www.ravensburger.de/entdecken/ravensburger-marken/tiptoi/tiptoi-service-faq/fragen-zum-tiptoi-manager/index.html) there is simply no non-German firmware for this pen yet. ("Insbesondere ist für den tiptoi-Stift mit Aufnahmefunktion bislang nur eine deutschsprachige Firmware verfügbar."
+)
