@@ -17,5 +17,8 @@ Note: Everything becomes outdated very quickly - please always indicate the year
 
 |}
 
+For downloading (foreign language) *.gme Files Tiptoi Manager is a handy tool. On a Windows (10) System it saves the gme files in the following folder: ''"C:\Users\$yourUserName\AppData\LocalLow\Ravensburger AG\tiptoi® Manager\game_files"'' (on most Systems, this folder is hidden. So when you are in ''"C:\Users\$yourUserName"'' just go to "edit adress bar" and Type ''"AppData"''.
+(To download different Languages, your pen has to be removed from your PC).
+
 
 <!- Link to Table as an draft for the next table - https://docs.google.com/spreadsheets/d/1aivzqQKwXNDtHo4eUXqnlkSCreFjVhCjuQoXNXfqW94/edit?usp=sharing ->
