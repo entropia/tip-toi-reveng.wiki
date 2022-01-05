@@ -46,27 +46,39 @@ In the next table, 'n.a.' means 'not available' (year of information), 'pid' mea
 |-
 | <br> || Entdecke die Eisenbahn (75) || <br> || <br> || <br> || <br>
 |-
-! series (age, number of books) !! Pocket Wissen !! Mini Doc' (4-7) !! <br> !! <br> !! <br>
+! series (age, number of books) !! Pocket Wissen (4-7, 8, 2021) !! Mini Doc' (4-7,5, 2021) !! <br> !! <br> !! <br>
 |-
-| gme-file-name || PocketWissen_ || <br> || <br> || <br> || <br>
+| gme-file-name || PocketWissen_ || "Mini_Doc-" || <br> || <br> || <br>
 |-
-| Name (pid, year) || Pferde und Ponys (, 2017) || Les chevaux et poneys (115) || <br> || <br> || <br>
+| <br> || Dinosaurier (114, 2017) || Les dinosaures (114) || <br> || <br> || <br>
 |-
-| <br> || Tierkinder (177) || Les bébés animaux (177) || <br> || <br> || <br>
+| <br> || Pferde und Ponys (115, 2017) || Les chevaux et poneys (115) || <br> || <br> || <br>
+|-
+| <br> || Wale und Delfine (116, 2017) || n.a. (2021) || <br> || <br> || <br>
+|-
+| <br> || Ballett (125, 2018) || La dance classsique (125) || <br> || <br> || <br>
+|-
+| <br> || Feuerwehr (128, 2018) || n.a. (2021) || <br> || <br> || <br>
+|-
+| <br> || Körper (152, 2019) || Le corps humain (152) || <br> || <br> || <br>
+|-
+| <br> || Tierkinder (177, 2020) || Les bébés animaux (177) || <br> || <br> || <br>
+|-
+| <br> || Tiere im Garten (197, 2021) || n.a. (2021) || <br> || <br> || <br>
 |-
 ! series (age, number of books) !! Mein Wörter-Bilderbuch (3-4) !! Mon imagier (3-4, 2) !! <br> !! <br> !! <br>
 |-
 | gme-file-name || <br> || Livre_Imagier || <br> || <br> || <br>
 |-
-| Name (pid, year) || Unser Zuhause (101) || à la maison (101) || <br> || <br> || <br>
+| <br> || Unser Zuhause (101) || à la maison (101) || <br> || <br> || <br>
 |-
-| <br> || Unterwegs (119) || n.a. || <br> || <br> || <br>
+| <br> || Unterwegs (119) || n.a. (2021) || <br> || <br> || <br>
 |-
-| <br> || Tiere (149) || n.a. || <br> || <br> || <br>
+| <br> || Tiere (149) || n.a. (2021) || <br> || <br> || <br>
 |-
 | <br> || <br> || à la ferme (157) || <br> || <br> || <br>
 |-
-| <br> || Kindergarten (168) || n.a. || <br> || <br> || <br>
+| <br> || Kindergarten (168) || n.a. (2021) || <br> || <br> || <br>
 |-
 ! series (age, number of books) !! Expedition Wissen (7-10, 4, 2021) !! Destination Savoir (7-10, 3, 2021) !! Expeditie Weten (7-10) !! <br> !! <br>
 |-
