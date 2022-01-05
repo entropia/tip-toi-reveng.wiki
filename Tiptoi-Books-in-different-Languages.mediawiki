@@ -67,6 +67,19 @@ In the next table, 'n.a.' means 'not available' (year of information), 'pid' mea
 | <br> || <br> || à la ferme (157) || <br> || <br> || <br>
 |-
 | <br> || Kindergarten (168) || n.a. || <br> || <br> || <br>
+|-
+! series (age, number of books) !! Expedition Wissen (7-10, 4, 2021) !! Destination Savoir (7-10, 3, 2021) !! Expeditie Weten (7-10) !! <br> !! <br>
+|-
+| gme-file-name || "Expedition Wissen - " || "Destination Savoir " || <br> || <br> || <br>
+|-
+| Name (pid, year) || Ägypten (34) || L'Egypte (34) || <br> || <br> || <br>
+|-
+| <br> || Dinosaurier (42) || Les dinosaures (42) || <br> || <br> || <br>
+|-
+| <br> || Musik (58, 2013) || n.a. (2021) || <br> || <br> || <br>
+|-
+| <br> || Weltraum (87) || L'espace (87) || <br> || <br> || <br>
+|-
 |}
 
 
