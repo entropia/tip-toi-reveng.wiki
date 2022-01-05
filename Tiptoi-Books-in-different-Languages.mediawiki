@@ -1,16 +1,17 @@
 <! - Tiptoi Books in different Languages ->
 <! - Wiki page created by Dominik in "MidiaWiki" Language ->
+The following is an (incomplete) list of which Tiptoi books are available in which languages.
 
-Note: Everything becomes outdated very quickly - please always indicate the year of the information.
+To equip a pen with gme files of different languages, it is necessary that they all have the 'same' language. E.g. for a German pen I set 'tttool set-language GERMAN' on every non-German gme I send to the pen. See also [[Languages]].
 
 {|
 !colspan="6"                            | General Information about Languages
 |-
 ! Language                              !! German              !! French         !! Dutch      !! Italian    !! Russian
 |-
-| Download Link to gme Data             || .                   || [https://www.ravensburger.fr/d%C3%A9couvrir/decouvrez-tiptoi/tiptoi-fichiers-audio/fichiers-audio-des-livres-tiptoi/index.html Tiptoi.fr] || [https://www.ravensburger.org/nl/ontdek/tiptoi/tiptoi-downloads/index.html tiptoi.nl] || [https://www.ravensburger.org/it/scopri-il-nostro-mondo/i-nostri-marchi/tiptoi/tiptoi-downloads/downloads-libri/index.html tiptoi.it] ||  
+| Download Link to gme Data             || <br>                  || [https://www.ravensburger.fr/d%C3%A9couvrir/decouvrez-tiptoi/tiptoi-fichiers-audio/fichiers-audio-des-livres-tiptoi/index.html tiptoi.fr] || [https://www.ravensburger.org/nl/ontdek/tiptoi/tiptoi-downloads/index.html tiptoi.nl] || [https://www.ravensburger.org/it/scopri-il-nostro-mondo/i-nostri-marchi/tiptoi/tiptoi-downloads/index.html tiptoi.it] ||  
 |-
-|Number of Books (date of information)  ||   .                 ||  27 (2021)     || 20 (2021)  || 9 (2021)   || 4 (2021)
+|Number of Books (date of information)  ||   <br>                ||  27 (2021)     || 20 (2021)  || 9 (2021)   || 4 (2021)
 |-
 |Tiptoi Create available                 || yes since 2018      || no (2021)      || no (2021) || no (2021) || no (2021)
 |-
@@ -18,7 +19,9 @@ Note: Everything becomes outdated very quickly - please always indicate the year
 |}
 
 For downloading (foreign language) *.gme Files Tiptoi Manager is a handy tool. On a Windows (10) System it saves the gme files in the following folder: ''"C:\Users\$yourUserName\AppData\LocalLow\Ravensburger AG\tiptoi® Manager\game_files"'' (on most Systems, this folder is hidden. So when you are in ''"C:\Users\$yourUserName"'' just go to "edit adress bar" and Type ''"AppData"''.
-(To download a gme-File in a Language different from your pen-Language, your pen has to be removed from your PC).
+(To download a gme different from your pen Languages, your pen has to be removed from your PC).
 
 
 <!- Link to Table as an draft for the next table - https://docs.google.com/spreadsheets/d/1aivzqQKwXNDtHo4eUXqnlkSCreFjVhCjuQoXNXfqW94/edit?usp=sharing ->
+
+
