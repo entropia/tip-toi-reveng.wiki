@@ -21,7 +21,52 @@ To equip a pen with gme files of different languages, it is necessary that they 
 For downloading (foreign language) *.gme Files Tiptoi Manager is a handy tool. On a Windows (10) System it saves the gme files in the following folder: ''"C:\Users\$yourUserName\AppData\LocalLow\Ravensburger AG\tiptoi® Manager\game_files"'' (on most Systems, this folder is hidden. So when you are in ''"C:\Users\$yourUserName"'' just go to "edit adress bar" and Type ''"AppData"''.
 (To download a gme different from your pen Languages, your pen has to be removed from your PC).
 
+In the next table, 'n.a.' means 'not available' (year of information), 'pid' means 'product id'.
 
-<!- Link to Table as an draft for the next table - https://docs.google.com/spreadsheets/d/1aivzqQKwXNDtHo4eUXqnlkSCreFjVhCjuQoXNXfqW94/edit?usp=sharing ->
+
+<!- Link to draft of the next table - https://docs.google.com/spreadsheets/d/1aivzqQKwXNDtHo4eUXqnlkSCreFjVhCjuQoXNXfqW94/edit?usp=sharing ->
+<!- to convert table, I used: https://tableconvert.com/mediawiki-to-mediawiki ->
+
+{| class="wikitable"
+! Language !! German !! French !! Dutch !! Italien !! Russian
+|-
+! series (age, number of books) !! Wieso? Weshalb? Warum? (4-7) !! "Je découvre ..." !! <br> !!<br> !!<br>
+|-
+| gme-file-name || "WWW " || "Livre " || <br> || <br> || <br>
+|-
+| Name (pid, year) || Entdecke den Bauernhof (1, 2010) || Je découvre la ferme (1, 2012) || <br> || <br> || <br>
+|-
+| <br> || <br> || Je découvre les pompiers (2) || <br> || <br> || <br>
+|-
+| <br> || Entdecke die Musik (4) || Je découvre la musique (40) || De wereld van muziek (40) || <br> || <br>
+|-
+| <br> || Entdecke die Stadt (24) || n.a. (2021) || <br> || <br> || <br>
+|-
+| <br> || Komm mit auf die Baustelle (67) || <br> || op de bouwplaats (67) || <br> || <br>
+|-
+| <br> || Entdecke die Eisenbahn (75) || <br> || <br> || <br> || <br>
+|-
+! series (age, number of books) !! Pocket Wissen !! Mini Doc' (4-7) !! <br> !! <br> !! <br>
+|-
+| gme-file-name || PocketWissen_ || <br> || <br> || <br> || <br>
+|-
+| Name (pid, year) || Pferde und Ponys (, 2017) || Les chevaux et poneys (115) || <br> || <br> || <br>
+|-
+| <br> || Tierkinder (177) || Les bébés animaux (177) || <br> || <br> || <br>
+|-
+! series (age, number of books) !! Mein Wörter-Bilderbuch (3-4) !! Mon imagier (3-4, 2) !! <br> !! <br> !! <br>
+|-
+| gme-file-name || <br> || Livre_Imagier || <br> || <br> || <br>
+|-
+| Name (pid, year) || Unser Zuhause (101) || à la maison (101) || <br> || <br> || <br>
+|-
+| <br> || Unterwegs (119) || n.a. || <br> || <br> || <br>
+|-
+| <br> || Tiere (149) || n.a. || <br> || <br> || <br>
+|-
+| <br> || <br> || à la ferme (157) || <br> || <br> || <br>
+|-
+| <br> || Kindergarten (168) || n.a. || <br> || <br> || <br>
+|}
 
 
