@@ -38,7 +38,7 @@ In the next table, 'n.a.' means 'not available' (year of information), 'pid' mea
 |-
 | <br> || Feuerwehr (2, 2011) || Je découvre les pompiers (2) || <br> || <br> || <br>
 |-
-| <br> || Entdecke die Musik (4) || Je découvre la musique (40) || De wereld van muziek (40) || <br> || <br>
+| <br> || Entdecke die Musik (4, 2010) || Je découvre la musique (40, 2012) || De wereld van muziek (40) || <br> || <br>
 |-
 | <br> || Wir lernen Englisch (12) || J'apprends l'anglais (12) || <br> || <br> || <br>
 |-
@@ -48,13 +48,23 @@ In the next table, 'n.a.' means 'not available' (year of information), 'pid' mea
 |-
 | <br> || Entdecke die Stadt (24) || n.a. (2021) || <br> || <br> || <br>
 |-
-| <br> || Komm mit auf die Baustelle (67) || <br> || op de bouwplaats (67) || <br> || <br>
+| <br> || Komm mit auf die Baustelle (67) || n.a. (2021) || op de bouwplaats (67) || <br> || <br>
 |-
 | <br> || Entdecke die Eisenbahn (75) || n.a. (2021) || <br> || <br> || <br>
 |-
-! series (age, number of books) !! Pocket Wissen (4-7, 8, 2021) !! Mini Doc' (4-7,5, 2021) !! <br> !! <br> !! <br>
+| <br> || Die Welt des Fußballs (121, 2018) || Je découvre le football (121) || <br> || <br> || <br>
+|-
+! series (age, number of books) !! Mein Lern-Spiel-Abenteuer (4-6) !! n.a. (2021) !! <br> !! <br> !! <br>
+|-
+| gme-file-name || "nur Buchtitel" || <br> || <br> || <br> || <br>
+|-
+| Name (pid, year) || Erste Buchstaben (54) || n.a. (2021) || <br> || <br> || <br>
+|-
+! series (age, number of books) !! Pocket Wissen (4-7, 8, 2021) !! Mini Doc' (4-7, 5, 2021) !! Pocket Kennis !! <br> !! <br>
 |-
 | gme-file-name || PocketWissen_ || "Mini_Doc-" || <br> || <br> || <br>
+|-
+| <br> || Baustellenfahrzeuge (113 , 2017) || n.a. (2021) || <br> || <br> || <br>
 |-
 | <br> || Dinosaurier (114, 2017) || Les dinosaures (114) || <br> || <br> || <br>
 |-
@@ -62,7 +72,7 @@ In the next table, 'n.a.' means 'not available' (year of information), 'pid' mea
 |-
 | <br> || Wale und Delfine (116, 2017) || n.a. (2021) || <br> || <br> || <br>
 |-
-| <br> || Ballett (125, 2018) || La dance classsique (125) || <br> || <br> || <br>
+| <br> || Ballett (125, 2018) || La dance classsique (125) || Ballet (125) || <br> || <br>
 |-
 | <br> || Feuerwehr (128, 2018) || n.a. (2021) || <br> || <br> || <br>
 |-
@@ -72,19 +82,21 @@ In the next table, 'n.a.' means 'not available' (year of information), 'pid' mea
 |-
 | <br> || Tiere im Garten (197, 2021) || n.a. (2021) || <br> || <br> || <br>
 |-
-! series (age, number of books) !! Mein Wörter-Bilderbuch (3-4) !! Mon imagier (3-4, 2) !! <br> !! <br> !! <br>
+! series (age, number of books) !! Mein Wörter-Bilderbuch (3-4) !! Mon imagier (3-4, 2) !! Mijn geluiden-prentenboek (3-4, 2) !! <br> !! <br>
 |-
 | gme-file-name || <br> || Livre_Imagier || <br> || <br> || <br>
 |-
-| <br> || Unser Zuhause (101) || à la maison (101) || <br> || <br> || <br>
+| <br> || Unser Zuhause (101) || à la maison (101) || Bij ons thuis (101) || <br> || <br>
 |-
-| <br> || Unterwegs (119) || n.a. (2021) || <br> || <br> || <br>
+| <br> || Unterwegs (119, 2018) || n.a. (2021) || <br> || <br> || <br>
 |-
 | <br> || Tiere (149) || n.a. (2021) || <br> || <br> || <br>
 |-
-| <br> || <br> || à la ferme (157) || <br> || <br> || <br>
+| <br> || n.a. (2021) || à la ferme (157) || <br> || <br> || <br>
 |-
 | <br> || Kindergarten (168) || n.a. (2021) || <br> || <br> || <br>
+|-
+| <br> || n.a. (2021) || n.a. (2021) || De avonturen von nijntje (169) || <br> || <br>
 |-
 ! series (age, number of books) !! Expedition Wissen (7-10, 4, 2021) !! Destination Savoir (7-10, 3, 2021) !! Expeditie Weten (7-10) !! <br> !! <br>
 |-
@@ -97,6 +109,14 @@ In the next table, 'n.a.' means 'not available' (year of information), 'pid' mea
 | <br> || Musik (58, 2013) || n.a. (2021) || <br> || <br> || <br>
 |-
 | <br> || Weltraum (87) || L'espace (87) || <br> || <br> || <br>
+|-
+! <br> !! various !! <br> !! <br> !! <br> !! <br>
+|-
+| Name (pid, year) || Bilderlexikon Tiere (25, 2015) || Les grand imagier des animaux (25, 4-6)  || <br> || <br> || <br>
+|-
+| <br> || Die große Wimmelreise der Tiere (190, 2020) || n.a. (2021) || <br> || <br> || <br>
+|-
+| <br> || Meine schönsten Weihnachtsmärchen (208, 2021) || n.a. (2021) || <br> || <br> || <br>
 |-
 |}
 
