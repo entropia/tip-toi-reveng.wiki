@@ -114,7 +114,7 @@ In the next table, 'n.a.' means 'not available' (year of information), 'pid' mea
 |-
 | Name (pid, year) || Bilderlexikon Tiere (25, 2015) || Les grand imagier des animaux (25, 4-6)  || <br> || <br> || <br>
 |-
-| <br> || Mein großes Bilderlexikon (30, )            || n.a. (2021) || La mia prima Enciclopedia (30) || <br> || <br>
+| <br> || Mein großes Bilderlexikon (30, )            || n.a. (2021) || <br> || La mia prima Enciclopedia (30)  || <br>
 |-
 | <br> || Die große Wimmelreise der Tiere (190, 2020) || n.a. (2021) || <br> || <br> || <br>
 |-
