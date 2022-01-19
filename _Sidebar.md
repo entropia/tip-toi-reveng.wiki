@@ -11,8 +11,9 @@
 [REC file (Recordings)](REC-file-format)  
 
 **Tips and Tricks**  
-[Switching languages](Languages)  
-[Printing](Printing)  
+[Switching languages](Languages)    
+[Tiptoi Books in different Languages](Tiptoi-Books-in-different-Languages)    
+[Printing](Printing)      
 
 **Other resources**  
 [Links and resources](Links-and-Resources)    
