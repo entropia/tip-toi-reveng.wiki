@@ -86,7 +86,7 @@ In the next table, 'n.a.' means 'not available' (year of information), 'pid' mea
 |-
 | gme-file-name || <br> || Livre_Imagier || <br> || <br> || <br>
 |-
-| <br> || Unser Zuhause (101) || à la maison (101) || Bij ons thuis (101) || <br> || <br>
+| <br> || Unser Zuhause (101, 2017) || à la maison (101) || Bij ons thuis (101) || <br> || <br>
 |-
 | <br> || Unterwegs (119, 2018) || n.a. (2021) || <br> || <br> || <br>
 |-
@@ -104,7 +104,7 @@ In the next table, 'n.a.' means 'not available' (year of information), 'pid' mea
 |-
 | Name (pid, year) || Ägypten (34) || L'Egypte (34) || <br> || <br> || <br>
 |-
-| <br> || Dinosaurier (42) || Les dinosaures (42) || <br> || <br> || <br>
+| <br> || Dinosaurier (42, 2012) || Les dinosaures (42) || <br> || <br> || <br>
 |-
 | <br> || Musik (58, 2013) || n.a. (2021) || <br> || <br> || <br>
 |-
@@ -112,7 +112,7 @@ In the next table, 'n.a.' means 'not available' (year of information), 'pid' mea
 |-
 ! <br> !! various !! <br> !! <br> !! <br> !! <br>
 |-
-| Name (pid, year) || Bilderlexikon Tiere (25, 2015) || Les grand imagier des animaux (25, 4-6)  || <br> || <br> || <br>
+| Name (pid, year) || Bilderlexikon Tiere (25, 2011) || Les grand imagier des animaux (25, 4-6)  || <br> || <br> || <br>
 |-
 | <br> || Mein großes Bilderlexikon (30, )            || n.a. (2021) || <br> || La mia prima Enciclopedia (30)  || <br>
 |-
