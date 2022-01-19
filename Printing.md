@@ -194,10 +194,10 @@ Graphic-Mode HP-GL/2
   * Succcess
   * HP Windows Driver for Windows 7
   * 1200x1200 dpi printed with gimp or openoffice writer embedded image
-* HP Color Laserjet 1600 (600 dpi printer)
-  * Linux with CUPS, foo2hp driver
+* HP Color Laserjet 1600, 2600n (600 dpi printer)
+  * Linux with CUPS, foo2hp driver within ghostscript-printer-app
   * No success with 2x2 pixel PNG images, very poor detection with 4x4 images
-  * Success with SVG vector images that are converted to PDF with rsvg-convert.
+  * Success with SVG vector images that are converted to PDF with rsvg-convert in librsvg2-bin.
 * HP Laserjet 1010
   * Linux with Cups, HP LaserJet 1010 Foomatic/pxl1010 driver
   * No success with Cups, HP LaserJet 1010, hpcups 3.16.3 driver
