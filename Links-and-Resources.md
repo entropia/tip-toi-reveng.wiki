@@ -49,3 +49,4 @@
 * [Toystick](http://www.toystick.de)
 * [Pen Pal Whizz](http://www.jlb.com.sg/products/item/pen-pal-whizz.html) (also made by Chomptech)
 * [Albi Tužka](https://www.kouzelnecteni.cz/stahnout-audio-soubor/) - [Use Sonix chip](https://tatageek.blog/2021/01/28/jak-funguje-albi-tuzka/) (made by Guangzhou Childhood Technology model: E8800)
+* [Blog entry showing the internals of some other Chinese OID pens](https://blog.csdn.net/weiqifa0/article/details/119745335)
