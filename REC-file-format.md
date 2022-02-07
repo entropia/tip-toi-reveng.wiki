@@ -19,3 +19,5 @@ The files are WAV files xor-ed with the byte `0x6a`. More specifically the WAV f
 
 ## File conversion
 REC files can be simply converted to WAV files (and vice versa) using online tools like [CyberChef](https://gchq.github.io/CyberChef/#recipe=XOR(%7B'option':'Decimal','string':'106'%7D,'Standard',false)) so that recordings can be archived to the computer or replaced with music etc.
+
+[ttbox](https://ttwebhelpers.quelltextlich.at/convert-rec.html) offers a mode specifically for converting .rec files.
