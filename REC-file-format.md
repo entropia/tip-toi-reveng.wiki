@@ -18,6 +18,11 @@ In this schema `‹productId›` is the ID of the "product" (book/game/…) whic
 The files are WAV files xor-ed with the byte `0x6a`. More specifically the WAV files are encoded using PCM (signed, little-endian), a sample rate of 16&thinsp;kHz (exception: in "Die verrückte Weltreise", the recordings made for the blue bird have a sample rate of 8&thinsp;kHz, probably has to do with the high-pitched playback), 16 bits sample size, mono.
 
 ## File conversion
-REC files can be simply converted to WAV files (and vice versa) using online tools like [CyberChef](https://gchq.github.io/CyberChef/#recipe=XOR(%7B'option':'Decimal','string':'106'%7D,'Standard',false)) so that recordings can be archived to the computer or replaced with music etc.
 
-[ttbox](https://ttwebhelpers.quelltextlich.at/convert-rec.html) offers a mode specifically for converting .rec files.
+* Online tools
+  * [CyberChef](https://gchq.github.io/CyberChef/#recipe=XOR(%7B'option':'Decimal','string':'106'%7D,'Standard',false)) allows to convert
+REC files can to WAV files (and vice versa).
+  * [ttwebhelpers](https://ttwebhelpers.quelltextlich.at/convert-rec.html) allow to convert REC files to WAV, and MP3. (Decoding happens directly in the browser and REC files do not get uploaded to the Internet.)
+
+* Offline tools
+  * [ttbox](https://github.com/cleracruza/ttbox) offers a `convert-rec` command to convert REC files to WAV, and MP3.
