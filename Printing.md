@@ -158,6 +158,7 @@ Here you can find information on how to sucessfully print OIDs along with a hard
   * Somewhat works with 2x2 pixels after fiddling with the settings but does not work with printing over an image
   * Works great with 4x4 pixels, but they make the image darker
   * Printed two passes (first color, then OID in black and white)
+* HP Color Laserjet CP4025 on Linux at 1200dpi
 * HP LaserJet Pro M148fdw
   * Flawless result with 600dpi PDF out of the box (on Debian)
 * HP Laserjet 1200 on Ubuntu 14.04
