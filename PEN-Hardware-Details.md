@@ -85,9 +85,11 @@ Sonix SNM9S102C2200A (not yet confirmed by IC marking)
 <IMG SRC="https://user-images.githubusercontent.com/6303021/67024311-7cf36580-f104-11e9-988e-220c7523e392.jpg" height=200 alt="Image of head 1">
 <IMG SRC="https://user-images.githubusercontent.com/6303021/67024312-7cf36580-f104-11e9-9ba7-77146eef250e.jpg" height=200 alt="Image of head 2">
 <IMG SRC="https://user-images.githubusercontent.com/6303021/67024314-7cf36580-f104-11e9-9ee5-92b279b95f7d.jpg" height=200 alt="Image of sensor module 1">
-<IMG SRC="https://user-images.githubusercontent.com/6303021/67024315-7cf36580-f104-11e9-9178-a3c09b765800.jpg" height=200 alt="Image of sensor module 2">
-<IMG SRC="https://user-images.githubusercontent.com/6303021/67024316-7d8bfc00-f104-11e9-9e13-39252086bbbd.JPG" height=200 alt="Image of sensor">
+<IMG SRC="https://user-images.githubusercontent.com/6303021/67024315-7cf36580-f104-11e9-9178-a3c09b765800.jpg" height=200 alt="Image of sensor module 2">  
 
+Image sensor die (click for full resolution):  
+[<IMG SRC="https://user-images.githubusercontent.com/6303021/155767161-7c04dc0f-b962-49de-bdce-fbbb48fd39a4.jpg" height=200>](https://user-images.githubusercontent.com/6303021/155767161-7c04dc0f-b962-49de-bdce-fbbb48fd39a4.jpg)  
+<sup><i>(image by @Siliconinsider)</i></sup>
 
 Same as found in Revision R5:  
 <IMG SRC="https://cloud.githubusercontent.com/assets/6303021/21908587/90cad210-d914-11e6-82cf-9ee0fdb7ebb2.jpg" height=200 alt="Image of sensor">
