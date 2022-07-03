@@ -43,7 +43,7 @@ In the next table, 'n.a.' means 'not available' (year of information), 'pid' mea
 |-
 | <br> || Komm mit in den Wald (19) || J'explore la forêt (19) || <br> || <br> || <br>
 |-
-| <br> || Entdecke die Tiere Afrikas (20, 2015) || Je découvre les animaux d'Afrique (20) || <br> || <br> || <br>
+| <br> || Entdecke die Tiere Afrikas (20, 2015) || Je découvre les animaux d'Afrique (20, 2018) || <br> || <br> || <br>
 |-
 | <br> || Entdecke die Stadt (24) || n.a. (2021) || <br> || <br> || <br>
 |-
