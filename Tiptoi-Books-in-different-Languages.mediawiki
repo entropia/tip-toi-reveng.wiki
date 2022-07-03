@@ -35,7 +35,7 @@ In the next table, 'n.a.' means 'not available' (year of information), 'pid' mea
 |-
 | Name (pid, year) || Entdecke den Bauernhof (1, 2010) || Je découvre la ferme (1, 2012) || <br> || <br> || <br>
 |-
-| <br> || Feuerwehr (2, 2011) || Je découvre les pompiers (2) || <br> || <br> || <br>
+| <br> || Unterwegs mit der Feuerwehr (2, 2011) || Je découvre les pompiers (2) || <br> || <br> || <br>
 |-
 | <br> || Entdecke die Musik (4, 2010) || Je découvre la musique (40, 2012) || De wereld van muziek (40) || <br> || <br>
 |-
