@@ -49,6 +49,8 @@ In the next table, 'n.a.' means 'not available' (year of information), 'pid' mea
 |-
 | <br> || Entdecke die Ritter (31) || Je découvre les chevaliers (31) || De wereld van de Ridders (31) || <br> || <br>
 |-
+| <br> || Die Welt der Pferde und Ponnys (56, 2015) || Je découvre les poneys et les chevaux (56, 2014) || <br> || <br> || <br>
+|-
 | <br> || Komm mit auf die Baustelle (67) || n.a. (2021) || op de bouwplaats (67) || <br> || <br>
 |-
 | <br> || Entdecke Musik aus aller Welt (69, 2015) || Je découvre les musiques du monde (69, 2015) || <br> || <br> || <br>
@@ -79,7 +81,7 @@ In the next table, 'n.a.' means 'not available' (year of information), 'pid' mea
 |-
 | <br> || Ballett (125, 2018) || La dance classsique (125) || Ballet (125) || <br> || <br>
 |-
-| <br> || Feuerwehr (128, 2018) || n.a. (2021) || <br> || <br> || <br>
+| <br> || Feuerwehr (128, 2018) || Les pompiers (128, 2022) || <br> || <br> || <br>
 |-
 | <br> || Körper (152, 2019) || Le corps humain (152) || <br> || <br> || <br>
 |-
