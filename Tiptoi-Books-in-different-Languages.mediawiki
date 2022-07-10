@@ -23,8 +23,8 @@ For downloading (foreign language) *.gme Files Tiptoi Manager is a handy tool. O
 In the next table, 'n.a.' means 'not available' (year of information), 'pid' means 'product id'.
 
 
-<!- Link to draft of the next table - https://docs.google.com/spreadsheets/d/1aivzqQKwXNDtHo4eUXqnlkSCreFjVhCjuQoXNXfqW94/edit?usp=sharing ->
-<!- to convert table, I used: https://tableconvert.com/mediawiki-to-mediawiki ->
+<!-- Link to draft of the next table - https://docs.google.com/spreadsheets/d/1aivzqQKwXNDtHo4eUXqnlkSCreFjVhCjuQoXNXfqW94/edit?usp=sharing ->
+<!- to convert table, I used: https://tableconvert.com/mediawiki-to-mediawiki -->
 
 {| class="wikitable"
 ! Language !! German !! French !! Dutch !! Italien !! Russian
