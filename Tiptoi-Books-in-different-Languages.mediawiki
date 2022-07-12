@@ -123,6 +123,8 @@ In the next table, 'n.a.' means 'not available' (year of information), 'pid' mea
 |-
 | <br> || Mein großes Bilderlexikon (30, )            || n.a. (2021) || <br> || La mia prima Enciclopedia (30)  || <br>
 |-
+| <br> || Mein großer Weltatlas (45)            || Mon premier Atlas (45, 2017) || <br> || <br>  || <br>
+|-
 | <br> || Die große Wimmelreise der Tiere (190, 2020) || n.a. (2021) || <br> || <br> || <br>
 |-
 | <br> || Meine schönsten Weihnachtsmärchen (208, 2021) || n.a. (2021) || <br> || <br> || <br>
