@@ -140,7 +140,7 @@ Here you can find information on how to sucessfully print OIDs along with a hard
       * all gradation: high quality
 
 ## Dell
-* Dell C2665dnf Color MFP on macOS
+* Dell C2665dnf Color MFP on macOS (600 dpi printer)
   * Success: OID code resolution 1200 and OID pixel size 4, directly from the browser.
 
 ## Epson
