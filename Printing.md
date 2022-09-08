@@ -139,6 +139,10 @@ Here you can find information on how to sucessfully print OIDs along with a hard
       * 1200 dpi
       * all gradation: high quality
 
+## Dell
+* Dell C2665dnf Color MFP on macOS
+  * Success: OID code resolution 1200 and OID pixel size 4, directly from the browser.
+
 ## Epson
 * Epson Home XP 322 on Windows 7
   * Success: 600 dpi OID, printed with 'extra fine' settings
