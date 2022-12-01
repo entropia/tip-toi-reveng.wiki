@@ -120,7 +120,7 @@ You can check the version of an upd file by looking at the end of the file using
 * place the update file of the new language on the pen (the correct filename is to be found in `LanguageInfo.txt`) 
 * boot pen. It will tell you (in the new language) that is updating, then reboot
 
-Ravensburger partly supports language changes officially now: https://service.ravensburger.de/tiptoi/Fragen_zum_tiptoi_Stift/Spracheinstellungen_des_tiptoi_Stiftes (German)
+Since 2021 Ravensburger partly supports language switching (via the Tiptoi Manager) officially now: https://service.ravensburger.de/tiptoi/Fragen_zum_tiptoi_Stift/Spracheinstellungen_des_tiptoi_Stiftes (German) 
 
 # Modes
 The pen can run in several modes:
