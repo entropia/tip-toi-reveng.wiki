@@ -72,7 +72,10 @@ Deep links (for 2nd generation pen with MT chip):
 
 Deep links (for 3rd generation pen with audio player):
 * https://cdn.ravensburger.de/db/firmware/Update3203L.upd
-* https://cdn.ravensburger.de/db/firmware/Update3203L_fr.upd
+* French
+  * File 1: https://cdn.ravensburger.de/db/firmware/Update3203L_fr.upd
+  * File 2: https://cdn.ravensburger.de/db/Firmware-Files/fr/7/REV11/Update3203L_fr.upd (for pens with a "te4" laser tag)
+  * File 2: https://cdn.ravensburger.de/db/Firmware-Files/fr/11/REV4/Update3203L_fr.upd (for pens without the "te4" laser tag)
 * https://cdn.ravensburger.de/db/firmware/Update3203L_it.upd
 * https://cdn.ravensburger.de/db/firmware/Update3203L_nl.upd
 * https://cdn.ravensburger.de/db/firmware/Update3203L_ru.upd
