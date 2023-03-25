@@ -22,6 +22,7 @@ For downloading (foreign language) *.gme Files Tiptoi Manager is a handy tool. O
 
 In the next table, 'n.a.' means 'not available' (year of information), 'pid' means 'product id'.
 
+In 2023 in Germany there are new orange tiptoi books coming up. Often these books are exactly the same as the "old" books with the same name, but with a different pid. For example: My library has only the new version of "Mein Wörter-Bilderbuch Unser Zuhause (pid 224)" but I would like to hear the book in French. So I take the French gme- file, change the pid "tttool set-pid 224" and change the language (because I have a German tiptoi pen) "tttool set-langeauge GERMAN". Then the new book works perfectly with the "old" French audio.
 
 <!-- Link to draft of the next table - https://docs.google.com/spreadsheets/d/1aivzqQKwXNDtHo4eUXqnlkSCreFjVhCjuQoXNXfqW94/edit?usp=sharing ->
 <!- to convert table, I used: https://tableconvert.com/mediawiki-to-mediawiki -->
