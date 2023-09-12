@@ -225,4 +225,59 @@ The fuse can be replaced for example by a Bourns SingleFuse SF-0603F100 (1 A) wh
 ![RT1](https://cloud.githubusercontent.com/assets/6303021/7401115/de24633a-eec1-11e4-8ced-8bce48484f00.jpg)
 
 
+***
 
+## Tiptoi Generation 4 Camera Module Repair
+If your Tiptoi can be switched on and there is a welcome text, but there is no reaction 
+if you touch any of your Tiptoi pictures, there might be a problem with the camera module.
+After opening the device, the camera module can be seen in the bottom right corner of the following picture.
+
+![tiptoi_opened](https://github.com/entropia/tip-toi-reveng/assets/144583503/3fa95776-735e-49b0-b82c-d4d74361366a)
+
+The camera module can be disconnected from the motherboard by lifting the dark handle 
+of the J2 connector of the adapter board. 
+The camera module consists of the adapter-board and the CMOS-board.
+The data transfer between the camera module and the motherboard is handled by an I2C bus system via 
+the white 10 wire flat ribbon cable. In this case, the I2C clock connection (SCL) was o.k. 
+but the data connection (SDA) was interrupted.
+
+![camera_module_01](https://github.com/entropia/tip-toi-reveng/assets/144583503/fcd8532f-ae0c-484a-b7e5-7e931281108e)
+camera module with CMOS-board in front
+
+![camera_module_02](https://github.com/entropia/tip-toi-reveng/assets/144583503/9e4de173-5171-4201-bab9-a26f29483cb7)
+camera module (adapter board with connectors J2 and J3)
+
+![camera_module_03](https://github.com/entropia/tip-toi-reveng/assets/144583503/647e64e8-e4c5-4c16-b774-cf3757916102)
+camera module (adapter board with connector J1)
+
+To find out if there is a functioning SDA connection between the camera module and the motherboard, 
+you could measure the resistance between the pin 2 of Jumper J1 to all other 7 pins of the adapter board.
+If there is no ohmic resistance to at least one of the other 7 pins measureable, than the SDA 
+connection between pin 3 of J2 and pin 2 of J1 to the via of the CMOS-board is broken.
+If there is a measurable resistance between pin 2 (J1) and any one of the other 7 pins, 
+there exists another failure which is not covered in this contribution.
+
+![camera_module_04](https://github.com/entropia/tip-toi-reveng/assets/144583503/dd29ea09-a287-45f3-a08d-5da6546ddaf2)
+camera board with connectors
+
+In this case, the contact area of pin 2 (J1) was separated from the CMOS-board and therefore the 
+connection to the near via contact broken. This via contact delivers the SDA signal to the 
+CMOS-chip directly opposite on the other side of the CMOS-board. Soldering the pin to the via is not possible due
+to the placement of the via under the adapter-board between J1 and J3. That means, that you 
+have to unsolder the adapter-board completely from the CMOS-board to get access to the 
+leftover parts of the SDA via. This can be done best with a hot-air soldering equipment.
+After having separated the adapter-board from the CMOS-board, a thin copper wire can be soldered 
+to the leftover of the SDA via. The wire should be long enough to be placed outside around pin 1 (J1) 
+for later soldering to pin 2 (J1). If the wire is too short, it might not be possible to finally 
+keep the connection to the via. After having prepared the extra wire, you can solder the 7 pins 
+exept the pin 2 (J1) from the adapter-board to the CMOS-board. Finally you can solder the open end 
+of the copper wire to pin 2 (J1) of the adapter-board. The connection is established if you can 
+measure a resistance between pin 2 (J1) and any one of the other 7 pins as described before.
+
+![connections](https://github.com/entropia/tip-toi-reveng/assets/144583503/4b4c10f2-267b-43c5-a063-90527e4f373b)
+interconnection diagram
+
+The upper diagram describes the interconnection of the motherboard with the camera module of the 
+Tiptoi (4th generation). The shown voltages were measured with the connected 10 wire 
+flat ribbon cable between the motherboard and the camera module. Perhaps this info will help 
+for further failure analyses.
