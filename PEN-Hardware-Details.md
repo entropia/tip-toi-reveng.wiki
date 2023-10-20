@@ -2,6 +2,13 @@
 
 ![PCB overview](https://cloud.githubusercontent.com/assets/6303021/6306394/88476610-b933-11e4-946e-32baa63ea3ab.jpg)
 
+## Schematic of the Revision B6
+(could contain errors because it was created only based on publicly available information)  
+![image](https://github.com/entropia/tip-toi-reveng/assets/6303021/d46c6789-57b8-40bb-931d-a8b2ff51ec79)  
+[Tiptoi B6.pdf](https://github.com/entropia/tip-toi-reveng/files/13058008/Tiptoi.B6.pdf)
+
+
+
 ## Main controller
 Chomptech ZC3202N (in version A4: ZC3201); ChipID: "1090"  
 64-pin LQFP, an SoC provided by Anyka based on AK1050 with ARM926EJ-S core  
