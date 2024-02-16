@@ -10,7 +10,9 @@ To equip a pen with gme files of different languages, it is necessary that they 
 |-
 | Download Link to gme Data             || <br>                  || [https://www.ravensburger.fr/d%C3%A9couvrir/decouvrez-tiptoi/tiptoi-fichiers-audio/fichiers-audio-des-livres-tiptoi/index.html tiptoi.fr] || [https://www.ravensburger.org/nl/ontdek/tiptoi/tiptoi-downloads/index.html tiptoi.nl] || [https://www.ravensburger.org/it/scopri-il-nostro-mondo/i-nostri-marchi/tiptoi/tiptoi-downloads/index.html tiptoi.it] ||  
 |-
-|Number of Books (date of information)  ||   94 (2021)                ||  27 (2021)     || 20 (2021)  || 9 (2021)   || 4 (2021)
+|Number of Books (2021)  ||   94 (2021)                ||  27 (2021)     || 20 (2021)  || 9 (2021)   || 4 (2021)
+|-
+|Number of Books (2023)  ||   132              ||  39    ||<br> || <br> || <br>
 |-
 |Tiptoi Create available                 || yes since 2018      || no (2021)      || no (2021) || no (2021) || no (2021)
 |-
@@ -61,6 +63,8 @@ In 2023 in Germany there are new orange tiptoi books coming up. Often these book
 | <br> || Die Welt des Fußballs (121, 2018) || Je découvre le football (121) || <br> || <br> || <br>
 |-
 | <br> || Wir entdecken die Dinosaurier (204, 2021) || Je découvre les dinosaures (204, 2021) || <br> || <br> || <br>
+|-
+| <br> || Wir entdecken Pferde und Ponys (231, 2022) || Une journée à la ferme (231, 2023) || <br> || <br> || <br>
 |-
 | <br> || Wir entdecken Pferde und Ponys (241, 2022) || n.a. (2023) || <br> || <br> || <br>
 |-
