@@ -128,7 +128,7 @@ In 2023 in Germany there are new orange tiptoi books coming up. Often these book
 |-
 ! series (age, number of books) !! Suchen und Entdecken (2-3, ?, ?) !! Cherche et troue! (2-3, 2, 2023) !! <br> !! <br> !! <br>
 |-
-| gme-file-name || "? - " || "Cherche_et_trouve_ " || <br> || <br> || <br>
+| gme-file-name || "Suchen_und_Entdecken_" || "Cherche_et_trouve_ " || <br> || <br> || <br>
 |-
 | Name (pid, year) || Die Jahreszeiten  || Les saison (248, 2023) || <br> || <br> || <br>
 |-
