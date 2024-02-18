@@ -130,6 +130,8 @@ In 2023 in Germany there are new orange tiptoi books coming up. Often these book
 |-
 | gme-file-name || "Suchen_und_Entdecken_" || "Cherche_et_trouve_ " || <br> || <br> || <br>
 |-
+| Name (pid, year) || Meine Welt  || Mon Monde (219, 2023) || <br> || <br> || <br>
+|
 | Name (pid, year) || Die Jahreszeiten  || Les saison (248, 2023) || <br> || <br> || <br>
 |-
 ! <br> !! various !! <br> !! <br> !! <br> !! <br>
