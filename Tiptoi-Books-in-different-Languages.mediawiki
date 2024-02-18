@@ -12,7 +12,7 @@ To equip a pen with gme files of different languages, it is necessary that they 
 |-
 |Number of Books (2021)  ||   94 (2021)                ||  27 (2021)     || 20 (2021)  || 9 (2021)   || 4 (2021)
 |-
-|Number of Books (2023)  ||   132              ||  39    ||<br> || <br> || <br>
+|Number of Books (2023)  ||   132              ||  39    ||23 || 9 || 4
 |-
 |Tiptoi Create available                 || yes since 2018      || no (2021)      || no (2021) || no (2021) || no (2021)
 |-
