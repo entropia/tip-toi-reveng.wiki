@@ -8,7 +8,7 @@ To equip a pen with gme files of different languages, it is necessary that they 
 |-
 ! Language                              !! German              !! French         !! Dutch      !! Italian    !! Russian
 |-
-| Download Link to gme Data             || [https://www.ravensburger.de/de-DE/entdecken/tiptoi/tiptoi-audiodateien]                || [https://www.ravensburger.fr/d%C3%A9couvrir/decouvrez-tiptoi/tiptoi-fichiers-audio/fichiers-audio-des-livres-tiptoi/index.html tiptoi.fr] || [https://www.ravensburger.org/nl/ontdek/tiptoi/tiptoi-downloads/index.html tiptoi.nl] || [https://www.ravensburger.org/it/scopri-il-nostro-mondo/i-nostri-marchi/tiptoi/tiptoi-downloads/index.html tiptoi.it] ||  
+| Download Link to gme Data             || [https://www.ravensburger.de/de-DE/entdecken/tiptoi/tiptoi-audiodateien tiptoi.de]                || [https://www.ravensburger.fr/d%C3%A9couvrir/decouvrez-tiptoi/tiptoi-fichiers-audio/fichiers-audio-des-livres-tiptoi/index.html tiptoi.fr] || [https://www.ravensburger.org/nl/ontdek/tiptoi/tiptoi-downloads/index.html tiptoi.nl] || [https://www.ravensburger.org/it/scopri-il-nostro-mondo/i-nostri-marchi/tiptoi/tiptoi-downloads/index.html tiptoi.it] ||  
 |-
 |Number of Books (2021)  ||   94 (2021)                ||  27 (2021)     || 20 (2021)  || 9 (2021)   || 4 (2021)
 |-
