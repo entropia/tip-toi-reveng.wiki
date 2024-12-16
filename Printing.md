@@ -109,6 +109,7 @@ Here you can find information on how to sucessfully print OIDs along with a hard
             * Absolute Colorimetric
       * Tried with printing OIDs separated from illustration
   * Printing too much OIDs in the roll (~ 30) with "Increase black printing" damaged my black photo conductor unit (PCU). This could also be caused trough other environmental factors but I want to mention it.
+* Brother Brother MFC-L8650CDW - Success, out of the box. From MacOS Preview with quality "normal"
 
 ## Canon
 * Canon LBP 1760(e) b/w PCL 5e on Windows 7x64
