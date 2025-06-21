@@ -329,6 +329,12 @@ Graphic-Mode HP-GL/2
       * Quality: High Resolution
       * Page Scaling: None
       * Other settings may also work (not tested yet)
+   * Success:
+      * pdf created with "tttool --dpi 600 oid-table Schatzsuche1.xaml"
+      * pdf opend and printed with Chrome (Windows 11)
+      * Papersize: A4
+      * Quality: 600 dpi
+      * Scaling: 100
 
 * Samsung ML-2525W
   * Success on Linux with ttmp32gme and Chrome - printing works flawlessly with 1200dpi, directly from the browser.
