@@ -331,6 +331,7 @@ Graphic-Mode HP-GL/2
       * Other settings may also work (not tested yet)
    * Success:
       * pdf created with "tttool --dpi 600 oid-table Schatzsuche1.xaml"
+      * driver: M288x_Series_WIN_SPL_PCL_V3.13.13.00.01_CDV1.23
       * pdf opend and printed with Chrome (Windows 11)
       * Papersize: A4
       * Quality: 600 dpi
