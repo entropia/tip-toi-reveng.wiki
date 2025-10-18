@@ -347,6 +347,12 @@ Graphic-Mode HP-GL/2
   * Success on windows 7 prof with original Sharp Network driver
 
 ## Xerox
+* Xerox VersaLink C7000
+  * Success with 1200 dpi and pixel size 3
+    * Printed from a PDF with default printer settings
+    * Codes are even detected when printed over an image
+  * At 1200 dpi and pixel size 2 it works poorly
+
 * Xerox WorkCentre (7xxx model)
   * Success with High Quality Print Setting (assume it's 1200 dpi)
   * Very well recognised by the pen
