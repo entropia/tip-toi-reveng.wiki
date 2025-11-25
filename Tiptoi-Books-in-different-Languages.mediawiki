@@ -138,7 +138,7 @@ In 2023 in Germany there are new orange tiptoi books coming up. Often these book
 |-
 | Name (pid, year) || Bilderlexikon Tiere (25, 2011) || Les grand imagier des animaux (25, 4-6)  || <br> || <br> || <br>
 |-
-| <br> || Mein großes Bilderlexikon (30, )            || n.a. (2021) || <br> || La mia prima Enciclopedia (30)  || <br>
+| <br> || Mein großes Bilderlexikon (30, 257)            || n.a. (2021) || <br> || La mia prima Enciclopedia (30)  || <br>
 |-
 | <br> || Mein großer Weltatlas (45)            || Mon premier Atlas (45, 2017) || <br> || <br>  || <br>
 |-
