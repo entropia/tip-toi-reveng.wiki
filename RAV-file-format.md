@@ -1,24 +1,48 @@
-This page is meant to collect information about the RAV file format that is being used by the new tiptoi with audio player (Ravensburger 00700 - tiptoi Stift mit Player) for music and audio books.
+# RAV file format
 
-Rav file samples can be downloaded from the ravensburger website for free. If you do not have an account, you can deduct the download path from the public sample paths like this:
+The RAV format is the encrypted audio format used by the newer tiptoi pens with a built in audio player (Ravensburger 00700, tiptoi Stift mit Player) for music and audio books.
 
-Bla_Bla-Blub-Hoerprobe.mp3 becomes Bla_Bla-Blub.rav (for books) or Bla_Bla-Blub.zip (for music)
+## Sample files
 
-[There is a free sample available here](https://www.tiptoi.com/de/tiptoi-hoerbuch-und-musikshop/hoerbuecher/abenteuer/liliane-susewind-mit-elefanten-spricht-man-nicht-11097174/index.html)
+Free sample files can be downloaded from the Ravensburger website. If you do not have an account you can still figure out the download path from the public sample paths like this: `Bla_Bla-Blub-Hoerprobe.mp3` becomes `Bla_Bla-Blub.rav` (books) or `Bla_Bla-Blub.zip` (music).
 
-This can be downloaded without a pen but you only get a valid (non-empty) keyfile after entering a pen serial number.
+There is a free sample available [here](https://www.tiptoi.com/de/tiptoi-hoerbuch-und-musikshop/hoerbuecher/abenteuer/liliane-susewind-mit-elefanten-spricht-man-nicht-11097174/index.html). You do not need a pen to download it, but you only get a valid (non empty) keyfile after entering a pen serial number. The keyfile is tied to that serial, which is why the keyfiles look completely different between downloads.
 
-Please feel free to add any relevant information you come across to this page.
+## The short version
 
-I am starting with a collection of information I found in the [tiptoi mailing list archive](https://lists.nomeata.de/mailman/listinfo/tiptoi) so far (Thanks to Jens, Carsten, Tobi and Uli for sharing their experiences. The information is translated to english and rephrased):
+A `.rav` file is a 0x20 byte header followed by an encrypted Ogg Vorbis stream (mono, 22050 Hz).
 
-## Encryption
-apparently, the audio files are dongled to the pens. This seems to be done via a separate keyfile that is being created individually for each pen. The rav files themselves are likely encrypted with a generic key which the pen gets by decrypting the keyfile.
-[see also the ubuntu wiki entry for the tiptoi](https://wiki.ubuntuusers.de/tiptoi#Hoerspiele-und-Lieder).
-### Keyfiles
-The keyfiles likely contain the key needed to decrypt the rav file. The key files content is completely different for each download (even when entering the same pen serial number) hinting at some encryption technique that uses a list of salts or something similar. In addition to the list of salts the key somehow also uses the pen serial number which you need to enter for the download. 
+For a long time people assumed there was serious crypto in here. Turns out it is not that bad. The whole thing was reverse engineered from the firmware itself, by disassembling the Thumb-2 code of the 3203L update, not by guessing from file pairs. It is verified byte exact against original pen files, and custom files play fine on real hardware.
 
-As long as the rav file is not connected to a pen, only empty key files are offered for download.
+## Header
 
-## File format
-The rav files always start with "Ravensburgerv03" followed by a null byte. This string is not found in the firmware (of the old pens). Looking at the statistics of the following bytes, they seem to be relatively evenly distributed (hinting at a strong encryption method). Only 0x00 and 0xFF appear slightly more often than average. This means these bytes could be treated slightly differently by the xor variant used.
+- magic `Ravensburgerv03` (16 bytes) followed by a null byte
+- LE u16 `value16`
+- flag `0xBE`
+- 8 byte key blob: `TABLE[value16 + 3 + i] ^ key8[i]`
+- trailer `4E 6C 31 F2 65`
+
+## Key
+
+- `key8 = "CommonI2"`
+- `checksum = (sum(key8) + value16) & 0xFFFF`
+- `keystream[i] = TABLE[(checksum + i) & 0xFFF]` (note: the mask applies to `checksum + i` only)
+
+## Body cipher
+
+`op = pos & 3`: XOR with pass through rules / SUB / ADD / XOR (no pass through). The keystream index is payload relative, `(pos - 0x20) & 0x1FF`.
+
+## Where the table lives
+
+The 4096 byte `TABLE` sits in the firmware image at file offset `0xDBADC`. Decode loop at `0x8DF3B4`, key generation at `0x8DF380`, audio open at `0x8DFE84`.
+
+## Quirks worth knowing
+
+- Ogg page CRCs are ignored by the pen.
+- Oversized Vorbis comment headers make the pen reject the file. A ~9 KB comment header from a YouTube rip was enough. Keep the metadata small or strip it.
+
+## Tools
+
+[rav-tool](https://github.com/Markthegamer108/rav-tool) converts any audio to `.rav`, decrypts stock files, and can extract the key table from any firmware `.upd`, so checking a different pen generation is a 30 second job instead of a new project. Prebuilt binaries for Windows, macOS and Linux are on the releases page.
+
+See also: the [tiptoi mailing list archive](https://lists.nomeata.de/mailman/listinfo/tiptoi) and the [issue thread](https://github.com/entropia/tip-toi-reveng/issues/115) where this was finally cracked.
