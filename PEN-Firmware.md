@@ -80,6 +80,12 @@ Deep links (for 3rd generation pen with audio player):
 * https://cdn.ravensburger.de/db/firmware/Update3203L_nl.upd
 * https://cdn.ravensburger.de/db/firmware/Update3203L_ru.upd
 
+Deep links (for 4rd generation pen):
+* Auto-updater catalog for tiptoi station
+  * https://cdn.ravensburger.de/db/tiptoi2.csv
+* German v26: https://cdn.ravensburger.de/db/Firmware-Files/de/26/REV14/Update7GE.upd
+* German v22: https://cdn.ravensburger.de/db/Firmware-Files/de/22/REV14/Update7GE.upd
+
 (Deep links for tiptoi® CREATE (Update5E.upd...)? ToDo)
 
 # .tiptoi.log
