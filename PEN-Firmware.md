@@ -88,6 +88,10 @@ Deep links (for 4rd generation pen):
 
 (Deep links for tiptoi® CREATE (Update5E.upd...)? ToDo)
 
+Update5E.upd (Pen Unknown):
+https://cdn.ravensburger.de/db/firmware/Update5E.upd
+
+
 # .tiptoi.log
 There's a hidden file on the pen which indicates the language of the stick. Here is the content of that file:
 
