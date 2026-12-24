@@ -8,148 +8,381 @@ To equip a pen with gme files of different languages, it is necessary that they 
 |-
 ! Language                              !! German              !! French         !! Dutch      !! Italian    !! Russian
 |-
-| Download Link to gme Data             || [https://service.ravensburger.de/tiptoi%C2%AE/tiptoi%C2%AE_Audiodateien tiptoi.de]                || [https://www.ravensburger.fr/d%C3%A9couvrir/decouvrez-tiptoi/tiptoi-fichiers-audio/fichiers-audio-des-livres-tiptoi/index.html tiptoi.fr] ||  || ||  
+| Download Link to gme Data             || [https://service.ravensburger.de/tiptoi%C2%AE/tiptoi%C2%AE_Audiodateien tiptoi.de] || [https://www.ravensburger.fr/fr-FR/fichiers-audios-des-livres tiptoi.fr] || [https://web.archive.org/web/20250430191118/https://www.ravensburger.org/nlbe/ontdek/tiptoi/tiptoi-downloads/audiobestanden-boeken/index.html archived page (2025)] || [https://web.archive.org/web/20250324063858/https://www.ravensburger.org/it/scopri-il-nostro-mondo/i-nostri-marchi/tiptoi/tiptoi-downloads/downloads-libri/index.html archived page (2025)] || [https://web.archive.org/web/20200601145230/https://www.ravensburger.com/ru/%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8/%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8/index.html archived page (2020)]
 |-
 |Number of Books (2021)  ||   94 (2021)                ||  27 (2021)     || 20 (2021)  || 9 (2021)   || 4 (2021)
 |-
 |Number of Books (2023)  ||   132              ||  39    ||23 || 9 || 4
 |-
-|Tiptoi Create available                 || yes since 2018      || no (2021)      || no (2021) || no (2021) || no (2021)
-|-
-
+|Number of Books (end of 2026, different pids in the table below)  ||   144  ||  47  || 30 || 10 || 5
 |}
 
 For downloading (foreign language) *.gme Files Tiptoi Manager is a handy tool. On a Windows (10) System it saves the gme files in the following folder: ''"C:\Users\$yourUserName\AppData\LocalLow\Ravensburger AG\tiptoi® Manager\game_files"'' (on most Systems, this folder is hidden. So when you are in ''"C:\Users\$yourUserName"'' just go to "edit adress bar" and Type ''"AppData"''.
 (To download a gme different from your pen Languages, your pen has to be removed from your PC).
 
-In the next table, 'n.a.' means 'not available' (year of information), 'pid' means 'product id'.
+The archived pages for Dutch, Italian and Russian are no longer online at Ravensburger, but many of the gme files still are. A list of all German gme files with their pids (books, games, puzzles, ...) is here: [https://cdn.ravensburger.de/db/tiptoi.csv tiptoi.csv].
 
-In 2023 in Germany there are new orange tiptoi books coming up. Often these books are exactly the same as the "old" books with the same name, but with a different pid. For example: My library has only the new version of "Mein Wörter-Bilderbuch Unser Zuhause (pid 224)" but I would like to hear the book in French. So I take the French gme- file, change the pid "tttool set-pid 224" and change the language (because I have a German tiptoi pen) "tttool set-langeauge GERMAN". Then the new book works perfectly with the "old" French audio.
+In the next table, 'n.a.' means 'not available' (year of information), 'pid' means 'product id'. An empty cell means that no edition in this language is known. Almost all pids were read directly from the gme files. For most entries added in 2026, the year is the date of the audio file, so it can differ from the year of publication; if the file was updated later, only the pid is given.
+
+In 2023 in Germany there are new orange tiptoi books coming up. Often these books are exactly the same as the "old" books with the same name, but with a different pid. For example: My library has only the new version of "Mein Wörter-Bilderbuch Unser Zuhause (pid 224)" but I would like to hear the book in French. So I take the French gme- file, change the pid "tttool set-pid 224" and change the language (because I have a German tiptoi pen) "tttool set-language GERMAN". Then the new book works perfectly with the "old" French audio. (Not every new book has a new pid: some French orange books still use the old one.) If a title appears twice in the table, the higher pid is usually the new orange edition.
 
 <!-- Link to draft of the next table - https://docs.google.com/spreadsheets/d/1aivzqQKwXNDtHo4eUXqnlkSCreFjVhCjuQoXNXfqW94/edit?usp=sharing ->
 <!- to convert table, I used: https://tableconvert.com/mediawiki-to-mediawiki -->
 
 {| class="wikitable"
-! Language !! German !! French !! Dutch !! Italien !! Russian
+! Language !! German !! French !! Dutch !! Italian !! Russian
 |-
-! series (age, number of books) !! Wieso? Weshalb? Warum? (4-7) !! "Je découvre ..." !! <br> !! <br> !! <br>
+! series (age) !! Wieso? Weshalb? Warum? (4-7) !! "Je découvre ..." / "À la découverte ..." !! <br> !! <br> !! <br>
 |-
-| gme-file-name || "WWW " || "Livre " || <br> || <br> || <br>
+| gme-file-name || "WWW " or "WWW_" || "Livre " or "Livre_" || <br> || <br> || <br>
 |-
-| Name (pid, year) || Entdecke den Bauernhof (1, 2010) || Je découvre la ferme (1, 2012) || <br> || <br> || <br>
+| <br> || Entdecke den Bauernhof (1, 2010) || Je découvre la ferme (1, 2012) || Op de boerderij (1, 2012) || La fattoria (1, 2013) || <br>
 |-
 | <br> || Unterwegs mit der Feuerwehr (2, 2011) || Je découvre les pompiers (2) || <br> || <br> || <br>
 |-
-| <br> || Entdecke die Musik (4, 2010) || Je découvre la musique (40, 2012) || De wereld van muziek (40) || <br> || <br>
+| <br> || Entdecke den Flughafen (3) || n.a. (2026) || <br> || <br> || <br>
 |-
-| <br> || Wir lernen Englisch (12) || J'apprends l'anglais (12) || <br> || <br> || <br>
+| <br> || Die Welt der Musik (4, 2010) || Je découvre la musique (40, 2012) || De wereld van muziek (40) || <br> || V mire muzyki (4, 2014)
 |-
-| <br> || Komm mit in den Wald (19) || J'explore la forêt (19) || <br> || <br> || <br>
+| <br> || Sicher im Straßenverkehr (5, 2011) || n.a. (2026) || <br> || <br> || <br>
 |-
-| <br> || Entdecke die Tiere Afrikas (20, 2015) || Je découvre les animaux d'Afrique (20, 2018) || <br> || <br> || <br>
+| <br> || Wir lernen Englisch (12, 2011) || J'apprends l'anglais (12, 2012) || Wij leren Engels (12) || Imparo l'inglese (12, 2013) || My izuchaem anglijskij (12, 2014)
 |-
-| <br> || Entdecke die Stadt (24) || n.a. (2021) || <br> || <br> || <br>
+| <br> || Entdecke die Piraten (18, 2011) || Je découvre les pirates (18, 2012) || Bij de piraten (18, 2013) || I pirati (18, 2014) || <br>
 |-
-| <br> || Entdecke die Ritter (31) || Je découvre les chevaliers (31) || De wereld van de Ridders (31) || <br> || <br>
+| <br> || Komm mit in den Wald (19) || J'explore la forêt (19, 2012) || <br> || Alla scoperta del bosco (19, 2015) || <br>
 |-
-| <br> || Die Welt der Pferde und Ponys (56, 2015) || Je découvre les poneys et les chevaux (56, 2014) || <br> || <br> || <br>
+| <br> || Entdecke die Stadt (24) || n.a. (2026) || <br> || <br> || <br>
 |-
-| <br> || Komm mit auf die Baustelle (67) || n.a. (2021) || op de bouwplaats (67) || <br> || <br>
+| <br> || Entdecke die Tiere Afrikas (25, 2015) || Je découvre les animaux d'Afrique (25, 2018) || Ontdek de dieren van Afrika (25) || Animali dell'Africa (25, 2014) || Zhivotnye Afriki (25, 2014)
+|-
+| <br> || Entdecke die Ritter (31) || Je découvre les chevaliers (31) || De wereld van de ridders (31, 2015) || Il mondo dei cavalieri (31, 2015) || <br>
+|-
+| <br> || Die Welt der Fahrzeuge (50) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Die Welt der Pferde und Ponys (56, 2015) || Je découvre les poneys et les chevaux (56, 2014) || Wereld van de paarden en pony's (56, 2015) || <br> || <br>
+|-
+| <br> || Wir reisen durch Europa (65) || n.a. (2026) || Op reis door Europa (65, 2016) || <br> || <br>
+|-
+| <br> || Komm mit auf die Baustelle (67, 2014) || n.a. (2026) || Op de bouwplaats (67, 2017) || <br> || <br>
 |-
 | <br> || Entdecke Musik aus aller Welt (69, 2015) || Je découvre les musiques du monde (69, 2015) || <br> || <br> || <br>
 |-
-| <br> || Entdecke die Eisenbahn (75) || n.a. (2021) || <br> || <br> || <br>
+| <br> || Entdecke die Eisenbahn (75, 2016) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Unsere Jahreszeiten (77) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Entdecke den Regenwald (96, 2016) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Entdecke den Zoo (105) || n.a. (2026) || <br> || <br> || <br>
 |-
 | <br> || Die Welt des Fußballs (121, 2018) || Je découvre le football (121) || <br> || <br> || <br>
 |-
-| <br> || Wir entdecken die Dinosaurier (204, 2021) || Je découvre les dinosaures (204, 2021) || <br> || <br> || <br>
+| <br> || Unterwegs mit der Polizei (159, 2020) || n.a. (2026) || <br> || <br> || <br>
 |-
-| <br> || Auf dem Bauernhof (231, 2022) || Une journée à la ferme (231, 2023) || <br> || <br> || <br>
+| <br> || Alles über die Musik (171, 2020) || n.a. (2026) || <br> || <br> || <br>
 |-
-| <br> || Wir entdecken Pferde und Ponys (241, 2022) || n.a. (2023) || <br> || <br> || <br>
+| <br> || Lexikon (194, 2021) || n.a. (2026) || <br> || <br> || <br>
 |-
-! series (age, number of books) !! Mein Lern-Spiel-Abenteuer (4-6) !! n.a. (2021) !! <br> !! <br> !! <br>
+| <br> || Wir entdecken die Dinosaurier (204, 2021) || Je découvre les dinosaures (204, 2021) || De wereld van de dinosaurussen (204, 2021) || <br> || <br>
 |-
-| gme-file-name || "nur Buchtitel" || <br> || <br> || <br> || <br>
+| <br> || Bei der Feuerwehr (227, 2022) || À la découverte des pompiers (227) || Bij de brandweer (227, 2024) || <br> || <br>
 |-
-| Name (pid, year) || Erste Buchstaben (54) || n.a. (2021) || <br> || <br> || <br>
+| <br> || Alles über den Körper (228, 2022) || À la découverte du corps humain (228, 2023) || Alles over het lichaam (228) || <br> || <br>
 |-
-! series (age, number of books) !! Pocket Wissen (4-7, 8, 2021) !! Mini Doc' (4-7, 5, 2021) !! Pocket Kennis !! <br> !! <br>
+| <br> || Auf dem Bauernhof (231, 2022) || Une journée à la ferme (231, 2023) || Ontdek de boerderij (231, 2023) || <br> || <br>
 |-
-| gme-file-name || PocketWissen_ || "Mini_Doc-" || <br> || <br> || <br>
+| <br> || Wir entdecken Pferde und Ponys (241, 2022) || n.a. (2026) || <br> || <br> || <br>
 |-
-| <br> || Baustellenfahrzeuge (113 , 2017) || n.a. (2021) || <br> || <br> || <br>
+| <br> || Unser Wald (242, 2023) || n.a. (2026) || <br> || <br> || <br>
 |-
-| <br> || Dinosaurier (114, 2017) || Les dinosaures (114) || <br> || <br> || <br>
+| <br> || Wir entdecken die Dinosaurier (249, 2022) || Je découvre les dinosaures (249, 2023) || <br> || <br> || <br>
 |-
-| <br> || Pferde und Ponys (115, 2017) || Les chevaux et poneys (115, 2019) || <br> || <br> || <br>
+| <br> || Lexikon (257, 2023) || L'encyclopédie des petits curieux (257, 2023) || Lexicon (257, 2024) || <br> || <br>
 |-
-| <br> || Wale und Delfine (116, 2017) || n.a. (2021) || <br> || <br> || <br>
+| <br> || Wir entdecken die Musik (274, 2023) || À la découverte de la musique (274, 2024) || Wij ontdekken de muziek (274, 2025) || <br> || <br>
 |-
-| <br> || Ballett (125, 2018) || La dance classsique (125) || Ballet (125) || <br> || <br>
+| <br> || Wir erkunden den Weltraum (293, 2024) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Tiere im Zoo (296, 2025) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Bei der Polizei (311, 2025) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Faszinierende Fahrzeuge (344, 2026) || n.a. (2026) || <br> || <br> || <br>
+|-
+! series (age) !! Wieso? Weshalb? Warum? junior (2-4) !! n.a. (2026) !! <br> !! <br> !! <br>
+|-
+| gme-file-name || "WWW_junior_" || <br> || <br> || <br> || <br>
+|-
+| <br> || Dinosaurier (312, 2025) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Bagger (318, 2026) || n.a. (2026) || <br> || <br> || <br>
+|-
+! series (age) !! Mein Lern-Spiel-Abenteuer (4-6) !! n.a. (2026) !! <br> !! <br> !! <br>
+|-
+| gme-file-name || only the book title || <br> || <br> || <br> || <br>
+|-
+| <br> || Erste Zahlen (33) || n.a. (2026) || Eerste getallen (33) || <br> || Znakomstvo s chislami (33, 2014)
+|-
+| <br> || Erste Buchstaben (54) || n.a. (2026) || Eerste letters (103, 2018) || <br> || <br>
+|-
+| <br> || Vorschulwissen (79, 2016) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Merken und Konzentrieren (97, 2017) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Erstes Englisch (123, 2018) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Uhr und Zeit (172, 2020) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Logisches Denken (189, 2021) || n.a. (2026) || <br> || <br> || <br>
+|-
+! series (age) !! Meine Lern-Spiel-Welt !! Apprendre en s'amusant !! <br> !! <br> !! <br>
+|-
+| gme-file-name || "LSW_" || "Apprendre_en_s_amusant_" || <br> || <br> || <br>
+|-
+| <br> || Zahlen und Mengen (250, 2023) || Les chiffres et les quantités (250, 2025) || <br> || <br> || <br>
+|-
+| <br> || Konzentration und Wahrnehmung (259, 2023) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Buchstaben (266, 2024) || Les lettres (266, 2025) || <br> || <br> || <br>
+|-
+| <br> || Englisch (283, 2024) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Uhr und Zeit (287, 2024) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Logisches Denken (292, 2024) || n.a. (2026) || <br> || <br> || <br>
+|-
+! series (age) !! Lern mit mir! !! n.a. (2026) !! <br> !! <br> !! <br>
+|-
+| gme-file-name || "Lern mit mir - " or "Lern_mit_mir" || <br> || <br> || <br> || <br>
+|-
+| <br> || Grundschulwörterbuch Englisch (38, 2014) || Mon premier livre de vocabulaire anglais (38, 2016) || <br> || <br> || <br>
+|-
+| <br> || Grundschulwörterbuch Englisch (277, 2023) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Mathe 1. Klasse (71, 2015) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Mathe 1. Klasse (271) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Deutsch 1. Klasse (76, 2015) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Deutsch 1. Klasse (272, 2023) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Deutsch 2. Klasse (90, 2016) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Mathe 2. Klasse (95, 2017) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Das kleine 1x1 (110, 2018) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Deutschland (161, 2021) || n.a. (2026) || <br> || <br> || <br>
+|-
+! series (age) !! Pocket Wissen (4-7) !! Mini Doc' (4-7) !! Pocket Kennis !! <br> !! <br>
+|-
+| gme-file-name || "Pocket Wissen - " or "Pocketwissen_" || "Mini_Doc-" or "MiniDoc" || <br> || <br> || <br>
+|-
+| <br> || Baustellenfahrzeuge (113, 2017) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Dinosaurier (114, 2017) || Les dinosaures (114, 2019) || <br> || <br> || <br>
+|-
+| <br> || Pferde und Ponys (115, 2017) || Chevaux et poneys (115, 2019) || <br> || <br> || <br>
+|-
+| <br> || Wale und Delfine (116, 2017) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Ballett (125, 2018) || La danse classique (125, 2020) || Ballet (125) || <br> || <br>
 |-
 | <br> || Feuerwehr (128, 2018) || Les pompiers (128, 2022) || <br> || <br> || <br>
 |-
-| <br> || Körper (152, 2019) || Le corps humain (152) || <br> || <br> || <br>
+| <br> || Körper (152, 2019) || Le corps humain (152, 2019) || <br> || <br> || <br>
 |-
-| <br> || Tierkinder (177, 2020) || Les bébés animaux (177) || <br> || <br> || <br>
+| <br> || Tierkinder (177, 2020) || Les bébés animaux (177, 2020) || <br> || <br> || <br>
 |-
-| <br> || Tiere im Garten (197, 2021) || n.a. (2021) || <br> || <br> || <br>
+| <br> || Tiere im Garten (197, 2021) || n.a. (2026) || <br> || <br> || <br>
 |-
-! series (age, number of books) !! Mein Wörter-Bilderbuch (3-4) !! Mon imagier (3-4, 2) !! Mijn geluiden-prentenboek (3-4, 2) !! <br> !! <br>
+! series (age) !! Mein Wörter-Bilderbuch (3-4) !! Mon imagier (3-4) !! Mijn geluiden-prentenboek (3-4) !! <br> !! <br>
 |-
-| gme-file-name || <br> || Livre_Imagier || <br> || <br> || <br>
+| gme-file-name || "Mein_Woerter_Bilderbuch_" (several spellings) || "Livre_Imagier" or "Mon_imagier_" || <br> || <br> || <br>
 |-
-| <br> || Unser Zuhause (101, 2017) || à la maison (101) || Bij ons thuis (101) || <br> || <br>
+| <br> || Unser Zuhause (101, 2017) || À la maison (101, 2018) || Bij ons thuis (101, 2017) || <br> || <br>
 |-
-| <br> || Unser Zuhause (224, 2022) || n.a. (2022) || <br> || <br> || <br>
+| <br> || Unser Zuhause (224, 2022) || n.a. (2026) || <br> || <br> || <br>
 |-
-| <br> || Unterwegs (119, 2018) || n.a. (2021) || <br> || <br> || <br>
+| <br> || Unterwegs (119, 2018) || n.a. (2026) || <br> || <br> || <br>
 |-
-| <br> || Tiere (149, 222) || des mot les animaux (222, 2023) || <br> || <br> || <br>
+| <br> || Unterwegs (225, 2022) || n.a. (2026) || <br> || <br> || <br>
 |-
-| <br> || n.a. (2021) || à la ferme (157) || <br> || <br> || <br>
+| <br> || Tiere (149) || n.a. (2026) || <br> || <br> || <br>
 |-
-| <br> || Kindergarten (168) || n.a. (2021) || <br> || <br> || <br>
+| <br> || Tiere (222, 2022) || Mon imagier des mots : Les animaux (222, 2023) || <br> || <br> || <br>
 |-
-| <br> || n.a. (2021) || n.a. (2021) || De avonturen von nijntje (169) || <br> || <br>
+| <br> || n.a. (2026) || À la ferme (157, 2020) || <br> || <br> || <br>
 |-
-! series (age, number of books) !! Expedition Wissen (7-10, 4, 2021) !! Destination Savoir (7-10, 3, 2021) !! Expeditie Weten (7-10) !! <br> !! <br>
+| <br> || Kindergarten (168, 2020) || n.a. (2026) || <br> || <br> || <br>
 |-
-| gme-file-name || "Expedition Wissen - " || "Destination Savoir " || <br> || <br> || <br>
+| <br> || Kindergarten (223, 2021) || n.a. (2026) || <br> || <br> || <br>
 |-
-| Name (pid, year) || Ägypten (34) || L'Egypte (34) || <br> || <br> || <br>
+| <br> || n.a. (2026) || n.a. (2026) || De avonturen van nijntje (169) || <br> || <br>
 |-
-| <br> || Dinosaurier (42, 2012) || Les dinosaures (42) || <br> || <br> || <br>
+| <br> || XXL (203) || n.a. (2026) || <br> || <br> || <br>
 |-
-| <br> || Musik (58, 2013) || n.a. (2021) || <br> || <br> || <br>
+| <br> || XXL (226) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Baustelle (261, 2023) || n.a. (2026) || <br> || <br> || <br>
+|-
+! series (age) !! Expedition Wissen (7-10) !! Destination Savoir (7-10) !! Expeditie Weten (7-10) !! <br> !! <br>
+|-
+| gme-file-name || "Expedition Wissen - " || "Destination Savoir " || "Expeditie Weten " || <br> || <br>
+|-
+| <br> || Ägypten (34) || L'Égypte (34) || Egypte (34) || <br> || <br>
+|-
+| <br> || Dinosaurier (42, 2012) || Les dinosaures (42) || Dino's (42, 2014) || <br> || <br>
+|-
+| <br> || Musik (58, 2013) || n.a. (2026) || <br> || <br> || <br>
 |-
 | <br> || Weltraum (87) || L'espace (87) || <br> || <br> || <br>
 |-
-! series (age, number of books) !! Suchen und Entdecken (2-3, ?, ?) !! Cherche et troue! (2-3, 2, 2023) !! <br> !! <br> !! <br>
+! series (age) !! Suchen und Entdecken (2-3) !! Cherche et trouve ! (2-3) !! Zoeken en ontdekken (2-3) !! <br> !! <br>
 |-
-| gme-file-name || "Suchen_und_Entdecken_" || "Cherche_et_trouve_ " || <br> || <br> || <br>
+| gme-file-name || "Suchen_und_Entdecken_" || "Cherche_et_trouve_" || "Zoeken_en_ontdekken_" || <br> || <br>
 |-
-| Name (pid, year) || Meine Welt  || Mon Monde (219, 2023) || <br> || <br> || <br>
+| <br> || Meine Welt (219) || Mon monde (219, 2023) || Mijn wereld (219, 2024) || <br> || <br>
 |-
-| Name (pid, year) || Die Jahreszeiten  || Les saison (248, 2023) || <br> || <br> || <br>
+| <br> || Die Jahreszeiten (248) || Les saisons (248, 2023) || De seizoenen (248, 2024) || <br> || <br>
 |-
-! <br> !! various !! <br> !! <br> !! <br> !! <br>
+| <br> || Fahrzeuge (260) || n.a. (2026) || <br> || <br> || <br>
 |-
-| Name (pid, year) || Bilderlexikon Tiere (25, 2011) || Les grand imagier des animaux (25, 4-6)  || <br> || <br> || <br>
+| <br> || Meine Tiere (273) || Mes animaux (273, 2024) || Mijn dieren (273, 2025) || <br> || <br>
 |-
-| <br> || Mein großes Bilderlexikon (30, 257)            || n.a. (2021) || <br> || La mia prima Enciclopedia (30)  || <br>
+! series (age) !! Lese-Lausch-Abenteuer !! n.a. (2026) !! <br> !! <br> !! <br>
 |-
-| <br> || Mein großer Weltatlas (45)            || Mon premier Atlas (45, 2017) || <br> || <br>  || <br>
+| gme-file-name || "Leselauschabenteuer_" || <br> || <br> || <br> || <br>
 |-
-| <br> || Die große Wimmelreise der Tiere (190, 2020) || n.a. (2021) || <br> || <br> || <br>
+| <br> || Zauberwald (136) || n.a. (2026) || <br> || <br> || <br>
 |-
-| <br> || Meine schönsten Weihnachtsmärchen (208, 2021) || n.a. (2021) || <br> || <br> || <br>
+| <br> || Tiefsee (151) || n.a. (2026) || <br> || <br> || <br>
 |-
-| <br> || <br> || Mes premiers comptines anglaises (240, 2023) || <br> || <br> || <br>
+| <br> || Dino-Stadt (166) || n.a. (2026) || <br> || <br> || <br>
 |-
-| <br> || Lexikon (194, 2021, 257, 3023)  || L'encyclopéide des petits curieux (257, 2023) || <br> || <br> || <br>
+! series (age) !! Leserabe !! n.a. (2026) !! <br> !! <br> !! <br>
 |-
+| gme-file-name || "Leserabe " || <br> || <br> || <br> || <br>
+|-
+| <br> || Das tollste Pony der Welt (21) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Willi Vampir in der Schule (23) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Der neue Fußball (29) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Der kleine Drache will nicht zur Schule (32) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Im Garten der Feen (52) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Jan und die Piraten (74, 2015) || n.a. (2026) || <br> || <br> || <br>
+|-
+! series (age) !! Books about feelings ("... und die Sache mit ...") !! Histoire illustrée sur les émotions !! <br> !! <br> !! <br>
+|-
+| gme-file-name || same as the title || same as the title || <br> || <br> || <br>
+|-
+| <br> || Lenny Lamm und die Sache mit der Wut (278, 2024) || Lenny l'agneau et la colère (278, 2025) || <br> || <br> || <br>
+|-
+| <br> || Darro Drache und die Sache mit dem Mut (279, 2024) || Draco le dragon et le courage (279, 2025) || <br> || <br> || <br>
+|-
+| <br> || Amélie Amie und die Sache mit der Vielfalt (295, 2025) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Kira Katze und die Sache mit dem Streit (307, 2025) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Iggy Igel und die Sache mit der Freundschaft (319, 2026) || n.a. (2026) || <br> || <br> || <br>
+|-
+! series (age) !! Abenteuer Großwerden !! n.a. (2026) !! <br> !! <br> !! <br>
+|-
+| gme-file-name || "Abenteuer_Grosswerden_" || <br> || <br> || <br> || <br>
+|-
+| <br> || Piet kommt in den Kindergarten (305, 2025) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Liv geht aufs Töpfchen (306, 2025) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Smilla lernt ein gutes Miteinander (330, 2026) || n.a. (2026) || <br> || <br> || <br>
+|-
+! series (age) !! Songs and fairy tales !! <br> !! <br> !! <br> !! <br>
+|-
+| gme-file-name || "Meine_schoensten_" || <br> || <br> || <br> || <br>
+|-
+| <br> || Meine schönsten Kinderlieder (73) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Meine schönsten Kinderlieder (237) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Meine schönsten Weihnachtslieder (111) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Meine schönsten Weihnachtslieder (238, 2022) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Meine schönsten Lieder für unterwegs (145) || n.a. (2026) || Het liedjesboek voor onderweg (145, 2021) || <br> || <br>
+|-
+| <br> || Meine schönsten Lieder für unterwegs (239, 2022) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Meine schönsten englischen Kinderlieder (210) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Meine schönsten englischen Kinderlieder (240) || Mes premières comptines anglaises (240, 2023) || Mijn mooiste Engelse liedjesboek (240, 2024) || <br> || <br>
+|-
+| <br> || Rolf Zuckowskis Liederwelt (313, 2026) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Meine schönsten Märchen (163, 2019) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Meine schönsten Märchen (244, 2022) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Meine schönsten Weihnachtsmärchen (208, 2021) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Meine schönsten Weihnachtsmärchen (245, 2022) || n.a. (2026) || <br> || <br> || <br>
+|-
+! series (age) !! tiptoi CREATE !! n.a. (2026) !! <br> !! <br> !! <br>
+|-
+| gme-file-name || "CREATE_" || <br> || <br> || <br> || <br>
+|-
+| <br> || Die verrückte Weltreise (129) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Die magische Insel der Tiere (142, 2018) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Schatzsuche im Dschungel (143, 2018) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Die galaktische Weltraum-Mission (158, 2019) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Elfen brauchen Abenteuer (164, 2019) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Ferien auf dem Reiterhof (178, 2020) || n.a. (2026) || <br> || <br> || <br>
+|-
+! series (age) !! various !! <br> !! <br> !! <br> !! <br>
+|-
+| <br> || Mein großes Wimmelbuch (13) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Mein Wimmelbuch (289, 2024) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Bilderlexikon Tiere (20, 2011) || Le grand imagier des animaux (20) || <br> || Enciclopedia degli animali (20) || Enciklopediya zhivotnyx (20, 2015)
+|-
+| <br> || Mein großes Bilderlexikon (30) || n.a. (2026) || <br> || La mia prima Enciclopedia (30) || <br>
+|-
+| <br> || Mein großer Weltatlas (45) || Mon premier Atlas (45, 2017) || Mijn grote wereldatlas (45) || Il Grande Atlante Illustrato (45, 2014) || <br>
+|-
+| <br> || Weltatlas (280) || Mon premier Atlas (268, 2023) || Mijn grote wereldatlas (269, 2023) || <br> || <br>
+|-
+| <br> || Der Weltraum: Raumfahrt, Sterne und Planeten (281, 2023) || L'espace : astronautique, étoiles et planètes (281, 2024) || <br> || <br> || <br>
+|-
+| <br> || Die Erde: Ozeane, Wetter und Vulkane (288) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Kennst du diese Tiergeräusche? (290, 2025) || Connais-tu le cri des animaux ? (290, 2025) || <br> || <br> || <br>
+|-
+| <br> || Mein erstes Bild-Wörterbuch Deutsch-Englisch (304, 2025) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Die große Wimmelreise der Tiere (190, 2020) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Die große Wimmelreise der Tiere (243, 2022) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Abenteuer Supermarkt (183, 2020) || n.a. (2026) || <br> || Avventura al supermercato (183, 2020) || <br>
+|-
+| <br> || Disney Die Eiskönigin (165, 2020) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Disney Die Eiskönigin (205, 2022) || La Reine des neiges (205, 2026) || <br> || <br> || <br>
+|-
+| <br> || Cars (135, 2019) || n.a. (2026) || <br> || <br> || <br>
+|-
+| <br> || Star Wars - Episode I-VI (80, 2015) || Star Wars - Épisodes I-VI (80, 2016) || Star Wars I-VI (80, 2016) || <br> || <br>
+|-
+| <br> || Star Wars - Episode VII (102, 2016) || Star Wars - Épisode VII (102) || <br> || <br> || <br>
 |}
-
-
