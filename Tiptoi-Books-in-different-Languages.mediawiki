@@ -14,7 +14,7 @@ To equip a pen with gme files of different languages, it is necessary that they 
 |-
 |Number of Books (2023)  ||   132              ||  39    ||23 || 9 || 4
 |-
-|Number of Books (end of 2026, different pids in the table below)  ||   144  ||  47  || 30 || 10 || 5
+|Number of Books (2026)  ||   144  ||  47  || 30 || 10 || 5
 |}
 
 For downloading (foreign language) *.gme Files Tiptoi Manager is a handy tool. On a Windows (10) System it saves the gme files in the following folder: ''"C:\Users\$yourUserName\AppData\LocalLow\Ravensburger AG\tiptoi® Manager\game_files"'' (on most Systems, this folder is hidden. So when you are in ''"C:\Users\$yourUserName"'' just go to "edit adress bar" and Type ''"AppData"''.
